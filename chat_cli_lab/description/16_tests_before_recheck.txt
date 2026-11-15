@@ -1,0 +1,533 @@
+..........F....F................................E...FE.E.{"items": 0, "asks": 0, "db_bytes": 0}
+..............................F..FFFFFFFFFFFF.EFFFFFFFFFFFFF...F.F.............FFFFF...FF..F..F..F.FF..F........F...................................F........FF........FF.
+======================================================================
+ERROR: test_new_fact_answer_is_written_then_validated_cache_skips_writer (test_composition.CompositionTests.test_new_fact_answer_is_written_then_validated_cache_skips_writer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_composition.py", line 75, in test_new_fact_answer_is_written_then_validated_cache_skips_writer
+    self.assertIn("Theo dữ liệu:", self.store.get(key, self.data.fingerprint)["answer"])
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_validator_accepts_equivalent_number_punctuation (test_composition.CompositionTests.test_validator_accepts_equivalent_number_punctuation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_composition.py", line 144, in test_validator_accepts_equivalent_number_punctuation
+    self.assertEqual(validate_parts([{"id": "item-0", "text": wording}],
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\composition.py", line 70, in validate_parts
+    raise ValueError("writer changed evidence order or relation")
+ValueError: writer changed evidence order or relation
+
+======================================================================
+ERROR: test_validator_restores_single_vehicle_name_omitted_by_writer (test_composition.CompositionTests.test_validator_restores_single_vehicle_name_omitted_by_writer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_composition.py", line 152, in test_validator_restores_single_vehicle_name_omitted_by_writer
+    self.assertEqual(validate_parts([{"id": "item-0", "text": wording}],
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\composition.py", line 70, in validate_parts
+    raise ValueError("writer changed evidence order or relation")
+ValueError: writer changed evidence order or relation
+
+======================================================================
+ERROR: test_relevant_old_row_is_not_lost_behind_recent_rows (test_faq_candidates.FAQCandidatesTests.test_relevant_old_row_is_not_lost_behind_recent_rows)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 141, in test_relevant_old_row_is_not_lost_behind_recent_rows
+    self.assertEqual(original.items[0]["canonical_key"], "price-amio")
+                     ~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+======================================================================
+FAIL: test_runtime_pass_applies_and_cites (test_answer_validation.AnswerValidationTests.test_runtime_pass_applies_and_cites)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_answer_validation.py", line 75, in test_runtime_pass_applies_and_cites
+    result,_=self.runtime();self.assertTrue(result['writer']['called']);self.assertTrue(result['writer']['applied'])
+             ^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_answer_validation.py", line 72, in runtime
+    self.assertEqual(store.stats()['items'],0);return result,writer
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+======================================================================
+FAIL: test_development_behavior_after_live_findings (test_baseline.BaselineTests.test_development_behavior_after_live_findings)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_baseline.py", line 75, in test_development_behavior_after_live_findings
+    self.assertEqual(failures, {})
+AssertionError: {'faq_same_condition': ["last_route_in: observed 'source_lookup'"]} != {}
+- {'faq_same_condition': ["last_route_in: observed 'source_lookup'"]}
++ {}
+
+======================================================================
+FAIL: test_recommendation_uses_one_writer_call_on_selected_vehicle_facts (test_composition.CompositionTests.test_recommendation_uses_one_writer_call_on_selected_vehicle_facts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_composition.py", line 87, in test_recommendation_uses_one_writer_call_on_selected_vehicle_facts
+    self.assertTrue(result["writer"]["applied"])
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_runtime_multi_routes_evidence_to_writer_and_code_citations (test_evidence_executor.EvidenceExecutorTests.test_runtime_multi_routes_evidence_to_writer_and_code_citations)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_evidence_executor.py", line 181, in test_runtime_multi_routes_evidence_to_writer_and_code_citations
+    self.assertTrue(result["writer"]["applied"])
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Amio S2 giá hiện bao nhiêu?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Amio S2 giá chưa gồm pin?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Viper một pin đi bao xa?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Viper hai pin đi bao xa?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Evo giá tại Hà Nội?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Evo giá tại Đà Nẵng?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Xe nào có ABS?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Xe nào không có ABS?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Tốc độ tối đa <20 km/h?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent) (question='Tốc độ tối đa =20 km/h?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 65, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(search.reason, "candidate_found")
+AssertionError: 'no_candidate' != 'candidate_found'
+- no_candidate
++ candidate_found
+
+
+======================================================================
+FAIL: test_labelled_candidate_recall_without_intent (test_faq_candidates.FAQCandidatesTests.test_labelled_candidate_recall_without_intent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 67, in test_labelled_candidate_recall_without_intent
+    self.assertEqual(hits, len(labelled), f"recall@4 = {hits}/{len(labelled)}")
+AssertionError: 0 != 10 : recall@4 = 0/10
+
+======================================================================
+FAIL: test_no_candidate_reason_and_eligibility (test_faq_candidates.FAQCandidatesTests.test_no_candidate_reason_and_eligibility)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 96, in test_no_candidate_reason_and_eligibility
+    self.assertGreaterEqual(contact_search.trace["excluded_private_or_blank"], 1)
+AssertionError: 0 not greater than or equal to 1
+
+======================================================================
+FAIL: test_retrieval_never_decides_faq_hit (test_faq_candidates.FAQCandidatesTests.test_retrieval_never_decides_faq_hit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_candidates.py", line 103, in test_retrieval_never_decides_faq_hit
+    self.assertIn("price-amio", [item["canonical_key"] for item in search.items])
+AssertionError: 'price-amio' not found in []
+
+======================================================================
+FAIL: test_ambiguous_number_and_private_context_are_misses (test_faq_hit.FAQHitTests.test_ambiguous_number_and_private_context_are_misses)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 121, in test_ambiguous_number_and_private_context_are_misses
+    self.assertEqual(self.check(key, "Tốc độ tối đa −20 km/h?").reason,
+AssertionError: 'legacy_unverified' != 'ambiguous_signed_number'
+- legacy_unverified
++ ambiguous_signed_number
+
+
+======================================================================
+FAIL: test_answer_changing_conditions_never_hit (test_faq_hit.FAQHitTests.test_answer_changing_conditions_never_hit) (original='Amio S2 giá gồm pin?', changed='Amio S2 giá chưa gồm pin?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 116, in test_answer_changing_conditions_never_hit
+    self.assertIn(result.reason, {"condition_mismatch", "intent_or_multi_question",
+AssertionError: 'legacy_unverified' not found in {'intent_or_multi_question', 'condition_mismatch', 'session_specific'}
+
+======================================================================
+FAIL: test_answer_changing_conditions_never_hit (test_faq_hit.FAQHitTests.test_answer_changing_conditions_never_hit) (original='Amio S2 giá bao nhiêu?', changed='Viper giá bao nhiêu?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 116, in test_answer_changing_conditions_never_hit
+    self.assertIn(result.reason, {"condition_mismatch", "intent_or_multi_question",
+AssertionError: 'legacy_unverified' not found in {'intent_or_multi_question', 'condition_mismatch', 'session_specific'}
+
+======================================================================
+FAIL: test_answer_changing_conditions_never_hit (test_faq_hit.FAQHitTests.test_answer_changing_conditions_never_hit) (original='Giá Evo tại Hà Nội?', changed='Giá Evo tại Đà Nẵng?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 116, in test_answer_changing_conditions_never_hit
+    self.assertIn(result.reason, {"condition_mismatch", "intent_or_multi_question",
+AssertionError: 'legacy_unverified' not found in {'intent_or_multi_question', 'condition_mismatch', 'session_specific'}
+
+======================================================================
+FAIL: test_answer_changing_conditions_never_hit (test_faq_hit.FAQHitTests.test_answer_changing_conditions_never_hit) (original='Viper một pin đi bao xa?', changed='Viper hai pin đi bao xa?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 116, in test_answer_changing_conditions_never_hit
+    self.assertIn(result.reason, {"condition_mismatch", "intent_or_multi_question",
+AssertionError: 'legacy_unverified' not found in {'intent_or_multi_question', 'condition_mismatch', 'session_specific'}
+
+======================================================================
+FAIL: test_answer_changing_conditions_never_hit (test_faq_hit.FAQHitTests.test_answer_changing_conditions_never_hit) (original='Xe nào có ABS?', changed='Xe nào không có ABS?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 116, in test_answer_changing_conditions_never_hit
+    self.assertIn(result.reason, {"condition_mismatch", "intent_or_multi_question",
+AssertionError: 'legacy_unverified' not found in {'intent_or_multi_question', 'condition_mismatch', 'session_specific'}
+
+======================================================================
+FAIL: test_answer_changing_conditions_never_hit (test_faq_hit.FAQHitTests.test_answer_changing_conditions_never_hit) (original='Tốc độ tối đa <20 km/h?', changed='Tốc độ tối đa =20 km/h?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 116, in test_answer_changing_conditions_never_hit
+    self.assertIn(result.reason, {"condition_mismatch", "intent_or_multi_question",
+AssertionError: 'legacy_unverified' not found in {'intent_or_multi_question', 'condition_mismatch', 'session_specific'}
+
+======================================================================
+FAIL: test_answer_changing_conditions_never_hit (test_faq_hit.FAQHitTests.test_answer_changing_conditions_never_hit) (original='Tốc độ tối đa <20 km/h?', changed='Tốc độ tối đa <25 km/h?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 116, in test_answer_changing_conditions_never_hit
+    self.assertIn(result.reason, {"condition_mismatch", "intent_or_multi_question",
+AssertionError: 'legacy_unverified' not found in {'intent_or_multi_question', 'condition_mismatch', 'session_specific'}
+
+======================================================================
+FAIL: test_answer_changing_conditions_never_hit (test_faq_hit.FAQHitTests.test_answer_changing_conditions_never_hit) (original='Tốc độ tối đa <20 km/h?', changed='Tốc độ tối đa <20 km/ngày?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 116, in test_answer_changing_conditions_never_hit
+    self.assertIn(result.reason, {"condition_mismatch", "intent_or_multi_question",
+AssertionError: 'legacy_unverified' not found in {'intent_or_multi_question', 'condition_mismatch', 'session_specific'}
+
+======================================================================
+FAIL: test_answer_changing_conditions_never_hit (test_faq_hit.FAQHitTests.test_answer_changing_conditions_never_hit) (original='Amio S2 giá bao nhiêu?', changed='Amio S2 giá bao nhiêu và sạc bao lâu?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 116, in test_answer_changing_conditions_never_hit
+    self.assertIn(result.reason, {"condition_mismatch", "intent_or_multi_question",
+AssertionError: 'legacy_unverified' not found in {'intent_or_multi_question', 'condition_mismatch', 'session_specific'}
+
+======================================================================
+FAIL: test_bad_cached_source_does_not_return_answer (test_faq_hit.FAQHitTests.test_bad_cached_source_does_not_return_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 163, in test_bad_cached_source_does_not_return_answer
+    self.assertEqual(self.check(key, "Amio S2 giá bao nhiêu?").reason,
+AssertionError: 'legacy_unverified' != 'answer_source_mismatch'
+- legacy_unverified
++ answer_source_mismatch
+
+
+======================================================================
+FAIL: test_changed_answer_with_same_source_is_rejected (test_faq_hit.FAQHitTests.test_changed_answer_with_same_source_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 172, in test_changed_answer_with_same_source_is_rejected
+    self.assertEqual(self.check(key, "Amio S2 giá bao nhiêu?").reason,
+AssertionError: 'legacy_unverified' != 'cache_payload_changed'
+- legacy_unverified
++ cache_payload_changed
+
+
+======================================================================
+FAIL: test_row_safety_gates (test_faq_hit.FAQHitTests.test_row_safety_gates) (expected='invalid_source_id')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 155, in test_row_safety_gates
+    self.assertEqual(self.check(key, question).reason, expected)
+AssertionError: 'legacy_unverified' != 'invalid_source_id'
+- legacy_unverified
++ invalid_source_id
+
+
+======================================================================
+FAIL: test_valid_hit_skips_both_writer_calls_and_uses_trusted_source (test_faq_hit.FAQHitTests.test_valid_hit_skips_both_writer_calls_and_uses_trusted_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_faq_hit.py", line 89, in test_valid_hit_skips_both_writer_calls_and_uses_trusted_source
+    self.assertEqual(result["route"], "faq_hit")
+AssertionError: 'source_lookup' != 'faq_hit'
+- source_lookup
++ faq_hit
+
+
+======================================================================
+FAIL: test_broad_comparison_never_falls_into_unspecified_spec (test_flow.FlowTests.test_broad_comparison_never_falls_into_unspecified_spec)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 190, in test_broad_comparison_never_falls_into_unspecified_spec
+    self.assertEqual(self.store.stats()["items"], 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_budget_and_daily_distance_refine_recommendation_across_turns (test_flow.FlowTests.test_budget_and_daily_distance_refine_recommendation_across_turns)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 240, in test_budget_and_daily_distance_refine_recommendation_across_turns
+    self.assertIn("8,000,000 VNĐ", low["answer"])
+AssertionError: '8,000,000 VNĐ' not found in 'Không tìm thấy xe có giá mua gồm pin đã xác minh trong ngân sách này.'
+
+======================================================================
+FAIL: test_budget_comparison_recomputes_without_extra_numeric_faq (test_flow.FlowTests.test_budget_comparison_recomputes_without_extra_numeric_faq)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 370, in test_budget_comparison_recomputes_without_extra_numeric_faq
+    self.assertEqual(self.store.stats()["items"], 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_budget_followup_keeps_factual_vehicle_context_until_recommendation (test_flow.FlowTests.test_budget_followup_keeps_factual_vehicle_context_until_recommendation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 378, in test_budget_followup_keeps_factual_vehicle_context_until_recommendation
+    self.assertIn("không có xe đủ điều kiện", shopping_followup["answer"])
+AssertionError: 'không có xe đủ điều kiện' not found in 'Không tìm thấy xe có giá mua gồm pin đã xác minh trong ngân sách này.'
+
+======================================================================
+FAIL: test_catalog_name_variants_list_and_followup_context (test_flow.FlowTests.test_catalog_name_variants_list_and_followup_context)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 214, in test_catalog_name_variants_list_and_followup_context
+    self.assertEqual(narrower["units"][0]["intent"], "variants")
+AssertionError: 'price' != 'variants'
+- price
++ variants
+
+
+======================================================================
+FAIL: test_general_vehicle_information_uses_verified_facts (test_flow.FlowTests.test_general_vehicle_information_uses_verified_facts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 322, in test_general_vehicle_information_uses_verified_facts
+    self.assertEqual(again["route"], "faq_hit")
+AssertionError: 'source_lookup' != 'faq_hit'
+- source_lookup
++ faq_hit
+
+
+======================================================================
+FAIL: test_grounded_price_deduplicates_and_hits (test_flow.FlowTests.test_grounded_price_deduplicates_and_hits)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 91, in test_grounded_price_deduplicates_and_hits
+    self.assertEqual(second["route"], "faq_hit")
+AssertionError: 'source_lookup' != 'faq_hit'
+- source_lookup
++ faq_hit
+
+
+======================================================================
+FAIL: test_live_calls_jev_even_on_validated_faq_hit (test_flow.FlowTests.test_live_calls_jev_even_on_validated_faq_hit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 403, in test_live_calls_jev_even_on_validated_faq_hit
+    self.assertEqual(result["route"], "faq_hit")
+AssertionError: 'source_lookup' != 'faq_hit'
+- source_lookup
++ faq_hit
+
+
+======================================================================
+FAIL: test_low_confidence_jev_keeps_explicit_daily_recommendation (test_flow.FlowTests.test_low_confidence_jev_keeps_explicit_daily_recommendation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 294, in test_low_confidence_jev_keeps_explicit_daily_recommendation
+    self.assertEqual(jev.calls, 2)
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_negated_feature_never_shares_faq (test_flow.FlowTests.test_negated_feature_never_shares_faq)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 106, in test_negated_feature_never_shares_faq
+    self.assertEqual(self.store.stats()["items"], 2)
+AssertionError: 0 != 2
+
+======================================================================
+FAIL: test_profile_followup_uses_ai_interpretation_after_low_confidence_jev (test_flow.FlowTests.test_profile_followup_uses_ai_interpretation_after_low_confidence_jev)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 267, in test_profile_followup_uses_ai_interpretation_after_low_confidence_jev
+    self.assertIn("8,000,000 VNĐ", repeated["answer"])
+AssertionError: '8,000,000 VNĐ' not found in 'Không tìm thấy xe có giá mua gồm pin đã xác minh trong ngân sách này.'
+
+======================================================================
+FAIL: test_profile_is_session_only_and_purchase_waits_for_budget (test_flow.FlowTests.test_profile_is_session_only_and_purchase_waits_for_budget)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 118, in test_profile_is_session_only_and_purchase_waits_for_budget
+    self.assertEqual(result["route"], "needs_info")
+AssertionError: 'clarify' != 'needs_info'
+- clarify
++ needs_info
+
+
+======================================================================
+FAIL: test_university_student_profile_stays_distinct_from_school_student (test_flow.FlowTests.test_university_student_profile_stays_distinct_from_school_student)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_flow.py", line 154, in test_university_student_profile_stays_distinct_from_school_student
+    self.assertEqual(picks["route"], "computed")
+AssertionError: 'clarify' != 'computed'
+- clarify
++ computed
+
+
+======================================================================
+FAIL: test_runtime_records_proposal_without_applying (test_grounded_writer.GroundedWriterTests.test_runtime_records_proposal_without_applying)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_grounded_writer.py", line 46, in test_runtime_records_proposal_without_applying
+    self.assertEqual(result['writer']['acceptance'],'pending_part_13')
+AssertionError: 'rejected' != 'pending_part_13'
+- rejected
++ pending_part_13
+
+
+======================================================================
+FAIL: test_conflicting_budgets_do_not_collapse_to_one_amount (test_queryframe_planner.QueryFramePlannerTests.test_conflicting_budgets_do_not_collapse_to_one_amount)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_queryframe_planner.py", line 286, in test_conflicting_budgets_do_not_collapse_to_one_amount
+    self.assertEqual(result["route"], "needs_info")
+AssertionError: 'multi' != 'needs_info'
+- multi
++ needs_info
+
+
+======================================================================
+FAIL: test_verified_money_roles_are_distinct_and_session_only (test_queryframe_planner.QueryFramePlannerTests.test_verified_money_roles_are_distinct_and_session_only) (role='down_payment')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_queryframe_planner.py", line 134, in test_verified_money_roles_are_distinct_and_session_only
+    self.assertEqual(result["decision"]["source"], "query_frame")
+AssertionError: 'installment_policy' != 'query_frame'
+- installment_policy
++ query_frame
+
+
+======================================================================
+FAIL: test_verified_money_roles_are_distinct_and_session_only (test_queryframe_planner.QueryFramePlannerTests.test_verified_money_roles_are_distinct_and_session_only) (role='monthly_payment_limit')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_queryframe_planner.py", line 134, in test_verified_money_roles_are_distinct_and_session_only
+    self.assertEqual(result["decision"]["source"], "query_frame")
+AssertionError: 'installment_policy' != 'query_frame'
+- installment_policy
++ query_frame
+
+
+======================================================================
+FAIL: test_timeout_and_contradiction_fall_back_to_ai (test_routing.RoutingTests.test_timeout_and_contradiction_fall_back_to_ai) (failure=None, select=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_routing.py", line 153, in test_timeout_and_contradiction_fall_back_to_ai
+    self.assertEqual(result["decision"]["routing"]["reason"],
+AssertionError: 'domain_signal_conflicts_with_unrelated' != 'jev_fallback_uncertain'
+- domain_signal_conflicts_with_unrelated
++ jev_fallback_uncertain
+
+
+======================================================================
+FAIL: test_valid_hit_has_one_branch_and_skips_writer (test_routing.RoutingTests.test_valid_hit_has_one_branch_and_skips_writer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_routing.py", line 88, in test_valid_hit_has_one_branch_and_skips_writer
+    self.assertEqual(result["route"], "faq_hit")
+AssertionError: 'source_lookup' != 'faq_hit'
+- source_lookup
++ faq_hit
+
+
+----------------------------------------------------------------------
+Ran 208 tests in 2.442s
+
+FAILED (failures=50, errors=4)

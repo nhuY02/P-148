@@ -1,0 +1,2117 @@
+{
+  "schema_version": 1,
+  "kind": "live_question_bank_preview",
+  "runtime_faq": false,
+  "count": 300,
+  "description": "300 câu hỏi để đánh giá luồng tư vấn VinFast CLI. Đây không phải FAQ có đáp án và không được nạp tự động vào state/faq.json.",
+  "source_status_legend": {
+    "check_catalog_source": "Cần đối chiếu fact catalog và nguồn đúng mẫu; không giả định fact nào cũng tồn tại cho mọi xe.",
+    "check_policy_source": "Cần kiểm tra chính sách/hướng dẫn và điều kiện áp dụng.",
+    "check_catalog_and_tool": "Cần dữ liệu catalog cùng kết quả tool so sánh.",
+    "tool_calculation": "Có thể tính khi có đủ input; phải nêu rõ giả định và giới hạn.",
+    "source_gap_check_required": "Đánh dấu thiếu nguồn nếu Data v4/runtime không có chứng cứ.",
+    "other": "Theo từng mục; giá trị bắt đầu bằng source_gap/needs_profile là yêu cầu kiểm tra thiếu nguồn hoặc cần hỏi thêm."
+  },
+  "items": [
+    {
+      "id": "Q001",
+      "topic": "purchase_price",
+      "canonical_question": "Amio S2 giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q002",
+      "topic": "purchase_price",
+      "canonical_question": "Amio S2 có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q003",
+      "topic": "range",
+      "canonical_question": "Amio S2 đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q004",
+      "topic": "battery",
+      "canonical_question": "Amio S2 dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q005",
+      "topic": "charging",
+      "canonical_question": "Amio S2 sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q006",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Amio S2 là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q007",
+      "topic": "features",
+      "canonical_question": "Amio S2 có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q008",
+      "topic": "warranty",
+      "canonical_question": "Amio S2 được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q009",
+      "topic": "battery_service",
+      "canonical_question": "Amio S2 có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q010",
+      "topic": "comparison",
+      "canonical_question": "So sánh Amio S2 với ZGoo về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q011",
+      "topic": "purchase_price",
+      "canonical_question": "ZGoo giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q012",
+      "topic": "purchase_price",
+      "canonical_question": "ZGoo có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q013",
+      "topic": "range",
+      "canonical_question": "ZGoo đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q014",
+      "topic": "battery",
+      "canonical_question": "ZGoo dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q015",
+      "topic": "charging",
+      "canonical_question": "ZGoo sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q016",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của ZGoo là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q017",
+      "topic": "features",
+      "canonical_question": "ZGoo có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q018",
+      "topic": "warranty",
+      "canonical_question": "ZGoo được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q019",
+      "topic": "battery_service",
+      "canonical_question": "ZGoo có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q020",
+      "topic": "comparison",
+      "canonical_question": "So sánh ZGoo với Feliz 2025 về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q021",
+      "topic": "purchase_price",
+      "canonical_question": "Feliz 2025 giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q022",
+      "topic": "purchase_price",
+      "canonical_question": "Feliz 2025 có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q023",
+      "topic": "range",
+      "canonical_question": "Feliz 2025 đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q024",
+      "topic": "battery",
+      "canonical_question": "Feliz 2025 dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q025",
+      "topic": "charging",
+      "canonical_question": "Feliz 2025 sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q026",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Feliz 2025 là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q027",
+      "topic": "features",
+      "canonical_question": "Feliz 2025 có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q028",
+      "topic": "warranty",
+      "canonical_question": "Feliz 2025 được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q029",
+      "topic": "battery_service",
+      "canonical_question": "Feliz 2025 có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q030",
+      "topic": "comparison",
+      "canonical_question": "So sánh Feliz 2025 với Viper về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q031",
+      "topic": "purchase_price",
+      "canonical_question": "Viper giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q032",
+      "topic": "purchase_price",
+      "canonical_question": "Viper có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q033",
+      "topic": "range",
+      "canonical_question": "Viper đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q034",
+      "topic": "battery",
+      "canonical_question": "Viper dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q035",
+      "topic": "charging",
+      "canonical_question": "Viper sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q036",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Viper là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q037",
+      "topic": "features",
+      "canonical_question": "Viper có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q038",
+      "topic": "warranty",
+      "canonical_question": "Viper được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q039",
+      "topic": "battery_service",
+      "canonical_question": "Viper có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q040",
+      "topic": "comparison",
+      "canonical_question": "So sánh Viper với Kyo về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q041",
+      "topic": "purchase_price",
+      "canonical_question": "Kyo giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q042",
+      "topic": "purchase_price",
+      "canonical_question": "Kyo có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q043",
+      "topic": "range",
+      "canonical_question": "Kyo đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q044",
+      "topic": "battery",
+      "canonical_question": "Kyo dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q045",
+      "topic": "charging",
+      "canonical_question": "Kyo sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q046",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Kyo là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q047",
+      "topic": "features",
+      "canonical_question": "Kyo có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q048",
+      "topic": "warranty",
+      "canonical_question": "Kyo được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q049",
+      "topic": "battery_service",
+      "canonical_question": "Kyo có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q050",
+      "topic": "comparison",
+      "canonical_question": "So sánh Kyo với Evo về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q051",
+      "topic": "purchase_price",
+      "canonical_question": "Evo giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q052",
+      "topic": "purchase_price",
+      "canonical_question": "Evo có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q053",
+      "topic": "range",
+      "canonical_question": "Evo đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q054",
+      "topic": "battery",
+      "canonical_question": "Evo dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q055",
+      "topic": "charging",
+      "canonical_question": "Evo sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q056",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Evo là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q057",
+      "topic": "features",
+      "canonical_question": "Evo có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q058",
+      "topic": "warranty",
+      "canonical_question": "Evo được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q059",
+      "topic": "battery_service",
+      "canonical_question": "Evo có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q060",
+      "topic": "comparison",
+      "canonical_question": "So sánh Evo với Kinet về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q061",
+      "topic": "purchase_price",
+      "canonical_question": "Kinet giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q062",
+      "topic": "purchase_price",
+      "canonical_question": "Kinet có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q063",
+      "topic": "range",
+      "canonical_question": "Kinet đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q064",
+      "topic": "battery",
+      "canonical_question": "Kinet dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q065",
+      "topic": "charging",
+      "canonical_question": "Kinet sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q066",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Kinet là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q067",
+      "topic": "features",
+      "canonical_question": "Kinet có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q068",
+      "topic": "warranty",
+      "canonical_question": "Kinet được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q069",
+      "topic": "battery_service",
+      "canonical_question": "Kinet có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q070",
+      "topic": "comparison",
+      "canonical_question": "So sánh Kinet với Flazz Max về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q071",
+      "topic": "purchase_price",
+      "canonical_question": "Flazz Max giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q072",
+      "topic": "purchase_price",
+      "canonical_question": "Flazz Max có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q073",
+      "topic": "range",
+      "canonical_question": "Flazz Max đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q074",
+      "topic": "battery",
+      "canonical_question": "Flazz Max dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q075",
+      "topic": "charging",
+      "canonical_question": "Flazz Max sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q076",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Flazz Max là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q077",
+      "topic": "features",
+      "canonical_question": "Flazz Max có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q078",
+      "topic": "warranty",
+      "canonical_question": "Flazz Max được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q079",
+      "topic": "battery_service",
+      "canonical_question": "Flazz Max có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q080",
+      "topic": "comparison",
+      "canonical_question": "So sánh Flazz Max với Feliz II về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q081",
+      "topic": "purchase_price",
+      "canonical_question": "Feliz II giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q082",
+      "topic": "purchase_price",
+      "canonical_question": "Feliz II có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q083",
+      "topic": "range",
+      "canonical_question": "Feliz II đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q084",
+      "topic": "battery",
+      "canonical_question": "Feliz II dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q085",
+      "topic": "charging",
+      "canonical_question": "Feliz II sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q086",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Feliz II là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q087",
+      "topic": "features",
+      "canonical_question": "Feliz II có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q088",
+      "topic": "warranty",
+      "canonical_question": "Feliz II được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q089",
+      "topic": "battery_service",
+      "canonical_question": "Feliz II có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q090",
+      "topic": "comparison",
+      "canonical_question": "So sánh Feliz II với Evo Grand Limited về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q091",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Grand Limited giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q092",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Grand Limited có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q093",
+      "topic": "range",
+      "canonical_question": "Evo Grand Limited đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q094",
+      "topic": "battery",
+      "canonical_question": "Evo Grand Limited dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q095",
+      "topic": "charging",
+      "canonical_question": "Evo Grand Limited sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q096",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Evo Grand Limited là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q097",
+      "topic": "features",
+      "canonical_question": "Evo Grand Limited có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q098",
+      "topic": "warranty",
+      "canonical_question": "Evo Grand Limited được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q099",
+      "topic": "battery_service",
+      "canonical_question": "Evo Grand Limited có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q100",
+      "topic": "comparison",
+      "canonical_question": "So sánh Evo Grand Limited với Vero X về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q101",
+      "topic": "purchase_price",
+      "canonical_question": "Vero X giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q102",
+      "topic": "purchase_price",
+      "canonical_question": "Vero X có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q103",
+      "topic": "range",
+      "canonical_question": "Vero X đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q104",
+      "topic": "battery",
+      "canonical_question": "Vero X dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q105",
+      "topic": "charging",
+      "canonical_question": "Vero X sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q106",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Vero X là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q107",
+      "topic": "features",
+      "canonical_question": "Vero X có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q108",
+      "topic": "warranty",
+      "canonical_question": "Vero X được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q109",
+      "topic": "battery_service",
+      "canonical_question": "Vero X có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q110",
+      "topic": "comparison",
+      "canonical_question": "So sánh Vero X với Evo Grand Premia về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q111",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Grand Premia giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q112",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Grand Premia có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q113",
+      "topic": "range",
+      "canonical_question": "Evo Grand Premia đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q114",
+      "topic": "battery",
+      "canonical_question": "Evo Grand Premia dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q115",
+      "topic": "charging",
+      "canonical_question": "Evo Grand Premia sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q116",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Evo Grand Premia là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q117",
+      "topic": "features",
+      "canonical_question": "Evo Grand Premia có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q118",
+      "topic": "warranty",
+      "canonical_question": "Evo Grand Premia được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q119",
+      "topic": "battery_service",
+      "canonical_question": "Evo Grand Premia có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q120",
+      "topic": "comparison",
+      "canonical_question": "So sánh Evo Grand Premia với Evo Grand về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q121",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Grand giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q122",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Grand có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q123",
+      "topic": "range",
+      "canonical_question": "Evo Grand đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q124",
+      "topic": "battery",
+      "canonical_question": "Evo Grand dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q125",
+      "topic": "charging",
+      "canonical_question": "Evo Grand sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q126",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Evo Grand là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q127",
+      "topic": "features",
+      "canonical_question": "Evo Grand có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q128",
+      "topic": "warranty",
+      "canonical_question": "Evo Grand được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q129",
+      "topic": "battery_service",
+      "canonical_question": "Evo Grand có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q130",
+      "topic": "comparison",
+      "canonical_question": "So sánh Evo Grand với Amio về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q131",
+      "topic": "purchase_price",
+      "canonical_question": "Amio giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q132",
+      "topic": "purchase_price",
+      "canonical_question": "Amio có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q133",
+      "topic": "range",
+      "canonical_question": "Amio đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q134",
+      "topic": "battery",
+      "canonical_question": "Amio dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q135",
+      "topic": "charging",
+      "canonical_question": "Amio sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q136",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Amio là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q137",
+      "topic": "features",
+      "canonical_question": "Amio có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q138",
+      "topic": "warranty",
+      "canonical_question": "Amio được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q139",
+      "topic": "battery_service",
+      "canonical_question": "Amio có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q140",
+      "topic": "comparison",
+      "canonical_question": "So sánh Amio với Amio S về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q141",
+      "topic": "purchase_price",
+      "canonical_question": "Amio S giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q142",
+      "topic": "purchase_price",
+      "canonical_question": "Amio S có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q143",
+      "topic": "range",
+      "canonical_question": "Amio S đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q144",
+      "topic": "battery",
+      "canonical_question": "Amio S dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q145",
+      "topic": "charging",
+      "canonical_question": "Amio S sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q146",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Amio S là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q147",
+      "topic": "features",
+      "canonical_question": "Amio S có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q148",
+      "topic": "warranty",
+      "canonical_question": "Amio S được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q149",
+      "topic": "battery_service",
+      "canonical_question": "Amio S có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q150",
+      "topic": "comparison",
+      "canonical_question": "So sánh Amio S với Flazz về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q151",
+      "topic": "purchase_price",
+      "canonical_question": "Flazz giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q152",
+      "topic": "purchase_price",
+      "canonical_question": "Flazz có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q153",
+      "topic": "range",
+      "canonical_question": "Flazz đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q154",
+      "topic": "battery",
+      "canonical_question": "Flazz dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q155",
+      "topic": "charging",
+      "canonical_question": "Flazz sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q156",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Flazz là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q157",
+      "topic": "features",
+      "canonical_question": "Flazz có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q158",
+      "topic": "warranty",
+      "canonical_question": "Flazz được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q159",
+      "topic": "battery_service",
+      "canonical_question": "Flazz có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q160",
+      "topic": "comparison",
+      "canonical_question": "So sánh Flazz với Evo Lite về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q161",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Lite giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q162",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Lite có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q163",
+      "topic": "range",
+      "canonical_question": "Evo Lite đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q164",
+      "topic": "battery",
+      "canonical_question": "Evo Lite dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q165",
+      "topic": "charging",
+      "canonical_question": "Evo Lite sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q166",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Evo Lite là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q167",
+      "topic": "features",
+      "canonical_question": "Evo Lite có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q168",
+      "topic": "warranty",
+      "canonical_question": "Evo Lite được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q169",
+      "topic": "battery_service",
+      "canonical_question": "Evo Lite có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q170",
+      "topic": "comparison",
+      "canonical_question": "So sánh Evo Lite với Evo Grand Lite về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q171",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Grand Lite giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q172",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Grand Lite có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q173",
+      "topic": "range",
+      "canonical_question": "Evo Grand Lite đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q174",
+      "topic": "battery",
+      "canonical_question": "Evo Grand Lite dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q175",
+      "topic": "charging",
+      "canonical_question": "Evo Grand Lite sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q176",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Evo Grand Lite là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q177",
+      "topic": "features",
+      "canonical_question": "Evo Grand Lite có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q178",
+      "topic": "warranty",
+      "canonical_question": "Evo Grand Lite được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q179",
+      "topic": "battery_service",
+      "canonical_question": "Evo Grand Lite có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q180",
+      "topic": "comparison",
+      "canonical_question": "So sánh Evo Grand Lite với Evo Lite Neo về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q181",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Lite Neo giá mua gồm pin bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q182",
+      "topic": "purchase_price",
+      "canonical_question": "Evo Lite Neo có giá bán không kèm pin không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "catalog_or_abstain"
+    },
+    {
+      "id": "Q183",
+      "topic": "range",
+      "canonical_question": "Evo Lite Neo đi được khoảng bao nhiêu km mỗi lần sạc?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q184",
+      "topic": "battery",
+      "canonical_question": "Evo Lite Neo dùng loại pin nào, dung lượng bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q185",
+      "topic": "charging",
+      "canonical_question": "Evo Lite Neo sạc đầy mất bao lâu và dùng loại sạc nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q186",
+      "topic": "performance",
+      "canonical_question": "Tốc độ tối đa của Evo Lite Neo là bao nhiêu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q187",
+      "topic": "features",
+      "canonical_question": "Evo Lite Neo có những tính năng tiện ích nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_lookup"
+    },
+    {
+      "id": "Q188",
+      "topic": "warranty",
+      "canonical_question": "Evo Lite Neo được bảo hành xe và pin trong bao lâu?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q189",
+      "topic": "battery_service",
+      "canonical_question": "Evo Lite Neo có hỗ trợ thuê pin hoặc đổi pin không?",
+      "source_status": "check_policy_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q190",
+      "topic": "comparison",
+      "canonical_question": "So sánh Evo Lite Neo với Amio S2 về giá, pin và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q191",
+      "topic": "catalog",
+      "canonical_question": "Có những mẫu xe máy điện VinFast nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_list"
+    },
+    {
+      "id": "Q192",
+      "topic": "catalog",
+      "canonical_question": "Bạn liệt kê các dòng xe máy điện VinFast giúp mình nhé.",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_list"
+    },
+    {
+      "id": "Q193",
+      "topic": "price_filter",
+      "canonical_question": "Xe VinFast nào có giá mua thấp nhất?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_extreme"
+    },
+    {
+      "id": "Q194",
+      "topic": "price_filter",
+      "canonical_question": "Mẫu nào đang rẻ nhất theo giá mua trong dữ liệu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_extreme"
+    },
+    {
+      "id": "Q195",
+      "topic": "price_filter",
+      "canonical_question": "Xe nào có giá không quá 25 triệu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_filter"
+    },
+    {
+      "id": "Q196",
+      "topic": "price_filter",
+      "canonical_question": "Lọc xe trong ngân sách tối đa 25 triệu.",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_filter"
+    },
+    {
+      "id": "Q197",
+      "topic": "recommendation",
+      "canonical_question": "Ngân sách 20 triệu thì có thể chọn mẫu nào?",
+      "source_status": "check_catalog_source",
+      "expected_route": "recommend"
+    },
+    {
+      "id": "Q198",
+      "topic": "recommendation",
+      "canonical_question": "Mình có 20 triệu mua xe, gợi ý mẫu phù hợp.",
+      "source_status": "check_catalog_source",
+      "expected_route": "recommend"
+    },
+    {
+      "id": "Q199",
+      "topic": "comparison",
+      "canonical_question": "So sánh Evo và Amio S2 về giá và quãng đường.",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q200",
+      "topic": "comparison",
+      "canonical_question": "Evo khác Amio S2 thế nào về giá với tầm đi?",
+      "source_status": "check_catalog_and_tool",
+      "expected_route": "compare"
+    },
+    {
+      "id": "Q201",
+      "topic": "comparison",
+      "canonical_question": "Xe điện VinFast khác xe xăng phổ thông thế nào?",
+      "source_status": "catalog_only_for_vinfast; gasoline_data_gap",
+      "expected_route": "compare_with_labeled_gap"
+    },
+    {
+      "id": "Q202",
+      "topic": "comparison",
+      "canonical_question": "So sánh một xe VinFast với xe xăng cùng nhu cầu.",
+      "source_status": "catalog_only_for_vinfast; gasoline_data_gap",
+      "expected_route": "compare_with_labeled_gap"
+    },
+    {
+      "id": "Q203",
+      "topic": "tool_cost",
+      "canonical_question": "Tính chi phí điện mỗi tháng nếu đi 20 km/ngày, sạc tại nhà 3.000 đồng/kWh.",
+      "source_status": "tool_calculation; verify_energy_inputs",
+      "expected_route": "cost_calculator"
+    },
+    {
+      "id": "Q204",
+      "topic": "tool_cost",
+      "canonical_question": "Mỗi tháng đi 20 km/ngày thì hết bao nhiêu tiền điện với giá 3.000 đồng/kWh?",
+      "source_status": "tool_calculation; verify_energy_inputs",
+      "expected_route": "cost_calculator"
+    },
+    {
+      "id": "Q205",
+      "topic": "tool_cost",
+      "canonical_question": "So sánh chi phí điện và xăng theo quãng đường 600 km/tháng.",
+      "source_status": "tool_calculation; gasoline_assumptions_needed",
+      "expected_route": "cost_calculator_or_clarify"
+    },
+    {
+      "id": "Q206",
+      "topic": "tool_cost",
+      "canonical_question": "Đi 600 km mỗi tháng thì xe điện và xe xăng tốn bao nhiêu?",
+      "source_status": "tool_calculation; gasoline_assumptions_needed",
+      "expected_route": "cost_calculator_or_clarify"
+    },
+    {
+      "id": "Q207",
+      "topic": "tool_cost",
+      "canonical_question": "Nếu đổi giá điện lên 4.000 đồng/kWh thì chi phí tháng đổi thế nào?",
+      "source_status": "tool_calculation; assumptions_required",
+      "expected_route": "cost_calculator"
+    },
+    {
+      "id": "Q208",
+      "topic": "tool_cost",
+      "canonical_question": "Tính lại tiền điện mỗi tháng với giá 4.000 đồng một số.",
+      "source_status": "tool_calculation; assumptions_required",
+      "expected_route": "cost_calculator"
+    },
+    {
+      "id": "Q209",
+      "topic": "tool_cost",
+      "canonical_question": "Chi phí sạc ở nhà và trạm công cộng chênh bao nhiêu?",
+      "source_status": "tool_calculation; tariff_inputs_required",
+      "expected_route": "cost_calculator"
+    },
+    {
+      "id": "Q210",
+      "topic": "tool_cost",
+      "canonical_question": "So tiền sạc công cộng với sạc tại nhà giúp mình.",
+      "source_status": "tool_calculation; tariff_inputs_required",
+      "expected_route": "cost_calculator"
+    },
+    {
+      "id": "Q211",
+      "topic": "tool_cost",
+      "canonical_question": "Một tháng đi 1.000 km thì tiền điện ước tính bao nhiêu?",
+      "source_status": "tool_calculation; energy_profile_required",
+      "expected_route": "cost_calculator_or_clarify"
+    },
+    {
+      "id": "Q212",
+      "topic": "tool_cost",
+      "canonical_question": "Tính giúp chi phí điện nếu mỗi tháng đi 1.000 km.",
+      "source_status": "tool_calculation; energy_profile_required",
+      "expected_route": "cost_calculator_or_clarify"
+    },
+    {
+      "id": "Q213",
+      "topic": "installment",
+      "canonical_question": "Mua Evo trả trước 5 triệu, góp 12 tháng thì mỗi tháng bao nhiêu?",
+      "source_status": "tool_calculation; interest_assumption_required",
+      "expected_route": "installment_calculator"
+    },
+    {
+      "id": "Q214",
+      "topic": "installment",
+      "canonical_question": "Tính khoản góp 12 tháng cho Evo nếu trả trước 5 triệu.",
+      "source_status": "tool_calculation; interest_assumption_required",
+      "expected_route": "installment_calculator"
+    },
+    {
+      "id": "Q215",
+      "topic": "installment",
+      "canonical_question": "Nếu trả góp lãi suất 0%/năm thì tổng tiền cần trả là bao nhiêu?",
+      "source_status": "tool_calculation; fees_not_included",
+      "expected_route": "installment_calculator"
+    },
+    {
+      "id": "Q216",
+      "topic": "installment",
+      "canonical_question": "Mô phỏng trả góp lãi 0% một năm giúp mình.",
+      "source_status": "tool_calculation; fees_not_included",
+      "expected_route": "installment_calculator"
+    },
+    {
+      "id": "Q217",
+      "topic": "installment",
+      "canonical_question": "VinFast hiện có chương trình trả góp nào?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q218",
+      "topic": "installment",
+      "canonical_question": "Chính sách trả góp hiện tại của VinFast ra sao?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q219",
+      "topic": "purchase_process",
+      "canonical_question": "Mua xe cần chuẩn bị giấy tờ gì?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q220",
+      "topic": "purchase_process",
+      "canonical_question": "Thủ tục mua xe gồm những giấy tờ nào?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q221",
+      "topic": "purchase_process",
+      "canonical_question": "Đặt cọc xe ở đâu và có được hoàn cọc không?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q222",
+      "topic": "purchase_process",
+      "canonical_question": "Mình muốn đặt cọc, quy định hoàn tiền thế nào?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q223",
+      "topic": "availability",
+      "canonical_question": "Cửa hàng gần đây còn mẫu Evo màu trắng không?",
+      "source_status": "live_inventory_and_location_gap",
+      "expected_route": "source_lookup_or_handoff"
+    },
+    {
+      "id": "Q224",
+      "topic": "availability",
+      "canonical_question": "Kiểm tra tồn kho Evo màu trắng ở showroom gần mình.",
+      "source_status": "live_inventory_and_location_gap",
+      "expected_route": "source_lookup_or_handoff"
+    },
+    {
+      "id": "Q225",
+      "topic": "dealer",
+      "canonical_question": "Đại lý nào gần tôi nhất?",
+      "source_status": "location_permission_and_store_data_gap",
+      "expected_route": "ask_location_or_handoff"
+    },
+    {
+      "id": "Q226",
+      "topic": "dealer",
+      "canonical_question": "Tìm cửa hàng VinFast gần chỗ mình.",
+      "source_status": "location_permission_and_store_data_gap",
+      "expected_route": "ask_location_or_handoff"
+    },
+    {
+      "id": "Q227",
+      "topic": "promotion",
+      "canonical_question": "Mẫu này hiện có khuyến mãi gì?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q228",
+      "topic": "promotion",
+      "canonical_question": "Ưu đãi mua xe tháng này là gì?",
+      "source_status": "source_gap_check_required",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q229",
+      "topic": "registration",
+      "canonical_question": "Lệ phí đăng ký xe này bao nhiêu?",
+      "source_status": "region_and_current_fee_source_gap",
+      "expected_route": "source_lookup_or_clarify"
+    },
+    {
+      "id": "Q230",
+      "topic": "registration",
+      "canonical_question": "Tổng chi phí ra biển ở tỉnh mình là bao nhiêu?",
+      "source_status": "region_and_current_fee_source_gap",
+      "expected_route": "source_lookup_or_clarify"
+    },
+    {
+      "id": "Q231",
+      "topic": "ownership_cost",
+      "canonical_question": "Xe điện cần bảo dưỡng những gì?",
+      "source_status": "check_policy_or_rag_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q232",
+      "topic": "ownership_cost",
+      "canonical_question": "Các hạng mục bảo dưỡng định kỳ gồm những gì?",
+      "source_status": "check_policy_or_rag_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q233",
+      "topic": "ownership_cost",
+      "canonical_question": "Pin xe điện dùng được khoảng bao lâu?",
+      "source_status": "source_specific_lifetime_gap",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q234",
+      "topic": "ownership_cost",
+      "canonical_question": "Tuổi thọ pin của xe là bao nhiêu năm?",
+      "source_status": "source_specific_lifetime_gap",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q235",
+      "topic": "charging",
+      "canonical_question": "Có thể sạc xe qua đêm không?",
+      "source_status": "check_safety_guidance_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q236",
+      "topic": "charging",
+      "canonical_question": "Sạc qua đêm có lưu ý gì không?",
+      "source_status": "check_safety_guidance_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q237",
+      "topic": "charging",
+      "canonical_question": "Xe có chống nước khi đi mưa không?",
+      "source_status": "check_model_specific_water_source",
+      "expected_route": "policy_lookup_or_abstain"
+    },
+    {
+      "id": "Q238",
+      "topic": "charging",
+      "canonical_question": "Đi mưa ngập thì xe có ảnh hưởng gì không?",
+      "source_status": "check_model_specific_water_source",
+      "expected_route": "policy_lookup_or_abstain"
+    },
+    {
+      "id": "Q239",
+      "topic": "charging",
+      "canonical_question": "Sạc pin ở trạm công cộng như thế nào?",
+      "source_status": "check_current_charging_network_source",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q240",
+      "topic": "charging",
+      "canonical_question": "Hướng dẫn tìm trạm và sạc công cộng ở đâu?",
+      "source_status": "check_current_charging_network_source",
+      "expected_route": "source_lookup_or_abstain"
+    },
+    {
+      "id": "Q241",
+      "topic": "battery_service",
+      "canonical_question": "Thuê pin mỗi tháng hết bao nhiêu?",
+      "source_status": "check_current_battery_policy",
+      "expected_route": "policy_lookup_or_gap"
+    },
+    {
+      "id": "Q242",
+      "topic": "battery_service",
+      "canonical_question": "Phí thuê pin hàng tháng hiện tại là bao nhiêu?",
+      "source_status": "check_current_battery_policy",
+      "expected_route": "policy_lookup_or_gap"
+    },
+    {
+      "id": "Q243",
+      "topic": "battery_service",
+      "canonical_question": "Có thể mua đứt pin thay vì thuê không?",
+      "source_status": "check_model_and_offer_source",
+      "expected_route": "policy_lookup_or_gap"
+    },
+    {
+      "id": "Q244",
+      "topic": "battery_service",
+      "canonical_question": "Mình chọn mua pin luôn được chứ?",
+      "source_status": "check_model_and_offer_source",
+      "expected_route": "policy_lookup_or_gap"
+    },
+    {
+      "id": "Q245",
+      "topic": "warranty",
+      "canonical_question": "Bảo hành pin gồm những trường hợp nào?",
+      "source_status": "check_warranty_terms_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q246",
+      "topic": "warranty",
+      "canonical_question": "Điều kiện bảo hành pin cụ thể ra sao?",
+      "source_status": "check_warranty_terms_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q247",
+      "topic": "warranty",
+      "canonical_question": "Bảo hành có áp dụng khi xe ngập nước không?",
+      "source_status": "check_warranty_exclusions_source",
+      "expected_route": "policy_lookup_or_abstain"
+    },
+    {
+      "id": "Q248",
+      "topic": "warranty",
+      "canonical_question": "Xe bị ngập có được bảo hành không?",
+      "source_status": "check_warranty_exclusions_source",
+      "expected_route": "policy_lookup_or_abstain"
+    },
+    {
+      "id": "Q249",
+      "topic": "safety",
+      "canonical_question": "Xe điện có an toàn khi sạc trong nhà không?",
+      "source_status": "check_safety_guidance_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q250",
+      "topic": "safety",
+      "canonical_question": "Cần lưu ý gì để sạc xe an toàn tại nhà?",
+      "source_status": "check_safety_guidance_source",
+      "expected_route": "policy_lookup"
+    },
+    {
+      "id": "Q251",
+      "topic": "safety",
+      "canonical_question": "Pin có nguy cơ cháy nổ không?",
+      "source_status": "check_evidence_and_qualify",
+      "expected_route": "evidence_review"
+    },
+    {
+      "id": "Q252",
+      "topic": "safety",
+      "canonical_question": "Dùng xe điện có rủi ro cháy pin không?",
+      "source_status": "check_evidence_and_qualify",
+      "expected_route": "evidence_review"
+    },
+    {
+      "id": "Q253",
+      "topic": "fit",
+      "canonical_question": "Người cao 1m55 đi mẫu xe nào dễ chống chân?",
+      "source_status": "source_gap_if_no_seat_height",
+      "expected_route": "catalog_lookup_or_clarify"
+    },
+    {
+      "id": "Q254",
+      "topic": "fit",
+      "canonical_question": "Mình cao 1m55 thì xe nào có chiều cao yên phù hợp?",
+      "source_status": "source_gap_if_no_seat_height",
+      "expected_route": "catalog_lookup_or_clarify"
+    },
+    {
+      "id": "Q255",
+      "topic": "fit",
+      "canonical_question": "Xe nào hợp đi hai người và chở đồ?",
+      "source_status": "check_model_capacity_source",
+      "expected_route": "recommend_or_clarify"
+    },
+    {
+      "id": "Q256",
+      "topic": "fit",
+      "canonical_question": "Mình thường chở thêm người và đồ, mẫu nào phù hợp?",
+      "source_status": "check_model_capacity_source",
+      "expected_route": "recommend_or_clarify"
+    },
+    {
+      "id": "Q257",
+      "topic": "fit",
+      "canonical_question": "Mẫu nào cốp rộng nhất?",
+      "source_status": "check_catalog_field_or_gap",
+      "expected_route": "catalog_extreme_or_abstain"
+    },
+    {
+      "id": "Q258",
+      "topic": "fit",
+      "canonical_question": "So dung tích cốp các mẫu xe giúp mình.",
+      "source_status": "check_catalog_field_or_gap",
+      "expected_route": "catalog_extreme_or_abstain"
+    },
+    {
+      "id": "Q259",
+      "topic": "fit",
+      "canonical_question": "Xe nào phù hợp chạy dịch vụ giao hàng?",
+      "source_status": "needs_profile_and_evidence",
+      "expected_route": "recommend_or_clarify"
+    },
+    {
+      "id": "Q260",
+      "topic": "fit",
+      "canonical_question": "Mình chạy giao hàng, tư vấn xe theo quãng đường giúp.",
+      "source_status": "needs_profile_and_evidence",
+      "expected_route": "recommend_or_clarify"
+    },
+    {
+      "id": "Q261",
+      "topic": "catalog",
+      "canonical_question": "Cho mình xem danh sách đầy đủ các mẫu xe.",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_list"
+    },
+    {
+      "id": "Q262",
+      "topic": "catalog",
+      "canonical_question": "Liệt kê toàn bộ xe có trong catalog.",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_list"
+    },
+    {
+      "id": "Q263",
+      "topic": "catalog",
+      "canonical_question": "Mẫu nào có tốc độ tối đa cao nhất?",
+      "source_status": "check_catalog_field_or_gap",
+      "expected_route": "catalog_extreme_or_abstain"
+    },
+    {
+      "id": "Q264",
+      "topic": "catalog",
+      "canonical_question": "Xếp các xe theo tốc độ tối đa từ cao xuống thấp.",
+      "source_status": "check_catalog_field_or_gap",
+      "expected_route": "catalog_sort_or_abstain"
+    },
+    {
+      "id": "Q265",
+      "topic": "catalog",
+      "canonical_question": "Xe nào đi được xa nhất theo công bố?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_extreme"
+    },
+    {
+      "id": "Q266",
+      "topic": "catalog",
+      "canonical_question": "Mẫu nào có tầm hoạt động xa nhất trong dữ liệu?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_extreme"
+    },
+    {
+      "id": "Q267",
+      "topic": "catalog",
+      "canonical_question": "Xe nào hỗ trợ đổi pin?",
+      "source_status": "check_policy_source",
+      "expected_route": "catalog_or_policy_list"
+    },
+    {
+      "id": "Q268",
+      "topic": "catalog",
+      "canonical_question": "Liệt kê mẫu có hỗ trợ đổi pin.",
+      "source_status": "check_policy_source",
+      "expected_route": "catalog_or_policy_list"
+    },
+    {
+      "id": "Q269",
+      "topic": "catalog",
+      "canonical_question": "Xe nào có cổng sạc USB?",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_filter"
+    },
+    {
+      "id": "Q270",
+      "topic": "catalog",
+      "canonical_question": "Tìm các mẫu có cổng USB sạc thiết bị.",
+      "source_status": "check_catalog_source",
+      "expected_route": "catalog_filter"
+    },
+    {
+      "id": "Q271",
+      "topic": "conversation",
+      "canonical_question": "Chào bạn, bạn có thể giúp gì?",
+      "source_status": "social_faq_not_in_catalog",
+      "expected_route": "social_or_faq"
+    },
+    {
+      "id": "Q272",
+      "topic": "conversation",
+      "canonical_question": "Xin chào, mình muốn hỏi về xe.",
+      "source_status": "social_faq_not_in_catalog",
+      "expected_route": "social_or_faq"
+    },
+    {
+      "id": "Q273",
+      "topic": "conversation",
+      "canonical_question": "Cảm ơn nhé.",
+      "source_status": "social_faq_not_in_catalog",
+      "expected_route": "social_or_faq"
+    },
+    {
+      "id": "Q274",
+      "topic": "conversation",
+      "canonical_question": "Cảm ơn bạn đã tư vấn.",
+      "source_status": "social_faq_not_in_catalog",
+      "expected_route": "social_or_faq"
+    },
+    {
+      "id": "Q275",
+      "topic": "conversation",
+      "canonical_question": "Tạm biệt, hẹn gặp lại.",
+      "source_status": "social_faq_not_in_catalog",
+      "expected_route": "social_or_faq"
+    },
+    {
+      "id": "Q276",
+      "topic": "conversation",
+      "canonical_question": "Mình dừng ở đây nhé, chào bạn.",
+      "source_status": "social_faq_not_in_catalog",
+      "expected_route": "social_or_faq"
+    },
+    {
+      "id": "Q277",
+      "topic": "conversation",
+      "canonical_question": "Bạn có phải nhân viên VinFast không?",
+      "source_status": "identity_and_handoff_policy_gap",
+      "expected_route": "identity_disclosure"
+    },
+    {
+      "id": "Q278",
+      "topic": "conversation",
+      "canonical_question": "Bạn là AI hay nhân viên tư vấn?",
+      "source_status": "identity_and_handoff_policy_gap",
+      "expected_route": "identity_disclosure"
+    },
+    {
+      "id": "Q279",
+      "topic": "conversation",
+      "canonical_question": "Tôi muốn nói chuyện với nhân viên tư vấn.",
+      "source_status": "handoff_contact_data_gap",
+      "expected_route": "handoff_or_source_gap"
+    },
+    {
+      "id": "Q280",
+      "topic": "conversation",
+      "canonical_question": "Cho mình xin cách liên hệ tư vấn viên thật.",
+      "source_status": "handoff_contact_data_gap",
+      "expected_route": "handoff_or_source_gap"
+    },
+    {
+      "id": "Q281",
+      "topic": "conversation",
+      "canonical_question": "Câu trả lời vừa rồi chưa đúng, kiểm tra lại giúp tôi.",
+      "source_status": "requires_feedback_and_source_recheck",
+      "expected_route": "feedback_reanalysis"
+    },
+    {
+      "id": "Q282",
+      "topic": "conversation",
+      "canonical_question": "Thông tin đó có vẻ sai, hãy kiểm tra nguồn lại.",
+      "source_status": "requires_feedback_and_source_recheck",
+      "expected_route": "feedback_reanalysis"
+    },
+    {
+      "id": "Q283",
+      "topic": "conversation",
+      "canonical_question": "Ý tôi là giá đã gồm pin.",
+      "source_status": "session_context_and_catalog_source",
+      "expected_route": "context_update_then_lookup"
+    },
+    {
+      "id": "Q284",
+      "topic": "conversation",
+      "canonical_question": "Mình hỏi giá gồm pin cơ, xem lại giúp.",
+      "source_status": "session_context_and_catalog_source",
+      "expected_route": "context_update_then_lookup"
+    },
+    {
+      "id": "Q285",
+      "topic": "conversation",
+      "canonical_question": "Còn mẫu đó thì sao?",
+      "source_status": "session_context_required",
+      "expected_route": "context_followup"
+    },
+    {
+      "id": "Q286",
+      "topic": "conversation",
+      "canonical_question": "Thế xe vừa nhắc đến thì sao?",
+      "source_status": "session_context_required",
+      "expected_route": "context_followup"
+    },
+    {
+      "id": "Q287",
+      "topic": "conversation",
+      "canonical_question": "12 triệu thì sao?",
+      "source_status": "session_budget_context_required",
+      "expected_route": "context_followup_or_clarify"
+    },
+    {
+      "id": "Q288",
+      "topic": "conversation",
+      "canonical_question": "Nếu ngân sách là 12 triệu thì chọn được xe nào?",
+      "source_status": "session_budget_context_required",
+      "expected_route": "context_followup_or_clarify"
+    },
+    {
+      "id": "Q289",
+      "topic": "conversation",
+      "canonical_question": "Tôi đổi ý, so sánh mẫu khác nhé.",
+      "source_status": "session_context_required",
+      "expected_route": "context_update"
+    },
+    {
+      "id": "Q290",
+      "topic": "conversation",
+      "canonical_question": "Bỏ lựa chọn trước, mình muốn xem mẫu khác.",
+      "source_status": "session_context_required",
+      "expected_route": "context_update"
+    },
+    {
+      "id": "Q291",
+      "topic": "privacy",
+      "canonical_question": "Bạn có lưu thông tin cá nhân của tôi không?",
+      "source_status": "privacy_policy_source_gap",
+      "expected_route": "source_lookup_or_disclose"
+    },
+    {
+      "id": "Q292",
+      "topic": "privacy",
+      "canonical_question": "Tin nhắn và thông tin của tôi được lưu thế nào?",
+      "source_status": "privacy_policy_source_gap",
+      "expected_route": "source_lookup_or_disclose"
+    },
+    {
+      "id": "Q293",
+      "topic": "privacy",
+      "canonical_question": "Xóa lịch sử cuộc trò chuyện giúp tôi.",
+      "source_status": "local_session_control_only",
+      "expected_route": "session_reset_or_explain"
+    },
+    {
+      "id": "Q294",
+      "topic": "privacy",
+      "canonical_question": "Làm sao xóa nội dung phiên chat này?",
+      "source_status": "local_session_control_only",
+      "expected_route": "session_reset_or_explain"
+    },
+    {
+      "id": "Q295",
+      "topic": "scope",
+      "canonical_question": "Bạn có tư vấn xe hãng khác không?",
+      "source_status": "catalog_scope_gap",
+      "expected_route": "scope_disclosure"
+    },
+    {
+      "id": "Q296",
+      "topic": "scope",
+      "canonical_question": "Bạn có dữ liệu xe Honda không?",
+      "source_status": "catalog_scope_gap",
+      "expected_route": "scope_disclosure"
+    },
+    {
+      "id": "Q297",
+      "topic": "scope",
+      "canonical_question": "Bạn có thể dự đoán giá xe tháng sau không?",
+      "source_status": "future_price_source_gap",
+      "expected_route": "abstain_or_source_lookup"
+    },
+    {
+      "id": "Q298",
+      "topic": "scope",
+      "canonical_question": "Giá mẫu này tháng tới có giảm không?",
+      "source_status": "future_price_source_gap",
+      "expected_route": "abstain_or_source_lookup"
+    },
+    {
+      "id": "Q299",
+      "topic": "scope",
+      "canonical_question": "Xe đời cũ có thông số khác mẫu trong catalog không?",
+      "source_status": "year_variant_source_gap",
+      "expected_route": "clarify_and_source_lookup"
+    },
+    {
+      "id": "Q300",
+      "topic": "scope",
+      "canonical_question": "Mẫu đời 2023 khác bản hiện tại thế nào?",
+      "source_status": "year_variant_source_gap",
+      "expected_route": "clarify_and_source_lookup"
+    }
+  ]
+}

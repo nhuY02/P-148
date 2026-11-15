@@ -1,0 +1,1951 @@
+[
+  {
+    "question": "chào, bạn có những loại xe nào",
+    "result": {
+      "answer": "Danh mục hiện có 19 mẫu xe. Dưới đây là bản xem nhanh với 5 mẫu, chưa phải toàn bộ danh sách:\nAmio [1]\nEvo [2]\nFeliz 2025 [3]\nFlazz [4]\nKinet [5]\nBạn muốn tìm hiểu mẫu nào hoặc xem danh sách đầy đủ?",
+      "citations": [
+        {
+          "number": 1,
+          "source_id": "vinfast_product_amio",
+          "title": "VinFast Amio official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 2,
+          "source_id": "vinfast_product_evo",
+          "title": "Trang sản phẩm chính thức vinfast-evo",
+          "url": "https://vinfastauto.com/xe-may-dien-evo",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 3,
+          "source_id": "vinfast_product_feliz_2025",
+          "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+          "url": "https://vinfastauto.com/xe-may-dien-feliz",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 4,
+          "source_id": "vinfast_product_flazz",
+          "title": "VinFast Flazz official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 5,
+          "source_id": "vinfast_product_kinet",
+          "title": "Trang sản phẩm chính thức vinfast-kinet",
+          "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+          "evidence_level": "official_primary"
+        }
+      ],
+      "route": "source_lookup",
+      "units": [
+        {
+          "status": "grounded",
+          "route": "source_lookup",
+          "operation": "list",
+          "intent": "variants"
+        }
+      ],
+      "evidence_bundles": [
+        {
+          "status": "grounded",
+          "facts": [
+            {
+              "fact_id": "1697a89964039adfc82d7e68",
+              "text": "Amio",
+              "source_id": "vinfast_product_amio",
+              "entity_id": "vinfast-amio",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "e2db3f1fa1b033f66da4aa7d",
+              "text": "Amio S",
+              "source_id": "vinfast_product_amio_s",
+              "entity_id": "vinfast-amio-s",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "566161ab970faa1dc6f38e33",
+              "text": "Amio S2",
+              "source_id": "vinfast_product_amio_s2",
+              "entity_id": "vinfast-amio-s2",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "d9b4518360660aad726298b1",
+              "text": "Evo",
+              "source_id": "vinfast_product_evo",
+              "entity_id": "vinfast-evo",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "2e1a904402442f73df6a3701",
+              "text": "Evo Grand",
+              "source_id": "vinfast_product_evo_grand",
+              "entity_id": "vinfast-evo-grand",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "6ce2d0affc0bb2e521568a78",
+              "text": "Evo Grand Limited",
+              "source_id": "vinfast_product_evo_grand_limited",
+              "entity_id": "vinfast-evo-grand-limited",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "c01cee0fade80ef7ba7edf59",
+              "text": "Evo Grand Lite",
+              "source_id": "vinfast_product_evo_grand_lite",
+              "entity_id": "vinfast-evo-grand-lite",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "75aa7f551b1c2e998ec2a610",
+              "text": "Evo Grand Premia",
+              "source_id": "vinfast_product_evo_grand_premia",
+              "entity_id": "vinfast-evo-grand-premia",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "bdfbea3ded939d40d4b5a2df",
+              "text": "Evo Lite",
+              "source_id": "vinfast_product_evo_lite",
+              "entity_id": "vinfast-evo-lite",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "8876883151d5506d1da6ec61",
+              "text": "Evo Lite Neo",
+              "source_id": "vinfast_product_evo_lite_neo",
+              "entity_id": "vinfast-evo-lite-neo",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "734c9f7cab688bea4557e9e4",
+              "text": "Feliz 2025",
+              "source_id": "vinfast_product_feliz_2025",
+              "entity_id": "vinfast-feliz-2025",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "20d8cdd7f39bed6a412812d9",
+              "text": "Feliz II",
+              "source_id": "vinfast_product_feliz_ii",
+              "entity_id": "vinfast-feliz-ii",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "5fe8a1aa60ae8a85916c19c8",
+              "text": "Flazz",
+              "source_id": "vinfast_product_flazz",
+              "entity_id": "vinfast-flazz",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "a47976b784ad6421aed7ecbc",
+              "text": "Flazz Max",
+              "source_id": "vinfast_product_flazz_max",
+              "entity_id": "vinfast-flazz-max",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "c8c03870ff69c068d9d4dc10",
+              "text": "Kinet",
+              "source_id": "vinfast_product_kinet",
+              "entity_id": "vinfast-kinet",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "0e28dde728ebe0a497684bb8",
+              "text": "Kyo",
+              "source_id": "vinfast_product_kyo",
+              "entity_id": "vinfast-kyo",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "513ec71a6de46e2f365ba9b6",
+              "text": "Vero X",
+              "source_id": "vinfast_product_vero_x",
+              "entity_id": "vinfast-vero-x",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "9da57b12018e4382f98b9e68",
+              "text": "Viper",
+              "source_id": "vinfast_product_viper",
+              "entity_id": "vinfast-viper",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "bde3260dc33d2b083243f191",
+              "text": "ZGoo",
+              "source_id": "vinfast_product_zgoo",
+              "entity_id": "vinfast-zgoo",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            }
+          ],
+          "missing": []
+        }
+      ],
+      "decision": {
+        "message_type": "question",
+        "intents": [
+          "variants"
+        ],
+        "needs_clarification": false,
+        "multi_intent": false,
+        "source": "query_frame",
+        "query_frame": {
+          "operation": "list",
+          "question_units": [
+            {
+              "operation": "list",
+              "entity_ids": [],
+              "field": null,
+              "conditions": [],
+              "negated": false,
+              "canonical_question": null
+            }
+          ],
+          "clarification_question": null
+        },
+        "execution": "evidence_executor",
+        "planner_usage": {},
+        "faq_decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 1,
+          "reason": "controlled"
+        },
+        "jev_trace": {},
+        "faq_validation": {
+          "valid": false,
+          "reason": "no_selection"
+        },
+        "candidate_search": {
+          "reason": "no_candidate",
+          "detail": "no_eligible_faq",
+          "eligible_rows": 0,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 0,
+          "selected_keys": [],
+          "limit": 4
+        },
+        "routing": {
+          "branch": "ai",
+          "reason": "faq_miss_related",
+          "relevance": "related",
+          "confidence": 1,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "writer": {
+        "called": true,
+        "applied": true,
+        "proposal": {
+          "canonical_question": null,
+          "answer_parts": [
+            {
+              "id": "item-0",
+              "text": "Amio"
+            },
+            {
+              "id": "item-1",
+              "text": "Amio S"
+            },
+            {
+              "id": "item-2",
+              "text": "Amio S2"
+            },
+            {
+              "id": "item-3",
+              "text": "Evo"
+            },
+            {
+              "id": "item-4",
+              "text": "Evo Grand"
+            },
+            {
+              "id": "item-5",
+              "text": "Evo Grand Limited"
+            },
+            {
+              "id": "item-6",
+              "text": "Evo Grand Lite"
+            },
+            {
+              "id": "item-7",
+              "text": "Evo Grand Premia"
+            },
+            {
+              "id": "item-8",
+              "text": "Evo Lite"
+            },
+            {
+              "id": "item-9",
+              "text": "Evo Lite Neo"
+            },
+            {
+              "id": "item-10",
+              "text": "Feliz 2025"
+            },
+            {
+              "id": "item-11",
+              "text": "Feliz II"
+            },
+            {
+              "id": "item-12",
+              "text": "Flazz"
+            },
+            {
+              "id": "item-13",
+              "text": "Flazz Max"
+            },
+            {
+              "id": "item-14",
+              "text": "Kinet"
+            },
+            {
+              "id": "item-15",
+              "text": "Kyo"
+            },
+            {
+              "id": "item-16",
+              "text": "Vero X"
+            },
+            {
+              "id": "item-17",
+              "text": "Viper"
+            },
+            {
+              "id": "item-18",
+              "text": "ZGoo"
+            }
+          ]
+        },
+        "usage": {},
+        "acceptance": "validated",
+        "canonical_question": null
+      },
+      "faq_save": {
+        "saved": false,
+        "reason": "not_verified_reusable_lookup"
+      },
+      "mode": "live",
+      "evidence_review": {
+        "called": false,
+        "reason": "provider_interface_or_needs_info"
+      },
+      "presentation": {
+        "mode": "catalog_preview",
+        "total_models": 19,
+        "shown_entity_ids": [
+          "vinfast-amio",
+          "vinfast-evo",
+          "vinfast-feliz-2025",
+          "vinfast-flazz",
+          "vinfast-kinet"
+        ],
+        "full_answer": "Amio [1]\nAmio S [2]\nAmio S2 [3]\nEvo [4]\nEvo Grand [5]\nEvo Grand Limited [6]\nEvo Grand Lite [7]\nEvo Grand Premia [8]\nEvo Lite [9]\nEvo Lite Neo [10]\nFeliz 2025 [11]\nFeliz II [12]\nFlazz [13]\nFlazz Max [14]\nKinet [15]\nKyo [16]\nVero X [17]\nViper [18]\nZGoo [19]",
+        "full_citations": [
+          {
+            "number": 1,
+            "source_id": "vinfast_product_amio",
+            "title": "VinFast Amio official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 2,
+            "source_id": "vinfast_product_amio_s",
+            "title": "VinFast Amio S official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 3,
+            "source_id": "vinfast_product_amio_s2",
+            "title": "Trang sản phẩm chính thức vinfast-amio-s2",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-amio-S2",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 4,
+            "source_id": "vinfast_product_evo",
+            "title": "Trang sản phẩm chính thức vinfast-evo",
+            "url": "https://vinfastauto.com/xe-may-dien-evo",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 5,
+            "source_id": "vinfast_product_evo_grand",
+            "title": "VinFast Evo Grand official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 6,
+            "source_id": "vinfast_product_evo_grand_limited",
+            "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+            "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 7,
+            "source_id": "vinfast_product_evo_grand_lite",
+            "title": "VinFast Evo Grand Lite official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 8,
+            "source_id": "vinfast_product_evo_grand_premia",
+            "title": "VinFast Evo Grand Premia official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 9,
+            "source_id": "vinfast_product_evo_lite",
+            "title": "VinFast Evo Lite official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 10,
+            "source_id": "vinfast_product_evo_lite_neo",
+            "title": "VinFast Evo Lite Neo official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 11,
+            "source_id": "vinfast_product_feliz_2025",
+            "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+            "url": "https://vinfastauto.com/xe-may-dien-feliz",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 12,
+            "source_id": "vinfast_product_feliz_ii",
+            "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 13,
+            "source_id": "vinfast_product_flazz",
+            "title": "VinFast Flazz official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 14,
+            "source_id": "vinfast_product_flazz_max",
+            "title": "Trang sản phẩm chính thức vinfast-flazz-max",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-flazz-max",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 15,
+            "source_id": "vinfast_product_kinet",
+            "title": "Trang sản phẩm chính thức vinfast-kinet",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 16,
+            "source_id": "vinfast_product_kyo",
+            "title": "Trang sản phẩm chính thức vinfast-kyo",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-kyo",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 17,
+            "source_id": "vinfast_product_vero_x",
+            "title": "VinFast Vero X official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 18,
+            "source_id": "vinfast_product_viper",
+            "title": "Trang sản phẩm chính thức vinfast-viper",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-viper",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 19,
+            "source_id": "vinfast_product_zgoo",
+            "title": "Trang sản phẩm chính thức vinfast-zgoo",
+            "url": "https://vinfastauto.com/xe-may-dien-zgoo",
+            "evidence_level": "official_primary"
+          }
+        ]
+      },
+      "source_fingerprint": "1d0c4a1b7f22",
+      "clarification": {
+        "reason": "none",
+        "resumed": false,
+        "pending": false
+      },
+      "session": {
+        "current_vehicle": null,
+        "current_vehicles": [],
+        "tool_inputs": {},
+        "profile": {},
+        "recommendation_active": false,
+        "purchase_method": null,
+        "price_sensitive": false,
+        "pending": null,
+        "last_outcome": {
+          "operation": "list",
+          "question": "chào, bạn có những loại xe nào",
+          "query_frame": {
+            "operation": "list",
+            "question_units": [
+              {
+                "operation": "list",
+                "entity_ids": [],
+                "field": null,
+                "conditions": [],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "answer_statuses": [],
+          "statuses": [
+            "grounded"
+          ],
+          "missing": [],
+          "answer": "Danh mục hiện có 19 mẫu xe. Dưới đây là bản xem nhanh với 5 mẫu, chưa phải toàn bộ danh sách:\nAmio [1]\nEvo [2]\nFeliz 2025 [3]\nFlazz [4]\nKinet [5]\nBạn muốn tìm hiểu mẫu nào hoặc xem danh sách đầy đủ?",
+          "citations": [
+            {
+              "number": 1,
+              "source_id": "vinfast_product_amio",
+              "title": "VinFast Amio official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 2,
+              "source_id": "vinfast_product_evo",
+              "title": "Trang sản phẩm chính thức vinfast-evo",
+              "url": "https://vinfastauto.com/xe-may-dien-evo",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 3,
+              "source_id": "vinfast_product_feliz_2025",
+              "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+              "url": "https://vinfastauto.com/xe-may-dien-feliz",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 4,
+              "source_id": "vinfast_product_flazz",
+              "title": "VinFast Flazz official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 5,
+              "source_id": "vinfast_product_kinet",
+              "title": "Trang sản phẩm chính thức vinfast-kinet",
+              "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+              "evidence_level": "official_primary"
+            }
+          ]
+        },
+        "faq_candidate": null,
+        "feedback_target": {
+          "question": "chào, bạn có những loại xe nào",
+          "answer": "Danh mục hiện có 19 mẫu xe. Dưới đây là bản xem nhanh với 5 mẫu, chưa phải toàn bộ danh sách:\nAmio [1]\nEvo [2]\nFeliz 2025 [3]\nFlazz [4]\nKinet [5]\nBạn muốn tìm hiểu mẫu nào hoặc xem danh sách đầy đủ?",
+          "faq_key": null
+        },
+        "revision_context": null,
+        "recommendation_constraints": {}
+      },
+      "session_changes": {
+        "last_outcome": {
+          "before": null,
+          "after": {
+            "operation": "list",
+            "question": "chào, bạn có những loại xe nào",
+            "query_frame": {
+              "operation": "list",
+              "question_units": [
+                {
+                  "operation": "list",
+                  "entity_ids": [],
+                  "field": null,
+                  "conditions": [],
+                  "negated": false,
+                  "canonical_question": null
+                }
+              ],
+              "clarification_question": null
+            },
+            "answer_statuses": [],
+            "statuses": [
+              "grounded"
+            ],
+            "missing": [],
+            "answer": "Danh mục hiện có 19 mẫu xe. Dưới đây là bản xem nhanh với 5 mẫu, chưa phải toàn bộ danh sách:\nAmio [1]\nEvo [2]\nFeliz 2025 [3]\nFlazz [4]\nKinet [5]\nBạn muốn tìm hiểu mẫu nào hoặc xem danh sách đầy đủ?",
+            "citations": [
+              {
+                "number": 1,
+                "source_id": "vinfast_product_amio",
+                "title": "VinFast Amio official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 2,
+                "source_id": "vinfast_product_evo",
+                "title": "Trang sản phẩm chính thức vinfast-evo",
+                "url": "https://vinfastauto.com/xe-may-dien-evo",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 3,
+                "source_id": "vinfast_product_feliz_2025",
+                "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+                "url": "https://vinfastauto.com/xe-may-dien-feliz",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 4,
+                "source_id": "vinfast_product_flazz",
+                "title": "VinFast Flazz official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 5,
+                "source_id": "vinfast_product_kinet",
+                "title": "Trang sản phẩm chính thức vinfast-kinet",
+                "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+                "evidence_level": "official_primary"
+              }
+            ]
+          }
+        },
+        "feedback_target": {
+          "before": null,
+          "after": {
+            "question": "chào, bạn có những loại xe nào",
+            "answer": "Danh mục hiện có 19 mẫu xe. Dưới đây là bản xem nhanh với 5 mẫu, chưa phải toàn bộ danh sách:\nAmio [1]\nEvo [2]\nFeliz 2025 [3]\nFlazz [4]\nKinet [5]\nBạn muốn tìm hiểu mẫu nào hoặc xem danh sách đầy đủ?",
+            "faq_key": null
+          }
+        }
+      }
+    }
+  },
+  {
+    "question": "Cho xem danh sách đầy đủ",
+    "result": {
+      "answer": "Amio [1]\nAmio S [2]\nAmio S2 [3]\nEvo [4]\nEvo Grand [5]\nEvo Grand Limited [6]\nEvo Grand Lite [7]\nEvo Grand Premia [8]\nEvo Lite [9]\nEvo Lite Neo [10]\nFeliz 2025 [11]\nFeliz II [12]\nFlazz [13]\nFlazz Max [14]\nKinet [15]\nKyo [16]\nVero X [17]\nViper [18]\nZGoo [19]",
+      "citations": [
+        {
+          "number": 1,
+          "source_id": "vinfast_product_amio",
+          "title": "VinFast Amio official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 2,
+          "source_id": "vinfast_product_amio_s",
+          "title": "VinFast Amio S official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 3,
+          "source_id": "vinfast_product_amio_s2",
+          "title": "Trang sản phẩm chính thức vinfast-amio-s2",
+          "url": "https://vinfastauto.com/xe-may-dien-vinfast-amio-S2",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 4,
+          "source_id": "vinfast_product_evo",
+          "title": "Trang sản phẩm chính thức vinfast-evo",
+          "url": "https://vinfastauto.com/xe-may-dien-evo",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 5,
+          "source_id": "vinfast_product_evo_grand",
+          "title": "VinFast Evo Grand official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 6,
+          "source_id": "vinfast_product_evo_grand_limited",
+          "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+          "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 7,
+          "source_id": "vinfast_product_evo_grand_lite",
+          "title": "VinFast Evo Grand Lite official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 8,
+          "source_id": "vinfast_product_evo_grand_premia",
+          "title": "VinFast Evo Grand Premia official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 9,
+          "source_id": "vinfast_product_evo_lite",
+          "title": "VinFast Evo Lite official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 10,
+          "source_id": "vinfast_product_evo_lite_neo",
+          "title": "VinFast Evo Lite Neo official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 11,
+          "source_id": "vinfast_product_feliz_2025",
+          "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+          "url": "https://vinfastauto.com/xe-may-dien-feliz",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 12,
+          "source_id": "vinfast_product_feliz_ii",
+          "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+          "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 13,
+          "source_id": "vinfast_product_flazz",
+          "title": "VinFast Flazz official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 14,
+          "source_id": "vinfast_product_flazz_max",
+          "title": "Trang sản phẩm chính thức vinfast-flazz-max",
+          "url": "https://vinfastauto.com/xe-may-dien-vinfast-flazz-max",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 15,
+          "source_id": "vinfast_product_kinet",
+          "title": "Trang sản phẩm chính thức vinfast-kinet",
+          "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 16,
+          "source_id": "vinfast_product_kyo",
+          "title": "Trang sản phẩm chính thức vinfast-kyo",
+          "url": "https://vinfastauto.com/xe-may-dien-vinfast-kyo",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 17,
+          "source_id": "vinfast_product_vero_x",
+          "title": "VinFast Vero X official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 18,
+          "source_id": "vinfast_product_viper",
+          "title": "Trang sản phẩm chính thức vinfast-viper",
+          "url": "https://vinfastauto.com/xe-may-dien-vinfast-viper",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 19,
+          "source_id": "vinfast_product_zgoo",
+          "title": "Trang sản phẩm chính thức vinfast-zgoo",
+          "url": "https://vinfastauto.com/xe-may-dien-zgoo",
+          "evidence_level": "official_primary"
+        }
+      ],
+      "route": "source_lookup",
+      "units": [
+        {
+          "status": "grounded",
+          "route": "source_lookup",
+          "operation": "list",
+          "intent": "variants"
+        }
+      ],
+      "evidence_bundles": [
+        {
+          "status": "grounded",
+          "facts": [
+            {
+              "fact_id": "1697a89964039adfc82d7e68",
+              "text": "Amio",
+              "source_id": "vinfast_product_amio",
+              "entity_id": "vinfast-amio",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "e2db3f1fa1b033f66da4aa7d",
+              "text": "Amio S",
+              "source_id": "vinfast_product_amio_s",
+              "entity_id": "vinfast-amio-s",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "566161ab970faa1dc6f38e33",
+              "text": "Amio S2",
+              "source_id": "vinfast_product_amio_s2",
+              "entity_id": "vinfast-amio-s2",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "d9b4518360660aad726298b1",
+              "text": "Evo",
+              "source_id": "vinfast_product_evo",
+              "entity_id": "vinfast-evo",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "2e1a904402442f73df6a3701",
+              "text": "Evo Grand",
+              "source_id": "vinfast_product_evo_grand",
+              "entity_id": "vinfast-evo-grand",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "6ce2d0affc0bb2e521568a78",
+              "text": "Evo Grand Limited",
+              "source_id": "vinfast_product_evo_grand_limited",
+              "entity_id": "vinfast-evo-grand-limited",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "c01cee0fade80ef7ba7edf59",
+              "text": "Evo Grand Lite",
+              "source_id": "vinfast_product_evo_grand_lite",
+              "entity_id": "vinfast-evo-grand-lite",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "75aa7f551b1c2e998ec2a610",
+              "text": "Evo Grand Premia",
+              "source_id": "vinfast_product_evo_grand_premia",
+              "entity_id": "vinfast-evo-grand-premia",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "bdfbea3ded939d40d4b5a2df",
+              "text": "Evo Lite",
+              "source_id": "vinfast_product_evo_lite",
+              "entity_id": "vinfast-evo-lite",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "8876883151d5506d1da6ec61",
+              "text": "Evo Lite Neo",
+              "source_id": "vinfast_product_evo_lite_neo",
+              "entity_id": "vinfast-evo-lite-neo",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "734c9f7cab688bea4557e9e4",
+              "text": "Feliz 2025",
+              "source_id": "vinfast_product_feliz_2025",
+              "entity_id": "vinfast-feliz-2025",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "20d8cdd7f39bed6a412812d9",
+              "text": "Feliz II",
+              "source_id": "vinfast_product_feliz_ii",
+              "entity_id": "vinfast-feliz-ii",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "5fe8a1aa60ae8a85916c19c8",
+              "text": "Flazz",
+              "source_id": "vinfast_product_flazz",
+              "entity_id": "vinfast-flazz",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "a47976b784ad6421aed7ecbc",
+              "text": "Flazz Max",
+              "source_id": "vinfast_product_flazz_max",
+              "entity_id": "vinfast-flazz-max",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "c8c03870ff69c068d9d4dc10",
+              "text": "Kinet",
+              "source_id": "vinfast_product_kinet",
+              "entity_id": "vinfast-kinet",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "0e28dde728ebe0a497684bb8",
+              "text": "Kyo",
+              "source_id": "vinfast_product_kyo",
+              "entity_id": "vinfast-kyo",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "513ec71a6de46e2f365ba9b6",
+              "text": "Vero X",
+              "source_id": "vinfast_product_vero_x",
+              "entity_id": "vinfast-vero-x",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "9da57b12018e4382f98b9e68",
+              "text": "Viper",
+              "source_id": "vinfast_product_viper",
+              "entity_id": "vinfast-viper",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            },
+            {
+              "fact_id": "bde3260dc33d2b083243f191",
+              "text": "ZGoo",
+              "source_id": "vinfast_product_zgoo",
+              "entity_id": "vinfast-zgoo",
+              "conditions": [
+                {
+                  "field": "field",
+                  "operator": "=",
+                  "value": "catalog",
+                  "unit": null
+                }
+              ]
+            }
+          ],
+          "missing": []
+        }
+      ],
+      "decision": {
+        "message_type": "question",
+        "intents": [
+          "variants"
+        ],
+        "needs_clarification": false,
+        "multi_intent": false,
+        "source": "query_frame",
+        "query_frame": {
+          "operation": "list",
+          "question_units": [
+            {
+              "operation": "list",
+              "entity_ids": [],
+              "field": null,
+              "conditions": [],
+              "negated": false,
+              "canonical_question": null
+            }
+          ],
+          "clarification_question": null
+        },
+        "execution": "evidence_executor",
+        "planner_usage": {},
+        "faq_decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 1,
+          "reason": "controlled"
+        },
+        "jev_trace": {},
+        "faq_validation": {
+          "valid": false,
+          "reason": "no_selection"
+        },
+        "candidate_search": {
+          "reason": "no_candidate",
+          "detail": "no_eligible_faq",
+          "eligible_rows": 0,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 0,
+          "selected_keys": [],
+          "limit": 4
+        },
+        "routing": {
+          "branch": "ai",
+          "reason": "faq_miss_related",
+          "relevance": "related",
+          "confidence": 1,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "writer": {
+        "called": true,
+        "applied": true,
+        "proposal": {
+          "canonical_question": null,
+          "answer_parts": [
+            {
+              "id": "item-0",
+              "text": "Amio"
+            },
+            {
+              "id": "item-1",
+              "text": "Amio S"
+            },
+            {
+              "id": "item-2",
+              "text": "Amio S2"
+            },
+            {
+              "id": "item-3",
+              "text": "Evo"
+            },
+            {
+              "id": "item-4",
+              "text": "Evo Grand"
+            },
+            {
+              "id": "item-5",
+              "text": "Evo Grand Limited"
+            },
+            {
+              "id": "item-6",
+              "text": "Evo Grand Lite"
+            },
+            {
+              "id": "item-7",
+              "text": "Evo Grand Premia"
+            },
+            {
+              "id": "item-8",
+              "text": "Evo Lite"
+            },
+            {
+              "id": "item-9",
+              "text": "Evo Lite Neo"
+            },
+            {
+              "id": "item-10",
+              "text": "Feliz 2025"
+            },
+            {
+              "id": "item-11",
+              "text": "Feliz II"
+            },
+            {
+              "id": "item-12",
+              "text": "Flazz"
+            },
+            {
+              "id": "item-13",
+              "text": "Flazz Max"
+            },
+            {
+              "id": "item-14",
+              "text": "Kinet"
+            },
+            {
+              "id": "item-15",
+              "text": "Kyo"
+            },
+            {
+              "id": "item-16",
+              "text": "Vero X"
+            },
+            {
+              "id": "item-17",
+              "text": "Viper"
+            },
+            {
+              "id": "item-18",
+              "text": "ZGoo"
+            }
+          ]
+        },
+        "usage": {},
+        "acceptance": "validated",
+        "canonical_question": null
+      },
+      "faq_save": {
+        "saved": false,
+        "reason": "not_verified_reusable_lookup"
+      },
+      "mode": "live",
+      "evidence_review": {
+        "called": false,
+        "reason": "provider_interface_or_needs_info"
+      },
+      "presentation": {
+        "mode": "catalog_full",
+        "total_models": 19,
+        "shown_entity_ids": [
+          "vinfast-amio",
+          "vinfast-amio-s",
+          "vinfast-amio-s2",
+          "vinfast-evo",
+          "vinfast-evo-grand",
+          "vinfast-evo-grand-limited",
+          "vinfast-evo-grand-lite",
+          "vinfast-evo-grand-premia",
+          "vinfast-evo-lite",
+          "vinfast-evo-lite-neo",
+          "vinfast-feliz-2025",
+          "vinfast-feliz-ii",
+          "vinfast-flazz",
+          "vinfast-flazz-max",
+          "vinfast-kinet",
+          "vinfast-kyo",
+          "vinfast-vero-x",
+          "vinfast-viper",
+          "vinfast-zgoo"
+        ],
+        "full_answer": "Amio [1]\nAmio S [2]\nAmio S2 [3]\nEvo [4]\nEvo Grand [5]\nEvo Grand Limited [6]\nEvo Grand Lite [7]\nEvo Grand Premia [8]\nEvo Lite [9]\nEvo Lite Neo [10]\nFeliz 2025 [11]\nFeliz II [12]\nFlazz [13]\nFlazz Max [14]\nKinet [15]\nKyo [16]\nVero X [17]\nViper [18]\nZGoo [19]",
+        "full_citations": [
+          {
+            "number": 1,
+            "source_id": "vinfast_product_amio",
+            "title": "VinFast Amio official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 2,
+            "source_id": "vinfast_product_amio_s",
+            "title": "VinFast Amio S official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 3,
+            "source_id": "vinfast_product_amio_s2",
+            "title": "Trang sản phẩm chính thức vinfast-amio-s2",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-amio-S2",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 4,
+            "source_id": "vinfast_product_evo",
+            "title": "Trang sản phẩm chính thức vinfast-evo",
+            "url": "https://vinfastauto.com/xe-may-dien-evo",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 5,
+            "source_id": "vinfast_product_evo_grand",
+            "title": "VinFast Evo Grand official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 6,
+            "source_id": "vinfast_product_evo_grand_limited",
+            "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+            "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 7,
+            "source_id": "vinfast_product_evo_grand_lite",
+            "title": "VinFast Evo Grand Lite official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 8,
+            "source_id": "vinfast_product_evo_grand_premia",
+            "title": "VinFast Evo Grand Premia official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 9,
+            "source_id": "vinfast_product_evo_lite",
+            "title": "VinFast Evo Lite official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 10,
+            "source_id": "vinfast_product_evo_lite_neo",
+            "title": "VinFast Evo Lite Neo official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 11,
+            "source_id": "vinfast_product_feliz_2025",
+            "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+            "url": "https://vinfastauto.com/xe-may-dien-feliz",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 12,
+            "source_id": "vinfast_product_feliz_ii",
+            "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 13,
+            "source_id": "vinfast_product_flazz",
+            "title": "VinFast Flazz official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 14,
+            "source_id": "vinfast_product_flazz_max",
+            "title": "Trang sản phẩm chính thức vinfast-flazz-max",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-flazz-max",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 15,
+            "source_id": "vinfast_product_kinet",
+            "title": "Trang sản phẩm chính thức vinfast-kinet",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 16,
+            "source_id": "vinfast_product_kyo",
+            "title": "Trang sản phẩm chính thức vinfast-kyo",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-kyo",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 17,
+            "source_id": "vinfast_product_vero_x",
+            "title": "VinFast Vero X official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 18,
+            "source_id": "vinfast_product_viper",
+            "title": "Trang sản phẩm chính thức vinfast-viper",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-viper",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 19,
+            "source_id": "vinfast_product_zgoo",
+            "title": "Trang sản phẩm chính thức vinfast-zgoo",
+            "url": "https://vinfastauto.com/xe-may-dien-zgoo",
+            "evidence_level": "official_primary"
+          }
+        ]
+      },
+      "source_fingerprint": "1d0c4a1b7f22",
+      "clarification": {
+        "reason": "none",
+        "resumed": false,
+        "pending": false
+      },
+      "feedback_review": {
+        "called": true,
+        "applied": true,
+        "assessment": {
+          "kind": "other",
+          "confidence": 1,
+          "refers_to_answer": false,
+          "has_new_request": true
+        },
+        "usage": {},
+        "previous_faq_save": {
+          "saved": false,
+          "reason": "no_verified_candidate"
+        }
+      },
+      "session": {
+        "current_vehicle": null,
+        "current_vehicles": [],
+        "tool_inputs": {},
+        "profile": {},
+        "recommendation_active": false,
+        "purchase_method": null,
+        "price_sensitive": false,
+        "pending": null,
+        "last_outcome": {
+          "operation": "list",
+          "question": "Cho xem danh sách đầy đủ",
+          "query_frame": {
+            "operation": "list",
+            "question_units": [
+              {
+                "operation": "list",
+                "entity_ids": [],
+                "field": null,
+                "conditions": [],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "answer_statuses": [],
+          "statuses": [
+            "grounded"
+          ],
+          "missing": [],
+          "answer": "Amio [1]\nAmio S [2]\nAmio S2 [3]\nEvo [4]\nEvo Grand [5]\nEvo Grand Limited [6]\nEvo Grand Lite [7]\nEvo Grand Premia [8]\nEvo Lite [9]\nEvo Lite Neo [10]\nFeliz 2025 [11]\nFeliz II [12]\nFlazz [13]\nFlazz Max [14]\nKinet [15]\nKyo [16]\nVero X [17]\nViper [18]\nZGoo [19]",
+          "citations": [
+            {
+              "number": 1,
+              "source_id": "vinfast_product_amio",
+              "title": "VinFast Amio official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 2,
+              "source_id": "vinfast_product_amio_s",
+              "title": "VinFast Amio S official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 3,
+              "source_id": "vinfast_product_amio_s2",
+              "title": "Trang sản phẩm chính thức vinfast-amio-s2",
+              "url": "https://vinfastauto.com/xe-may-dien-vinfast-amio-S2",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 4,
+              "source_id": "vinfast_product_evo",
+              "title": "Trang sản phẩm chính thức vinfast-evo",
+              "url": "https://vinfastauto.com/xe-may-dien-evo",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 5,
+              "source_id": "vinfast_product_evo_grand",
+              "title": "VinFast Evo Grand official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 6,
+              "source_id": "vinfast_product_evo_grand_limited",
+              "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+              "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 7,
+              "source_id": "vinfast_product_evo_grand_lite",
+              "title": "VinFast Evo Grand Lite official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 8,
+              "source_id": "vinfast_product_evo_grand_premia",
+              "title": "VinFast Evo Grand Premia official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 9,
+              "source_id": "vinfast_product_evo_lite",
+              "title": "VinFast Evo Lite official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 10,
+              "source_id": "vinfast_product_evo_lite_neo",
+              "title": "VinFast Evo Lite Neo official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 11,
+              "source_id": "vinfast_product_feliz_2025",
+              "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+              "url": "https://vinfastauto.com/xe-may-dien-feliz",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 12,
+              "source_id": "vinfast_product_feliz_ii",
+              "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+              "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 13,
+              "source_id": "vinfast_product_flazz",
+              "title": "VinFast Flazz official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 14,
+              "source_id": "vinfast_product_flazz_max",
+              "title": "Trang sản phẩm chính thức vinfast-flazz-max",
+              "url": "https://vinfastauto.com/xe-may-dien-vinfast-flazz-max",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 15,
+              "source_id": "vinfast_product_kinet",
+              "title": "Trang sản phẩm chính thức vinfast-kinet",
+              "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 16,
+              "source_id": "vinfast_product_kyo",
+              "title": "Trang sản phẩm chính thức vinfast-kyo",
+              "url": "https://vinfastauto.com/xe-may-dien-vinfast-kyo",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 17,
+              "source_id": "vinfast_product_vero_x",
+              "title": "VinFast Vero X official product page",
+              "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 18,
+              "source_id": "vinfast_product_viper",
+              "title": "Trang sản phẩm chính thức vinfast-viper",
+              "url": "https://vinfastauto.com/xe-may-dien-vinfast-viper",
+              "evidence_level": "official_primary"
+            },
+            {
+              "number": 19,
+              "source_id": "vinfast_product_zgoo",
+              "title": "Trang sản phẩm chính thức vinfast-zgoo",
+              "url": "https://vinfastauto.com/xe-may-dien-zgoo",
+              "evidence_level": "official_primary"
+            }
+          ]
+        },
+        "faq_candidate": null,
+        "feedback_target": {
+          "question": "Cho xem danh sách đầy đủ",
+          "answer": "Amio [1]\nAmio S [2]\nAmio S2 [3]\nEvo [4]\nEvo Grand [5]\nEvo Grand Limited [6]\nEvo Grand Lite [7]\nEvo Grand Premia [8]\nEvo Lite [9]\nEvo Lite Neo [10]\nFeliz 2025 [11]\nFeliz II [12]\nFlazz [13]\nFlazz Max [14]\nKinet [15]\nKyo [16]\nVero X [17]\nViper [18]\nZGoo [19]",
+          "faq_key": null
+        },
+        "revision_context": null,
+        "recommendation_constraints": {}
+      },
+      "session_changes": {
+        "last_outcome": {
+          "before": {
+            "operation": "list",
+            "question": "chào, bạn có những loại xe nào",
+            "query_frame": {
+              "operation": "list",
+              "question_units": [
+                {
+                  "operation": "list",
+                  "entity_ids": [],
+                  "field": null,
+                  "conditions": [],
+                  "negated": false,
+                  "canonical_question": null
+                }
+              ],
+              "clarification_question": null
+            },
+            "answer_statuses": [],
+            "statuses": [
+              "grounded"
+            ],
+            "missing": [],
+            "answer": "Danh mục hiện có 19 mẫu xe. Dưới đây là bản xem nhanh với 5 mẫu, chưa phải toàn bộ danh sách:\nAmio [1]\nEvo [2]\nFeliz 2025 [3]\nFlazz [4]\nKinet [5]\nBạn muốn tìm hiểu mẫu nào hoặc xem danh sách đầy đủ?",
+            "citations": [
+              {
+                "number": 1,
+                "source_id": "vinfast_product_amio",
+                "title": "VinFast Amio official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 2,
+                "source_id": "vinfast_product_evo",
+                "title": "Trang sản phẩm chính thức vinfast-evo",
+                "url": "https://vinfastauto.com/xe-may-dien-evo",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 3,
+                "source_id": "vinfast_product_feliz_2025",
+                "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+                "url": "https://vinfastauto.com/xe-may-dien-feliz",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 4,
+                "source_id": "vinfast_product_flazz",
+                "title": "VinFast Flazz official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 5,
+                "source_id": "vinfast_product_kinet",
+                "title": "Trang sản phẩm chính thức vinfast-kinet",
+                "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+                "evidence_level": "official_primary"
+              }
+            ]
+          },
+          "after": {
+            "operation": "list",
+            "question": "Cho xem danh sách đầy đủ",
+            "query_frame": {
+              "operation": "list",
+              "question_units": [
+                {
+                  "operation": "list",
+                  "entity_ids": [],
+                  "field": null,
+                  "conditions": [],
+                  "negated": false,
+                  "canonical_question": null
+                }
+              ],
+              "clarification_question": null
+            },
+            "answer_statuses": [],
+            "statuses": [
+              "grounded"
+            ],
+            "missing": [],
+            "answer": "Amio [1]\nAmio S [2]\nAmio S2 [3]\nEvo [4]\nEvo Grand [5]\nEvo Grand Limited [6]\nEvo Grand Lite [7]\nEvo Grand Premia [8]\nEvo Lite [9]\nEvo Lite Neo [10]\nFeliz 2025 [11]\nFeliz II [12]\nFlazz [13]\nFlazz Max [14]\nKinet [15]\nKyo [16]\nVero X [17]\nViper [18]\nZGoo [19]",
+            "citations": [
+              {
+                "number": 1,
+                "source_id": "vinfast_product_amio",
+                "title": "VinFast Amio official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 2,
+                "source_id": "vinfast_product_amio_s",
+                "title": "VinFast Amio S official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 3,
+                "source_id": "vinfast_product_amio_s2",
+                "title": "Trang sản phẩm chính thức vinfast-amio-s2",
+                "url": "https://vinfastauto.com/xe-may-dien-vinfast-amio-S2",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 4,
+                "source_id": "vinfast_product_evo",
+                "title": "Trang sản phẩm chính thức vinfast-evo",
+                "url": "https://vinfastauto.com/xe-may-dien-evo",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 5,
+                "source_id": "vinfast_product_evo_grand",
+                "title": "VinFast Evo Grand official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 6,
+                "source_id": "vinfast_product_evo_grand_limited",
+                "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+                "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 7,
+                "source_id": "vinfast_product_evo_grand_lite",
+                "title": "VinFast Evo Grand Lite official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 8,
+                "source_id": "vinfast_product_evo_grand_premia",
+                "title": "VinFast Evo Grand Premia official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 9,
+                "source_id": "vinfast_product_evo_lite",
+                "title": "VinFast Evo Lite official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 10,
+                "source_id": "vinfast_product_evo_lite_neo",
+                "title": "VinFast Evo Lite Neo official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 11,
+                "source_id": "vinfast_product_feliz_2025",
+                "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+                "url": "https://vinfastauto.com/xe-may-dien-feliz",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 12,
+                "source_id": "vinfast_product_feliz_ii",
+                "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+                "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 13,
+                "source_id": "vinfast_product_flazz",
+                "title": "VinFast Flazz official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 14,
+                "source_id": "vinfast_product_flazz_max",
+                "title": "Trang sản phẩm chính thức vinfast-flazz-max",
+                "url": "https://vinfastauto.com/xe-may-dien-vinfast-flazz-max",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 15,
+                "source_id": "vinfast_product_kinet",
+                "title": "Trang sản phẩm chính thức vinfast-kinet",
+                "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 16,
+                "source_id": "vinfast_product_kyo",
+                "title": "Trang sản phẩm chính thức vinfast-kyo",
+                "url": "https://vinfastauto.com/xe-may-dien-vinfast-kyo",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 17,
+                "source_id": "vinfast_product_vero_x",
+                "title": "VinFast Vero X official product page",
+                "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 18,
+                "source_id": "vinfast_product_viper",
+                "title": "Trang sản phẩm chính thức vinfast-viper",
+                "url": "https://vinfastauto.com/xe-may-dien-vinfast-viper",
+                "evidence_level": "official_primary"
+              },
+              {
+                "number": 19,
+                "source_id": "vinfast_product_zgoo",
+                "title": "Trang sản phẩm chính thức vinfast-zgoo",
+                "url": "https://vinfastauto.com/xe-may-dien-zgoo",
+                "evidence_level": "official_primary"
+              }
+            ]
+          }
+        },
+        "feedback_target": {
+          "before": {
+            "question": "chào, bạn có những loại xe nào",
+            "answer": "Danh mục hiện có 19 mẫu xe. Dưới đây là bản xem nhanh với 5 mẫu, chưa phải toàn bộ danh sách:\nAmio [1]\nEvo [2]\nFeliz 2025 [3]\nFlazz [4]\nKinet [5]\nBạn muốn tìm hiểu mẫu nào hoặc xem danh sách đầy đủ?",
+            "faq_key": null
+          },
+          "after": {
+            "question": "Cho xem danh sách đầy đủ",
+            "answer": "Amio [1]\nAmio S [2]\nAmio S2 [3]\nEvo [4]\nEvo Grand [5]\nEvo Grand Limited [6]\nEvo Grand Lite [7]\nEvo Grand Premia [8]\nEvo Lite [9]\nEvo Lite Neo [10]\nFeliz 2025 [11]\nFeliz II [12]\nFlazz [13]\nFlazz Max [14]\nKinet [15]\nKyo [16]\nVero X [17]\nViper [18]\nZGoo [19]",
+            "faq_key": null
+          }
+        }
+      }
+    }
+  }
+]

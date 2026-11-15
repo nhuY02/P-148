@@ -1,0 +1,502 @@
+{
+  "schema_version": "4.0.0",
+  "profiles": [
+    {
+      "profile_id": "vinfast-amio-s2-one_battery-standard",
+      "vehicle_id": "vinfast-amio-s2",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.024,
+      "reference_range_km": 65,
+      "battery_basis_consumption_kwh_per_100km": 1.5754,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.7504,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_amio_s2",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-zgoo-one_battery-standard",
+      "vehicle_id": "vinfast-zgoo",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.2,
+      "reference_range_km": 70,
+      "battery_basis_consumption_kwh_per_100km": 1.7143,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.9048,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_zgoo",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-feliz-2025-one_battery-standard",
+      "vehicle_id": "vinfast-feliz-2025",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 2.4,
+      "reference_range_km": 134,
+      "battery_basis_consumption_kwh_per_100km": 1.791,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.99,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_feliz_2025",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-feliz-2025-two_batteries-standard",
+      "vehicle_id": "vinfast-feliz-2025",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 4.8,
+      "reference_range_km": 262,
+      "battery_basis_consumption_kwh_per_100km": 1.8321,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0356,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_feliz_2025",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-viper-one_battery-standard",
+      "vehicle_id": "vinfast-viper",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.5,
+      "reference_range_km": 78,
+      "battery_basis_consumption_kwh_per_100km": 1.9231,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.1368,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_viper",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-viper-two_batteries-standard",
+      "vehicle_id": "vinfast-viper",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 3.0,
+      "reference_range_km": 156,
+      "battery_basis_consumption_kwh_per_100km": 1.9231,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.1368,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_viper",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-kyo-one_battery-standard",
+      "vehicle_id": "vinfast-kyo",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.5,
+      "reference_range_km": 80,
+      "battery_basis_consumption_kwh_per_100km": 1.875,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0833,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_kyo",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-kyo-two_batteries-standard",
+      "vehicle_id": "vinfast-kyo",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 3.0,
+      "reference_range_km": 160,
+      "battery_basis_consumption_kwh_per_100km": 1.875,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0833,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_kyo",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-evo-one_battery-standard",
+      "vehicle_id": "vinfast-evo",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.5,
+      "reference_range_km": 83,
+      "battery_basis_consumption_kwh_per_100km": 1.8072,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.008,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-evo-two_batteries-standard",
+      "vehicle_id": "vinfast-evo",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 3.0,
+      "reference_range_km": 165,
+      "battery_basis_consumption_kwh_per_100km": 1.8182,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0202,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-kinet-two_batteries-standard",
+      "vehicle_id": "vinfast-kinet",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 3.0,
+      "reference_range_km": 145,
+      "battery_basis_consumption_kwh_per_100km": 2.069,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.2989,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_kinet",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-flazz-max-one_battery-standard",
+      "vehicle_id": "vinfast-flazz-max",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.5,
+      "reference_range_km": 44,
+      "battery_basis_consumption_kwh_per_100km": 3.4091,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 3.7879,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_flazz_max",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-flazz-max-two_batteries-standard",
+      "vehicle_id": "vinfast-flazz-max",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 3.0,
+      "reference_range_km": 87,
+      "battery_basis_consumption_kwh_per_100km": 3.4483,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 3.8314,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_flazz_max",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-feliz-ii-one_battery-standard",
+      "vehicle_id": "vinfast-feliz-ii",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.5,
+      "reference_range_km": 78,
+      "battery_basis_consumption_kwh_per_100km": 1.9231,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.1368,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_feliz_ii",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-feliz-ii-two_batteries-standard",
+      "vehicle_id": "vinfast-feliz-ii",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 3.0,
+      "reference_range_km": 156,
+      "battery_basis_consumption_kwh_per_100km": 1.9231,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.1368,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_feliz_ii",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-evo-grand-limited-one_battery-standard",
+      "vehicle_id": "vinfast-evo-grand-limited",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 2.4,
+      "reference_range_km": 134,
+      "battery_basis_consumption_kwh_per_100km": 1.791,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.99,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo_grand_limited",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-evo-grand-limited-two_batteries-standard",
+      "vehicle_id": "vinfast-evo-grand-limited",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 4.8,
+      "reference_range_km": 262,
+      "battery_basis_consumption_kwh_per_100km": 1.8321,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0356,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo_grand_limited",
+        "project_clarifications_2026_10_03"
+      ],
+      "disclosure": "Derived planning estimate from the energy and range of the same configuration; not a measured consumption claim."
+    },
+    {
+      "profile_id": "vinfast-vero-x-one_battery-standard",
+      "vehicle_id": "vinfast-vero-x",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 2.4,
+      "reference_range_km": 134,
+      "battery_basis_consumption_kwh_per_100km": 1.791,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.99,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_vero_x"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-vero-x-two_batteries-standard",
+      "vehicle_id": "vinfast-vero-x",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 4.8,
+      "reference_range_km": 262,
+      "battery_basis_consumption_kwh_per_100km": 1.8321,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0357,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_vero_x"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-evo-grand-premia-two_batteries-standard",
+      "vehicle_id": "vinfast-evo-grand-premia",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 4.8,
+      "reference_range_km": 262,
+      "battery_basis_consumption_kwh_per_100km": 1.8321,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0357,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo_grand_premia"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-evo-grand-one_battery-standard",
+      "vehicle_id": "vinfast-evo-grand",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 2.4,
+      "reference_range_km": 134,
+      "battery_basis_consumption_kwh_per_100km": 1.791,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.99,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo_grand"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-evo-grand-two_batteries-standard",
+      "vehicle_id": "vinfast-evo-grand",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 4.8,
+      "reference_range_km": 262,
+      "battery_basis_consumption_kwh_per_100km": 1.8321,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0357,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo_grand"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-amio-one_battery-standard",
+      "vehicle_id": "vinfast-amio",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.024,
+      "reference_range_km": 65,
+      "battery_basis_consumption_kwh_per_100km": 1.5754,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.7504,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_amio"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-amio-s-one_battery-standard",
+      "vehicle_id": "vinfast-amio-s",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.024,
+      "reference_range_km": 65,
+      "battery_basis_consumption_kwh_per_100km": 1.5754,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.7504,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_amio_s"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-flazz-one_battery-standard",
+      "vehicle_id": "vinfast-flazz",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.2,
+      "reference_range_km": 70,
+      "battery_basis_consumption_kwh_per_100km": 1.7143,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.9048,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_flazz"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-flazz-two_batteries-standard",
+      "vehicle_id": "vinfast-flazz",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 2.4,
+      "reference_range_km": 135,
+      "battery_basis_consumption_kwh_per_100km": 1.7778,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.9753,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_flazz"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-evo-lite-two_batteries-standard",
+      "vehicle_id": "vinfast-evo-lite",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 3.0,
+      "reference_range_km": 165,
+      "battery_basis_consumption_kwh_per_100km": 1.8182,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0202,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo_lite"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-evo-grand-lite-one_battery-standard",
+      "vehicle_id": "vinfast-evo-grand-lite",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.2,
+      "reference_range_km": 70,
+      "battery_basis_consumption_kwh_per_100km": 1.7143,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.9048,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo_grand_lite"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-evo-grand-lite-two_batteries-standard",
+      "vehicle_id": "vinfast-evo-grand-lite",
+      "configuration_id": "two_batteries",
+      "battery_count": 2,
+      "total_energy_kwh": 3.6,
+      "reference_range_km": 198,
+      "battery_basis_consumption_kwh_per_100km": 1.8182,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 2.0202,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo_grand_lite"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    },
+    {
+      "profile_id": "vinfast-evo-lite-neo-one_battery-standard",
+      "vehicle_id": "vinfast-evo-lite-neo",
+      "configuration_id": "one_battery",
+      "battery_count": 1,
+      "total_energy_kwh": 1.26,
+      "reference_range_km": 78,
+      "battery_basis_consumption_kwh_per_100km": 1.6154,
+      "wall_basis_consumption_kwh_per_100km_at_assumed_efficiency": 1.7949,
+      "assumed_charge_efficiency": 0.9,
+      "usable_for_estimate": true,
+      "source_ids": [
+        "vinfast_product_evo_lite_neo"
+      ],
+      "disclosure": "Derived from battery energy and range of the exact configuration, not measured energy use. Lead-acid figures use nominal battery energy."
+    }
+  ]
+}

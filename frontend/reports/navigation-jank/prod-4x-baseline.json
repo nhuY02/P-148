@@ -1,0 +1,5778 @@
+{
+  "target": "prod",
+  "baseURL": "http://localhost:3000",
+  "cpuThrottle": 4,
+  "loops": 5,
+  "routes": [
+    "/history",
+    "/advisor",
+    "/account",
+    "/history",
+    "/vehicles",
+    "/cost",
+    "/installment",
+    "/"
+  ],
+  "generatedAt": "2026-10-14T23:40:27.241Z",
+  "results": [
+    {
+      "loop": 0,
+      "first": true,
+      "from": "/history",
+      "to": "/advisor",
+      "throttle": "4x",
+      "visibleMs": 210,
+      "stableMs": 512,
+      "fullDocumentReload": false,
+      "headingTop": 150.796875,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 2669.5,
+          "duration": 99
+        }
+      ],
+      "headerReplacements": 1,
+      "authReplacements": 2,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 4,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        }
+      ],
+      "initialLoadMs": 3109
+    },
+    {
+      "loop": 0,
+      "first": true,
+      "from": "/advisor",
+      "to": "/account",
+      "throttle": "4x",
+      "visibleMs": 171,
+      "stableMs": 489,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 3218.60000000149,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 3262.39999999851,
+          "value": 0.33226531661184205,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [],
+      "headerReplacements": 2,
+      "authReplacements": 5,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 17,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 0,
+      "first": true,
+      "from": "/account",
+      "to": "/history",
+      "throttle": "4x",
+      "visibleMs": 188,
+      "stableMs": 539,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 3758.5,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 3773.60000000149,
+          "value": 0.2944814247532895,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [],
+      "headerReplacements": 3,
+      "authReplacements": 7,
+      "requests": [
+        {
+          "url": "http://localhost:3000/stores?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/compare?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 12,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 12,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 19,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 0,
+      "first": true,
+      "from": "/history",
+      "to": "/vehicles",
+      "throttle": "4x",
+      "visibleMs": 113,
+      "stableMs": 416,
+      "fullDocumentReload": false,
+      "headingTop": 100,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [],
+      "headerReplacements": 4,
+      "authReplacements": 8,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 16,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 12,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+          "method": "GET",
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+          "method": "GET",
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+          "method": "GET",
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 0,
+      "first": true,
+      "from": "/vehicles",
+      "to": "/cost",
+      "throttle": "4x",
+      "visibleMs": 241,
+      "stableMs": 565,
+      "fullDocumentReload": false,
+      "headingTop": 101,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 4656.80000000447,
+          "duration": 99
+        }
+      ],
+      "headerReplacements": 5,
+      "authReplacements": 10,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 28,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 0,
+      "first": true,
+      "from": "/cost",
+      "to": "/installment",
+      "throttle": "4x",
+      "visibleMs": 210,
+      "stableMs": 538,
+      "fullDocumentReload": false,
+      "headingTop": 128,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 5245.39999999851,
+          "duration": 55
+        }
+      ],
+      "headerReplacements": 6,
+      "authReplacements": 12,
+      "requests": [
+        {
+          "url": "http://localhost:3000/installment?_rsc=13kdq",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 4,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 0,
+      "first": true,
+      "from": "/installment",
+      "to": "/",
+      "throttle": "4x",
+      "visibleMs": 709,
+      "stableMs": 1028,
+      "fullDocumentReload": false,
+      "headingTop": 225.34375,
+      "cls": 0.0003,
+      "layoutShiftEvents": [
+        {
+          "at": 6353.10000000149,
+          "value": 0.00031304931640625003,
+          "recentInput": false
+        }
+      ],
+      "longTasks": [
+        {
+          "at": 5737.60000000149,
+          "duration": 537
+        }
+      ],
+      "headerReplacements": 7,
+      "authReplacements": 14,
+      "requests": [
+        {
+          "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 513,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 484,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 15,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        }
+      ]
+    },
+    {
+      "loop": 1,
+      "first": false,
+      "from": "/history",
+      "to": "/advisor",
+      "throttle": "4x",
+      "visibleMs": 232,
+      "stableMs": 569,
+      "fullDocumentReload": false,
+      "headingTop": 150.796875,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 926.7999999970198,
+          "duration": 118
+        }
+      ],
+      "headerReplacements": 1,
+      "authReplacements": 2,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 1,
+      "first": false,
+      "from": "/advisor",
+      "to": "/account",
+      "throttle": "4x",
+      "visibleMs": 156,
+      "stableMs": 474,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 1542.2999999970198,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 1578.5999999940395,
+          "value": 0.33226531661184205,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [],
+      "headerReplacements": 2,
+      "authReplacements": 5,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 12,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 16,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 1,
+      "first": false,
+      "from": "/account",
+      "to": "/history",
+      "throttle": "4x",
+      "visibleMs": 196,
+      "stableMs": 710,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 2087.7999999970198,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 2098.5,
+          "value": 0.2944814247532895,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [],
+      "headerReplacements": 3,
+      "authReplacements": 7,
+      "requests": [
+        {
+          "url": "http://localhost:3000/stores?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/compare?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 12,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 13,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 17,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 1,
+      "first": false,
+      "from": "/history",
+      "to": "/vehicles",
+      "throttle": "4x",
+      "visibleMs": 123,
+      "stableMs": 390,
+      "fullDocumentReload": false,
+      "headingTop": 100,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [],
+      "headerReplacements": 4,
+      "authReplacements": 8,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 13,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 14,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 13,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 1,
+      "first": false,
+      "from": "/vehicles",
+      "to": "/cost",
+      "throttle": "4x",
+      "visibleMs": 203,
+      "stableMs": 509,
+      "fullDocumentReload": false,
+      "headingTop": 101,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 3090,
+          "duration": 91
+        }
+      ],
+      "headerReplacements": 5,
+      "authReplacements": 10,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 26,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 1,
+      "first": false,
+      "from": "/cost",
+      "to": "/installment",
+      "throttle": "4x",
+      "visibleMs": 182,
+      "stableMs": 561,
+      "fullDocumentReload": false,
+      "headingTop": 128,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 3623.0999999940395,
+          "duration": 53
+        }
+      ],
+      "headerReplacements": 6,
+      "authReplacements": 12,
+      "requests": [
+        {
+          "url": "http://localhost:3000/installment?_rsc=13kdq",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 1,
+      "first": false,
+      "from": "/installment",
+      "to": "/",
+      "throttle": "4x",
+      "visibleMs": 495,
+      "stableMs": 793,
+      "fullDocumentReload": false,
+      "headingTop": 225.34375,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 4557.5999999940395,
+          "value": 0.00031304931640625003,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [
+        {
+          "at": 4139.5999999940395,
+          "duration": 313
+        }
+      ],
+      "headerReplacements": 7,
+      "authReplacements": 14,
+      "requests": [
+        {
+          "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 293,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 279,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 14,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "image"
+        }
+      ]
+    },
+    {
+      "loop": 2,
+      "first": false,
+      "from": "/history",
+      "to": "/advisor",
+      "throttle": "4x",
+      "visibleMs": 180,
+      "stableMs": 538,
+      "fullDocumentReload": false,
+      "headingTop": 150.796875,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 808.5,
+          "duration": 88
+        }
+      ],
+      "headerReplacements": 1,
+      "authReplacements": 2,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 2,
+      "first": false,
+      "from": "/advisor",
+      "to": "/account",
+      "throttle": "4x",
+      "visibleMs": 137,
+      "stableMs": 570,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 1382.3000000044703,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 1411.6000000014901,
+          "value": 0.33226531661184205,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [],
+      "headerReplacements": 2,
+      "authReplacements": 5,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 16,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 2,
+      "first": false,
+      "from": "/account",
+      "to": "/history",
+      "throttle": "4x",
+      "visibleMs": 167,
+      "stableMs": 534,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 2005.1000000014901,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 2016.5,
+          "value": 0.2944814247532895,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [],
+      "headerReplacements": 3,
+      "authReplacements": 7,
+      "requests": [
+        {
+          "url": "http://localhost:3000/stores?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/compare?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 15,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 2,
+      "first": false,
+      "from": "/history",
+      "to": "/vehicles",
+      "throttle": "4x",
+      "visibleMs": 97,
+      "stableMs": 386,
+      "fullDocumentReload": false,
+      "headingTop": 100,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [],
+      "headerReplacements": 4,
+      "authReplacements": 8,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 15,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 12,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 2,
+      "first": false,
+      "from": "/vehicles",
+      "to": "/cost",
+      "throttle": "4x",
+      "visibleMs": 203,
+      "stableMs": 547,
+      "fullDocumentReload": false,
+      "headingTop": 101,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 2852.4000000059605,
+          "duration": 95
+        }
+      ],
+      "headerReplacements": 5,
+      "authReplacements": 10,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 17,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 2,
+      "first": false,
+      "from": "/cost",
+      "to": "/installment",
+      "throttle": "4x",
+      "visibleMs": 177,
+      "stableMs": 511,
+      "fullDocumentReload": false,
+      "headingTop": 128,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 3416.7000000029802,
+          "duration": 55
+        }
+      ],
+      "headerReplacements": 6,
+      "authReplacements": 12,
+      "requests": [
+        {
+          "url": "http://localhost:3000/installment?_rsc=13kdq",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 2,
+      "first": false,
+      "from": "/installment",
+      "to": "/",
+      "throttle": "4x",
+      "visibleMs": 587,
+      "stableMs": 886,
+      "fullDocumentReload": false,
+      "headingTop": 225.34375,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 4402.60000000149,
+          "value": 0.00031304931640625003,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [
+        {
+          "at": 3958.8000000044703,
+          "duration": 334
+        },
+        {
+          "at": 4293.30000000447,
+          "duration": 51
+        }
+      ],
+      "headerReplacements": 7,
+      "authReplacements": 14,
+      "requests": [
+        {
+          "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 309,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 295,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 13,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        }
+      ]
+    },
+    {
+      "loop": 3,
+      "first": false,
+      "from": "/history",
+      "to": "/advisor",
+      "throttle": "4x",
+      "visibleMs": 191,
+      "stableMs": 502,
+      "fullDocumentReload": false,
+      "headingTop": 150.796875,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 817,
+          "duration": 86
+        }
+      ],
+      "headerReplacements": 1,
+      "authReplacements": 2,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 3,
+      "first": false,
+      "from": "/advisor",
+      "to": "/account",
+      "throttle": "4x",
+      "visibleMs": 198,
+      "stableMs": 605,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 1388.3999999985099,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 1441.1000000014901,
+          "value": 0.33226531661184205,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [
+        {
+          "at": 1396.8999999985099,
+          "duration": 51
+        }
+      ],
+      "headerReplacements": 2,
+      "authReplacements": 5,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 13,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 15,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 16,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 18,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 3,
+      "first": false,
+      "from": "/account",
+      "to": "/history",
+      "throttle": "4x",
+      "visibleMs": 178,
+      "stableMs": 616,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 2016.1999999955297,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 2031.8999999985099,
+          "value": 0.2944814247532895,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [],
+      "headerReplacements": 3,
+      "authReplacements": 7,
+      "requests": [
+        {
+          "url": "http://localhost:3000/stores?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/compare?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 13,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 14,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 16,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 3,
+      "first": false,
+      "from": "/history",
+      "to": "/vehicles",
+      "throttle": "4x",
+      "visibleMs": 105,
+      "stableMs": 374,
+      "fullDocumentReload": false,
+      "headingTop": 100,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [],
+      "headerReplacements": 4,
+      "authReplacements": 8,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 15,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 16,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 14,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 12,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 3,
+      "first": false,
+      "from": "/vehicles",
+      "to": "/cost",
+      "throttle": "4x",
+      "visibleMs": 195,
+      "stableMs": 575,
+      "fullDocumentReload": false,
+      "headingTop": 101,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 2927.5,
+          "duration": 87
+        }
+      ],
+      "headerReplacements": 5,
+      "authReplacements": 10,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 29,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 3,
+      "first": false,
+      "from": "/cost",
+      "to": "/installment",
+      "throttle": "4x",
+      "visibleMs": 171,
+      "stableMs": 545,
+      "fullDocumentReload": false,
+      "headingTop": 128,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 3518.7999999970198,
+          "duration": 53
+        }
+      ],
+      "headerReplacements": 6,
+      "authReplacements": 12,
+      "requests": [
+        {
+          "url": "http://localhost:3000/installment?_rsc=13kdq",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 4,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 3,
+      "first": false,
+      "from": "/installment",
+      "to": "/",
+      "throttle": "4x",
+      "visibleMs": 512,
+      "stableMs": 786,
+      "fullDocumentReload": false,
+      "headingTop": 225.34375,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 4468.39999999851,
+          "value": 0.00031304931640625003,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [
+        {
+          "at": 4033.89999999851,
+          "duration": 347
+        }
+      ],
+      "headerReplacements": 7,
+      "authReplacements": 14,
+      "requests": [
+        {
+          "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 330,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 312,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 14,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        }
+      ]
+    },
+    {
+      "loop": 4,
+      "first": false,
+      "from": "/history",
+      "to": "/advisor",
+      "throttle": "4x",
+      "visibleMs": 176,
+      "stableMs": 472,
+      "fullDocumentReload": false,
+      "headingTop": 150.796875,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 792.2999999970198,
+          "duration": 87
+        }
+      ],
+      "headerReplacements": 1,
+      "authReplacements": 2,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 4,
+      "first": false,
+      "from": "/advisor",
+      "to": "/account",
+      "throttle": "4x",
+      "visibleMs": 155,
+      "stableMs": 516,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 1318,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 1348.5,
+          "value": 0.33226531661184205,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [],
+      "headerReplacements": 2,
+      "authReplacements": 5,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 12,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 13,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 15,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 4,
+      "first": false,
+      "from": "/account",
+      "to": "/history",
+      "throttle": "4x",
+      "visibleMs": 183,
+      "stableMs": 466,
+      "fullDocumentReload": false,
+      "headingTop": 187,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 1892.6000000014901,
+          "value": 0.002330165501644737,
+          "recentInput": true
+        },
+        {
+          "at": 1903.8999999985099,
+          "value": 0.2944814247532895,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [],
+      "headerReplacements": 3,
+      "authReplacements": 7,
+      "requests": [
+        {
+          "url": "http://localhost:3000/stores?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/compare?_rsc=b9vdp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 11,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 12,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/leads/mine",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 15,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 4,
+      "first": false,
+      "from": "/history",
+      "to": "/vehicles",
+      "throttle": "4x",
+      "visibleMs": 103,
+      "stableMs": 369,
+      "fullDocumentReload": false,
+      "headingTop": 100,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [],
+      "headerReplacements": 4,
+      "authReplacements": 8,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 9,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 14,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 15,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 13,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 13,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 4,
+      "first": false,
+      "from": "/vehicles",
+      "to": "/cost",
+      "throttle": "4x",
+      "visibleMs": 213,
+      "stableMs": 505,
+      "fullDocumentReload": false,
+      "headingTop": 101,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 2646,
+          "duration": 95
+        }
+      ],
+      "headerReplacements": 5,
+      "authReplacements": 10,
+      "requests": [
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 10,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 19,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 4,
+      "first": false,
+      "from": "/cost",
+      "to": "/installment",
+      "throttle": "4x",
+      "visibleMs": 186,
+      "stableMs": 501,
+      "fullDocumentReload": false,
+      "headingTop": 128,
+      "cls": 0,
+      "layoutShiftEvents": [],
+      "longTasks": [
+        {
+          "at": 3166.89999999851,
+          "duration": 60
+        }
+      ],
+      "headerReplacements": 6,
+      "authReplacements": 12,
+      "requests": [
+        {
+          "url": "http://localhost:3000/installment?_rsc=13kdq",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "script"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 5,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        }
+      ]
+    },
+    {
+      "loop": 4,
+      "first": false,
+      "from": "/installment",
+      "to": "/",
+      "throttle": "4x",
+      "visibleMs": 502,
+      "stableMs": 784,
+      "fullDocumentReload": false,
+      "headingTop": 225.34375,
+      "cls": 0,
+      "layoutShiftEvents": [
+        {
+          "at": 4055.60000000149,
+          "value": 0.00031304931640625003,
+          "recentInput": true
+        }
+      ],
+      "longTasks": [
+        {
+          "at": 3631.10000000149,
+          "duration": 336
+        }
+      ],
+      "headerReplacements": 7,
+      "authReplacements": 14,
+      "requests": [
+        {
+          "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 318,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 290,
+          "resourceType": "font"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/auth/me",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 8,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/vehicles",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 14,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 7,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        },
+        {
+          "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+          "method": "GET",
+          "status": 200,
+          "durationMs": 6,
+          "resourceType": "image"
+        }
+      ]
+    }
+  ],
+  "documentNavigations": [
+    {
+      "at": 1792021202759,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021203570,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021204483,
+      "url": "http://localhost:3000/advisor"
+    },
+    {
+      "at": 1792021204970,
+      "url": "http://localhost:3000/account"
+    },
+    {
+      "at": 1792021205514,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021206000,
+      "url": "http://localhost:3000/vehicles"
+    },
+    {
+      "at": 1792021206473,
+      "url": "http://localhost:3000/cost"
+    },
+    {
+      "at": 1792021207058,
+      "url": "http://localhost:3000/installment"
+    },
+    {
+      "at": 1792021207551,
+      "url": "http://localhost:3000/"
+    },
+    {
+      "at": 1792021208518,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021209010,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021209433,
+      "url": "http://localhost:3000/advisor"
+    },
+    {
+      "at": 1792021209990,
+      "url": "http://localhost:3000/account"
+    },
+    {
+      "at": 1792021210528,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021211174,
+      "url": "http://localhost:3000/vehicles"
+    },
+    {
+      "at": 1792021211598,
+      "url": "http://localhost:3000/cost"
+    },
+    {
+      "at": 1792021212127,
+      "url": "http://localhost:3000/installment"
+    },
+    {
+      "at": 1792021212644,
+      "url": "http://localhost:3000/"
+    },
+    {
+      "at": 1792021213400,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021213805,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021214197,
+      "url": "http://localhost:3000/advisor"
+    },
+    {
+      "at": 1792021214714,
+      "url": "http://localhost:3000/account"
+    },
+    {
+      "at": 1792021215335,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021215819,
+      "url": "http://localhost:3000/vehicles"
+    },
+    {
+      "at": 1792021216243,
+      "url": "http://localhost:3000/cost"
+    },
+    {
+      "at": 1792021216806,
+      "url": "http://localhost:3000/installment"
+    },
+    {
+      "at": 1792021217350,
+      "url": "http://localhost:3000/"
+    },
+    {
+      "at": 1792021218131,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021218545,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021218937,
+      "url": "http://localhost:3000/advisor"
+    },
+    {
+      "at": 1792021219434,
+      "url": "http://localhost:3000/account"
+    },
+    {
+      "at": 1792021220076,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021220642,
+      "url": "http://localhost:3000/vehicles"
+    },
+    {
+      "at": 1792021221048,
+      "url": "http://localhost:3000/cost"
+    },
+    {
+      "at": 1792021221639,
+      "url": "http://localhost:3000/installment"
+    },
+    {
+      "at": 1792021222151,
+      "url": "http://localhost:3000/"
+    },
+    {
+      "at": 1792021222899,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021223315,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021223678,
+      "url": "http://localhost:3000/advisor"
+    },
+    {
+      "at": 1792021224143,
+      "url": "http://localhost:3000/account"
+    },
+    {
+      "at": 1792021224717,
+      "url": "http://localhost:3000/history"
+    },
+    {
+      "at": 1792021225127,
+      "url": "http://localhost:3000/vehicles"
+    },
+    {
+      "at": 1792021225536,
+      "url": "http://localhost:3000/cost"
+    },
+    {
+      "at": 1792021226055,
+      "url": "http://localhost:3000/installment"
+    },
+    {
+      "at": 1792021226517,
+      "url": "http://localhost:3000/"
+    }
+  ],
+  "consoleIssues": [],
+  "requestSummary": [
+    {
+      "url": "http://localhost:3000/history",
+      "method": "GET",
+      "startedAt": 1792021202505,
+      "resourceType": "document",
+      "durationMs": 701,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/image?url=%2Flogonhom.png&w=48&q=75",
+      "method": "GET",
+      "startedAt": 1792021202781,
+      "resourceType": "image",
+      "durationMs": 24,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/af29a6fe7177cc67.css",
+      "method": "GET",
+      "startedAt": 1792021202782,
+      "resourceType": "stylesheet",
+      "durationMs": 23,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/302eef3fb7370a7a.css",
+      "method": "GET",
+      "startedAt": 1792021202782,
+      "resourceType": "stylesheet",
+      "durationMs": 24,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/webpack-516fb0afaf34d53e.js",
+      "method": "GET",
+      "startedAt": 1792021202791,
+      "resourceType": "script",
+      "durationMs": 31,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/cd5dbc63-459d3a12300bf3cf.js",
+      "method": "GET",
+      "startedAt": 1792021202791,
+      "resourceType": "script",
+      "durationMs": 34,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/722-ecff936d37137542.js",
+      "method": "GET",
+      "startedAt": 1792021202792,
+      "resourceType": "script",
+      "durationMs": 37,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/main-app-7d76e9b34e367165.js",
+      "method": "GET",
+      "startedAt": 1792021202793,
+      "resourceType": "script",
+      "durationMs": 34,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/328-a2785670fa5430ea.js",
+      "method": "GET",
+      "startedAt": 1792021202793,
+      "resourceType": "script",
+      "durationMs": 35,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/469-cd6984555294abdf.js",
+      "method": "GET",
+      "startedAt": 1792021202793,
+      "resourceType": "script",
+      "durationMs": 35,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/332-46bff38bded41f27.js",
+      "method": "GET",
+      "startedAt": 1792021202793,
+      "resourceType": "script",
+      "durationMs": 38,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/history/page-42d0d83a09f4a864.js",
+      "method": "GET",
+      "startedAt": 1792021202793,
+      "resourceType": "script",
+      "durationMs": 38,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021203101,
+      "resourceType": "font",
+      "durationMs": 286,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8e9860b6e62d6359-s.woff2",
+      "method": "GET",
+      "startedAt": 1792021203101,
+      "resourceType": "font",
+      "durationMs": 227,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/df0a9ae256c0569c-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021203101,
+      "resourceType": "font",
+      "durationMs": 227,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021203601,
+      "resourceType": "fetch",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021203605,
+      "resourceType": "fetch",
+      "durationMs": 22,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021203606,
+      "resourceType": "fetch",
+      "durationMs": 21,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021203606,
+      "resourceType": "fetch",
+      "durationMs": 18,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021203608,
+      "resourceType": "fetch",
+      "durationMs": 353,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021203626,
+      "resourceType": "fetch",
+      "durationMs": 23,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/advisor?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021203628,
+      "resourceType": "fetch",
+      "durationMs": 21,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021203628,
+      "resourceType": "fetch",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/cost?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021203628,
+      "resourceType": "fetch",
+      "durationMs": 17,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021203628,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/842-3ff42df6a3a30f62.js",
+      "method": "GET",
+      "startedAt": 1792021203661,
+      "resourceType": "script",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/page-17e5a493aca60733.js",
+      "method": "GET",
+      "startedAt": 1792021203661,
+      "resourceType": "script",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/terms?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021203661,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/advisor/page-56dfc2ca96290b3c.js",
+      "method": "GET",
+      "startedAt": 1792021203665,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/vehicles/page-61eff66238f717cf.js",
+      "method": "GET",
+      "startedAt": 1792021203670,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/cost/page-e4c90c9604319fc5.js",
+      "method": "GET",
+      "startedAt": 1792021203678,
+      "resourceType": "script",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/terms/page-a4a266638920a431.js",
+      "method": "GET",
+      "startedAt": 1792021203695,
+      "resourceType": "script",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/account?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021203733,
+      "resourceType": "fetch",
+      "durationMs": 4,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/account/page-3762c8a9f2590cc2.js",
+      "method": "GET",
+      "startedAt": 1792021203743,
+      "resourceType": "script",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/deposit?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021204090,
+      "resourceType": "fetch",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021204601,
+      "resourceType": "fetch",
+      "durationMs": 4,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021204602,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021205001,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021205003,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021205003,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021205004,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021205005,
+      "resourceType": "fetch",
+      "durationMs": 17,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/stores?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021205446,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/compare?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021205446,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+      "method": "GET",
+      "startedAt": 1792021205460,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+      "method": "GET",
+      "startedAt": 1792021205465,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021205544,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021205545,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021205547,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021205548,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021205548,
+      "resourceType": "fetch",
+      "durationMs": 19,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021206048,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021206049,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021206050,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+      "method": "GET",
+      "startedAt": 1792021206319,
+      "resourceType": "image",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+      "method": "GET",
+      "startedAt": 1792021206320,
+      "resourceType": "image",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+      "method": "GET",
+      "startedAt": 1792021206321,
+      "resourceType": "image",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+      "method": "GET",
+      "startedAt": 1792021206321,
+      "resourceType": "image",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+      "method": "GET",
+      "startedAt": 1792021206321,
+      "resourceType": "image",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+      "method": "GET",
+      "startedAt": 1792021206321,
+      "resourceType": "image",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021206331,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021206332,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021206332,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021206594,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021206595,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+      "method": "GET",
+      "startedAt": 1792021206595,
+      "resourceType": "fetch",
+      "durationMs": 28,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=13kdq",
+      "method": "GET",
+      "startedAt": 1792021206966,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+      "method": "GET",
+      "startedAt": 1792021206996,
+      "resourceType": "script",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021207130,
+      "resourceType": "fetch",
+      "durationMs": 4,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021207131,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021208084,
+      "resourceType": "font",
+      "durationMs": 513,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021208084,
+      "resourceType": "font",
+      "durationMs": 484,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021208152,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021208153,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021208154,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+      "method": "GET",
+      "startedAt": 1792021208467,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+      "method": "GET",
+      "startedAt": 1792021208468,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+      "method": "GET",
+      "startedAt": 1792021208468,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+      "method": "GET",
+      "startedAt": 1792021208468,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/history",
+      "method": "GET",
+      "startedAt": 1792021208502,
+      "resourceType": "document",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/image?url=%2Flogonhom.png&w=48&q=75",
+      "method": "GET",
+      "startedAt": 1792021208537,
+      "resourceType": "image",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/af29a6fe7177cc67.css",
+      "method": "GET",
+      "startedAt": 1792021208537,
+      "resourceType": "stylesheet",
+      "durationMs": 18,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/302eef3fb7370a7a.css",
+      "method": "GET",
+      "startedAt": 1792021208537,
+      "resourceType": "stylesheet",
+      "durationMs": 19,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/webpack-516fb0afaf34d53e.js",
+      "method": "GET",
+      "startedAt": 1792021208544,
+      "resourceType": "script",
+      "durationMs": 24,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/cd5dbc63-459d3a12300bf3cf.js",
+      "method": "GET",
+      "startedAt": 1792021208545,
+      "resourceType": "script",
+      "durationMs": 31,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/722-ecff936d37137542.js",
+      "method": "GET",
+      "startedAt": 1792021208545,
+      "resourceType": "script",
+      "durationMs": 29,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/main-app-7d76e9b34e367165.js",
+      "method": "GET",
+      "startedAt": 1792021208545,
+      "resourceType": "script",
+      "durationMs": 24,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/328-a2785670fa5430ea.js",
+      "method": "GET",
+      "startedAt": 1792021208546,
+      "resourceType": "script",
+      "durationMs": 27,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/469-cd6984555294abdf.js",
+      "method": "GET",
+      "startedAt": 1792021208546,
+      "resourceType": "script",
+      "durationMs": 28,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/332-46bff38bded41f27.js",
+      "method": "GET",
+      "startedAt": 1792021208546,
+      "resourceType": "script",
+      "durationMs": 27,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/history/page-42d0d83a09f4a864.js",
+      "method": "GET",
+      "startedAt": 1792021208546,
+      "resourceType": "script",
+      "durationMs": 28,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021208724,
+      "resourceType": "font",
+      "durationMs": 149,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8e9860b6e62d6359-s.woff2",
+      "method": "GET",
+      "startedAt": 1792021208724,
+      "resourceType": "font",
+      "durationMs": 139,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/df0a9ae256c0569c-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021208724,
+      "resourceType": "font",
+      "durationMs": 140,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021209038,
+      "resourceType": "fetch",
+      "durationMs": 17,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021209039,
+      "resourceType": "fetch",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021209040,
+      "resourceType": "fetch",
+      "durationMs": 21,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021209041,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021209042,
+      "resourceType": "fetch",
+      "durationMs": 23,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021209059,
+      "resourceType": "fetch",
+      "durationMs": 30,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/advisor?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021209060,
+      "resourceType": "fetch",
+      "durationMs": 26,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021209060,
+      "resourceType": "fetch",
+      "durationMs": 23,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/cost?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021209060,
+      "resourceType": "fetch",
+      "durationMs": 21,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021209060,
+      "resourceType": "fetch",
+      "durationMs": 17,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/842-3ff42df6a3a30f62.js",
+      "method": "GET",
+      "startedAt": 1792021209101,
+      "resourceType": "script",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/page-17e5a493aca60733.js",
+      "method": "GET",
+      "startedAt": 1792021209101,
+      "resourceType": "script",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/terms?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021209102,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/advisor/page-56dfc2ca96290b3c.js",
+      "method": "GET",
+      "startedAt": 1792021209108,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/vehicles/page-61eff66238f717cf.js",
+      "method": "GET",
+      "startedAt": 1792021209115,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/cost/page-e4c90c9604319fc5.js",
+      "method": "GET",
+      "startedAt": 1792021209122,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/terms/page-a4a266638920a431.js",
+      "method": "GET",
+      "startedAt": 1792021209149,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/account?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021209344,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/deposit?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021209345,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/account/page-3762c8a9f2590cc2.js",
+      "method": "GET",
+      "startedAt": 1792021209363,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021209583,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021209584,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021210021,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021210022,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021210023,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021210023,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021210024,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/stores?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021210455,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/compare?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021210456,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+      "method": "GET",
+      "startedAt": 1792021210470,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+      "method": "GET",
+      "startedAt": 1792021210475,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021210562,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021210564,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021210564,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021210565,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021210566,
+      "resourceType": "fetch",
+      "durationMs": 17,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021211236,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021211237,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021211238,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+      "method": "GET",
+      "startedAt": 1792021211434,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+      "method": "GET",
+      "startedAt": 1792021211435,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+      "method": "GET",
+      "startedAt": 1792021211435,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+      "method": "GET",
+      "startedAt": 1792021211435,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+      "method": "GET",
+      "startedAt": 1792021211435,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+      "method": "GET",
+      "startedAt": 1792021211435,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021211441,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021211442,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021211443,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021211707,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021211707,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+      "method": "GET",
+      "startedAt": 1792021211708,
+      "resourceType": "fetch",
+      "durationMs": 26,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=13kdq",
+      "method": "GET",
+      "startedAt": 1792021212057,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+      "method": "GET",
+      "startedAt": 1792021212077,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021212197,
+      "resourceType": "fetch",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021212198,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021212953,
+      "resourceType": "font",
+      "durationMs": 293,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021212953,
+      "resourceType": "font",
+      "durationMs": 279,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021213049,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021213050,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021213050,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+      "method": "GET",
+      "startedAt": 1792021213355,
+      "resourceType": "image",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+      "method": "GET",
+      "startedAt": 1792021213356,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+      "method": "GET",
+      "startedAt": 1792021213356,
+      "resourceType": "image",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+      "method": "GET",
+      "startedAt": 1792021213356,
+      "resourceType": "image",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/history",
+      "method": "GET",
+      "startedAt": 1792021213383,
+      "resourceType": "document",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/image?url=%2Flogonhom.png&w=48&q=75",
+      "method": "GET",
+      "startedAt": 1792021213419,
+      "resourceType": "image",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/af29a6fe7177cc67.css",
+      "method": "GET",
+      "startedAt": 1792021213420,
+      "resourceType": "stylesheet",
+      "durationMs": 18,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/302eef3fb7370a7a.css",
+      "method": "GET",
+      "startedAt": 1792021213420,
+      "resourceType": "stylesheet",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/webpack-516fb0afaf34d53e.js",
+      "method": "GET",
+      "startedAt": 1792021213427,
+      "resourceType": "script",
+      "durationMs": 24,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/cd5dbc63-459d3a12300bf3cf.js",
+      "method": "GET",
+      "startedAt": 1792021213428,
+      "resourceType": "script",
+      "durationMs": 30,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/722-ecff936d37137542.js",
+      "method": "GET",
+      "startedAt": 1792021213428,
+      "resourceType": "script",
+      "durationMs": 29,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/main-app-7d76e9b34e367165.js",
+      "method": "GET",
+      "startedAt": 1792021213428,
+      "resourceType": "script",
+      "durationMs": 24,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/328-a2785670fa5430ea.js",
+      "method": "GET",
+      "startedAt": 1792021213428,
+      "resourceType": "script",
+      "durationMs": 27,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/469-cd6984555294abdf.js",
+      "method": "GET",
+      "startedAt": 1792021213428,
+      "resourceType": "script",
+      "durationMs": 27,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/332-46bff38bded41f27.js",
+      "method": "GET",
+      "startedAt": 1792021213428,
+      "resourceType": "script",
+      "durationMs": 27,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/history/page-42d0d83a09f4a864.js",
+      "method": "GET",
+      "startedAt": 1792021213428,
+      "resourceType": "script",
+      "durationMs": 28,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021213602,
+      "resourceType": "font",
+      "durationMs": 143,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8e9860b6e62d6359-s.woff2",
+      "method": "GET",
+      "startedAt": 1792021213603,
+      "resourceType": "font",
+      "durationMs": 136,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/df0a9ae256c0569c-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021213603,
+      "resourceType": "font",
+      "durationMs": 135,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021213824,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021213825,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021213827,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021213828,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021213829,
+      "resourceType": "fetch",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021213836,
+      "resourceType": "fetch",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/advisor?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021213836,
+      "resourceType": "fetch",
+      "durationMs": 18,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021213837,
+      "resourceType": "fetch",
+      "durationMs": 17,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/cost?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021213837,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021213837,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/842-3ff42df6a3a30f62.js",
+      "method": "GET",
+      "startedAt": 1792021213871,
+      "resourceType": "script",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/page-17e5a493aca60733.js",
+      "method": "GET",
+      "startedAt": 1792021213871,
+      "resourceType": "script",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/terms?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021213871,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/advisor/page-56dfc2ca96290b3c.js",
+      "method": "GET",
+      "startedAt": 1792021213877,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/vehicles/page-61eff66238f717cf.js",
+      "method": "GET",
+      "startedAt": 1792021213885,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/cost/page-e4c90c9604319fc5.js",
+      "method": "GET",
+      "startedAt": 1792021213890,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/terms/page-a4a266638920a431.js",
+      "method": "GET",
+      "startedAt": 1792021214063,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/account?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021214071,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/deposit?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021214071,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/account/page-3762c8a9f2590cc2.js",
+      "method": "GET",
+      "startedAt": 1792021214083,
+      "resourceType": "script",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021214302,
+      "resourceType": "fetch",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021214303,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021214745,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021214746,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021214747,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021214747,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021214748,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/stores?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021215275,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/compare?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021215275,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+      "method": "GET",
+      "startedAt": 1792021215288,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+      "method": "GET",
+      "startedAt": 1792021215293,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021215365,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021215366,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021215367,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021215367,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021215368,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021215865,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021215866,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021215867,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+      "method": "GET",
+      "startedAt": 1792021216037,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+      "method": "GET",
+      "startedAt": 1792021216038,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+      "method": "GET",
+      "startedAt": 1792021216038,
+      "resourceType": "image",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+      "method": "GET",
+      "startedAt": 1792021216038,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+      "method": "GET",
+      "startedAt": 1792021216038,
+      "resourceType": "image",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+      "method": "GET",
+      "startedAt": 1792021216038,
+      "resourceType": "image",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021216058,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021216059,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021216059,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021216355,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021216356,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+      "method": "GET",
+      "startedAt": 1792021216357,
+      "resourceType": "fetch",
+      "durationMs": 17,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=13kdq",
+      "method": "GET",
+      "startedAt": 1792021216743,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+      "method": "GET",
+      "startedAt": 1792021216761,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021216878,
+      "resourceType": "fetch",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021216879,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021217676,
+      "resourceType": "font",
+      "durationMs": 309,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021217676,
+      "resourceType": "font",
+      "durationMs": 295,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021217777,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021217778,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021217778,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+      "method": "GET",
+      "startedAt": 1792021218081,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+      "method": "GET",
+      "startedAt": 1792021218081,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+      "method": "GET",
+      "startedAt": 1792021218082,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+      "method": "GET",
+      "startedAt": 1792021218082,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/history",
+      "method": "GET",
+      "startedAt": 1792021218114,
+      "resourceType": "document",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/image?url=%2Flogonhom.png&w=48&q=75",
+      "method": "GET",
+      "startedAt": 1792021218151,
+      "resourceType": "image",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/af29a6fe7177cc67.css",
+      "method": "GET",
+      "startedAt": 1792021218151,
+      "resourceType": "stylesheet",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/302eef3fb7370a7a.css",
+      "method": "GET",
+      "startedAt": 1792021218151,
+      "resourceType": "stylesheet",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/webpack-516fb0afaf34d53e.js",
+      "method": "GET",
+      "startedAt": 1792021218159,
+      "resourceType": "script",
+      "durationMs": 25,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/cd5dbc63-459d3a12300bf3cf.js",
+      "method": "GET",
+      "startedAt": 1792021218160,
+      "resourceType": "script",
+      "durationMs": 31,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/722-ecff936d37137542.js",
+      "method": "GET",
+      "startedAt": 1792021218160,
+      "resourceType": "script",
+      "durationMs": 31,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/main-app-7d76e9b34e367165.js",
+      "method": "GET",
+      "startedAt": 1792021218160,
+      "resourceType": "script",
+      "durationMs": 25,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/328-a2785670fa5430ea.js",
+      "method": "GET",
+      "startedAt": 1792021218160,
+      "resourceType": "script",
+      "durationMs": 26,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/469-cd6984555294abdf.js",
+      "method": "GET",
+      "startedAt": 1792021218160,
+      "resourceType": "script",
+      "durationMs": 26,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/332-46bff38bded41f27.js",
+      "method": "GET",
+      "startedAt": 1792021218160,
+      "resourceType": "script",
+      "durationMs": 27,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/history/page-42d0d83a09f4a864.js",
+      "method": "GET",
+      "startedAt": 1792021218160,
+      "resourceType": "script",
+      "durationMs": 27,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021218335,
+      "resourceType": "font",
+      "durationMs": 147,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8e9860b6e62d6359-s.woff2",
+      "method": "GET",
+      "startedAt": 1792021218335,
+      "resourceType": "font",
+      "durationMs": 139,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/df0a9ae256c0569c-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021218335,
+      "resourceType": "font",
+      "durationMs": 137,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021218566,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021218567,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021218568,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021218568,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021218569,
+      "resourceType": "fetch",
+      "durationMs": 18,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021218582,
+      "resourceType": "fetch",
+      "durationMs": 24,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/advisor?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021218583,
+      "resourceType": "fetch",
+      "durationMs": 22,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021218583,
+      "resourceType": "fetch",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/cost?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021218583,
+      "resourceType": "fetch",
+      "durationMs": 18,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021218583,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/842-3ff42df6a3a30f62.js",
+      "method": "GET",
+      "startedAt": 1792021218621,
+      "resourceType": "script",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/page-17e5a493aca60733.js",
+      "method": "GET",
+      "startedAt": 1792021218622,
+      "resourceType": "script",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/terms?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021218622,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/advisor/page-56dfc2ca96290b3c.js",
+      "method": "GET",
+      "startedAt": 1792021218630,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/vehicles/page-61eff66238f717cf.js",
+      "method": "GET",
+      "startedAt": 1792021218636,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/cost/page-e4c90c9604319fc5.js",
+      "method": "GET",
+      "startedAt": 1792021218643,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/terms/page-a4a266638920a431.js",
+      "method": "GET",
+      "startedAt": 1792021218820,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/account?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021218835,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/deposit?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021218835,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/account/page-3762c8a9f2590cc2.js",
+      "method": "GET",
+      "startedAt": 1792021218856,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021219046,
+      "resourceType": "fetch",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021219047,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021219472,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021219473,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021219474,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021219474,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021219475,
+      "resourceType": "fetch",
+      "durationMs": 18,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/stores?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021220014,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/compare?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021220015,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+      "method": "GET",
+      "startedAt": 1792021220029,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+      "method": "GET",
+      "startedAt": 1792021220034,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021220109,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021220110,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021220111,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021220111,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021220112,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021220688,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021220689,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021220690,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+      "method": "GET",
+      "startedAt": 1792021220873,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+      "method": "GET",
+      "startedAt": 1792021220873,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+      "method": "GET",
+      "startedAt": 1792021220873,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+      "method": "GET",
+      "startedAt": 1792021220873,
+      "resourceType": "image",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+      "method": "GET",
+      "startedAt": 1792021220873,
+      "resourceType": "image",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+      "method": "GET",
+      "startedAt": 1792021220873,
+      "resourceType": "image",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021220881,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021220882,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021220883,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021221152,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021221154,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+      "method": "GET",
+      "startedAt": 1792021221154,
+      "resourceType": "fetch",
+      "durationMs": 29,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=13kdq",
+      "method": "GET",
+      "startedAt": 1792021221576,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+      "method": "GET",
+      "startedAt": 1792021221594,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021221707,
+      "resourceType": "fetch",
+      "durationMs": 4,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021221708,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021222495,
+      "resourceType": "font",
+      "durationMs": 330,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021222495,
+      "resourceType": "font",
+      "durationMs": 312,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021222572,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021222573,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021222574,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+      "method": "GET",
+      "startedAt": 1792021222847,
+      "resourceType": "image",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+      "method": "GET",
+      "startedAt": 1792021222847,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+      "method": "GET",
+      "startedAt": 1792021222848,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+      "method": "GET",
+      "startedAt": 1792021222848,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/history",
+      "method": "GET",
+      "startedAt": 1792021222881,
+      "resourceType": "document",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/image?url=%2Flogonhom.png&w=48&q=75",
+      "method": "GET",
+      "startedAt": 1792021222919,
+      "resourceType": "image",
+      "durationMs": 19,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/af29a6fe7177cc67.css",
+      "method": "GET",
+      "startedAt": 1792021222920,
+      "resourceType": "stylesheet",
+      "durationMs": 18,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/css/302eef3fb7370a7a.css",
+      "method": "GET",
+      "startedAt": 1792021222920,
+      "resourceType": "stylesheet",
+      "durationMs": 20,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/webpack-516fb0afaf34d53e.js",
+      "method": "GET",
+      "startedAt": 1792021222927,
+      "resourceType": "script",
+      "durationMs": 23,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/cd5dbc63-459d3a12300bf3cf.js",
+      "method": "GET",
+      "startedAt": 1792021222927,
+      "resourceType": "script",
+      "durationMs": 29,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/722-ecff936d37137542.js",
+      "method": "GET",
+      "startedAt": 1792021222928,
+      "resourceType": "script",
+      "durationMs": 28,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/main-app-7d76e9b34e367165.js",
+      "method": "GET",
+      "startedAt": 1792021222928,
+      "resourceType": "script",
+      "durationMs": 24,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/328-a2785670fa5430ea.js",
+      "method": "GET",
+      "startedAt": 1792021222928,
+      "resourceType": "script",
+      "durationMs": 26,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/469-cd6984555294abdf.js",
+      "method": "GET",
+      "startedAt": 1792021222928,
+      "resourceType": "script",
+      "durationMs": 26,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/332-46bff38bded41f27.js",
+      "method": "GET",
+      "startedAt": 1792021222928,
+      "resourceType": "script",
+      "durationMs": 28,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/history/page-42d0d83a09f4a864.js",
+      "method": "GET",
+      "startedAt": 1792021222928,
+      "resourceType": "script",
+      "durationMs": 28,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021223102,
+      "resourceType": "font",
+      "durationMs": 147,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8e9860b6e62d6359-s.woff2",
+      "method": "GET",
+      "startedAt": 1792021223103,
+      "resourceType": "font",
+      "durationMs": 139,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/df0a9ae256c0569c-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021223103,
+      "resourceType": "font",
+      "durationMs": 139,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021223335,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021223336,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021223338,
+      "resourceType": "fetch",
+      "durationMs": 17,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021223338,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021223339,
+      "resourceType": "fetch",
+      "durationMs": 19,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021223350,
+      "resourceType": "fetch",
+      "durationMs": 23,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/advisor?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021223351,
+      "resourceType": "fetch",
+      "durationMs": 21,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021223351,
+      "resourceType": "fetch",
+      "durationMs": 19,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/cost?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021223351,
+      "resourceType": "fetch",
+      "durationMs": 17,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021223352,
+      "resourceType": "fetch",
+      "durationMs": 16,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/842-3ff42df6a3a30f62.js",
+      "method": "GET",
+      "startedAt": 1792021223389,
+      "resourceType": "script",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/page-17e5a493aca60733.js",
+      "method": "GET",
+      "startedAt": 1792021223389,
+      "resourceType": "script",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/terms?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021223390,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/advisor/page-56dfc2ca96290b3c.js",
+      "method": "GET",
+      "startedAt": 1792021223396,
+      "resourceType": "script",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/vehicles/page-61eff66238f717cf.js",
+      "method": "GET",
+      "startedAt": 1792021223402,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/cost/page-e4c90c9604319fc5.js",
+      "method": "GET",
+      "startedAt": 1792021223406,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/terms/page-a4a266638920a431.js",
+      "method": "GET",
+      "startedAt": 1792021223431,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/account?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021223598,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/deposit?_rsc=v4muy",
+      "method": "GET",
+      "startedAt": 1792021223598,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/account/page-3762c8a9f2590cc2.js",
+      "method": "GET",
+      "startedAt": 1792021223613,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021223789,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021223791,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021224175,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021224176,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021224177,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021224178,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021224178,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/stores?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021224652,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/compare?_rsc=b9vdp",
+      "method": "GET",
+      "startedAt": 1792021224652,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/stores/page-903954ef58497e13.js",
+      "method": "GET",
+      "startedAt": 1792021224665,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/compare/page-15708e77817b066c.js",
+      "method": "GET",
+      "startedAt": 1792021224670,
+      "resourceType": "script",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021224749,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021224750,
+      "resourceType": "fetch",
+      "durationMs": 11,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021224750,
+      "resourceType": "fetch",
+      "durationMs": 12,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/leads/mine",
+      "method": "GET",
+      "startedAt": 1792021224751,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021224751,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021225171,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021225172,
+      "resourceType": "fetch",
+      "durationMs": 9,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021225173,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+      "method": "GET",
+      "startedAt": 1792021225358,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+      "method": "GET",
+      "startedAt": 1792021225359,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+      "method": "GET",
+      "startedAt": 1792021225359,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo/202602-2-1.webp",
+      "method": "GET",
+      "startedAt": 1792021225359,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+      "method": "GET",
+      "startedAt": 1792021225359,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+      "method": "GET",
+      "startedAt": 1792021225359,
+      "resourceType": "image",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021225364,
+      "resourceType": "fetch",
+      "durationMs": 15,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021225366,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vehicles/vinfast-amio-s2?_rsc=1tk31",
+      "method": "GET",
+      "startedAt": 1792021225366,
+      "resourceType": "fetch",
+      "durationMs": 13,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021225650,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021225651,
+      "resourceType": "fetch",
+      "durationMs": 10,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/tools/cost/profiles",
+      "method": "GET",
+      "startedAt": 1792021225651,
+      "resourceType": "fetch",
+      "durationMs": 19,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/installment?_rsc=13kdq",
+      "method": "GET",
+      "startedAt": 1792021225988,
+      "resourceType": "fetch",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/chunks/app/installment/page-f39fbe672ef72063.js",
+      "method": "GET",
+      "startedAt": 1792021226009,
+      "resourceType": "script",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021226131,
+      "resourceType": "fetch",
+      "durationMs": 5,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021226132,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021226848,
+      "resourceType": "font",
+      "durationMs": 318,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/_next/static/media/8ebc6e9dde468c4a-s.p.woff2",
+      "method": "GET",
+      "startedAt": 1792021226848,
+      "resourceType": "font",
+      "durationMs": 290,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021226927,
+      "resourceType": "fetch",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/auth/me",
+      "method": "GET",
+      "startedAt": 1792021226929,
+      "resourceType": "fetch",
+      "durationMs": 8,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/api/v1/vehicles",
+      "method": "GET",
+      "startedAt": 1792021226929,
+      "resourceType": "fetch",
+      "durationMs": 14,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/zgoo/202511-den-bong-1.webp",
+      "method": "GET",
+      "startedAt": 1792021227211,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+      "method": "GET",
+      "startedAt": 1792021227211,
+      "resourceType": "image",
+      "durationMs": 7,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+      "method": "GET",
+      "startedAt": 1792021227211,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+      "method": "GET",
+      "startedAt": 1792021227211,
+      "resourceType": "image",
+      "durationMs": 6,
+      "status": 200
+    }
+  ]
+}

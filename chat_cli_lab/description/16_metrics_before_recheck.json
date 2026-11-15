@@ -1,0 +1,65 @@
+{
+  "live_cases": 5,
+  "live_pass": 5,
+  "turns": 7,
+  "api_attempts": 17,
+  "api_successes": 17,
+  "writer_called": 5,
+  "writer_applied": 4,
+  "latency_p50_ms": 4732.4,
+  "latency_p95_nearest_rank_ms": 9110.1,
+  "usage": {
+    "jev": {
+      "attempts": 7,
+      "successes": 7,
+      "provider_reported_usage": {
+        "input_tokens": 3973,
+        "output_tokens": 371,
+        "cost": 0.000166866
+      }
+    },
+    "planner": {
+      "attempts": 5,
+      "successes": 5,
+      "provider_reported_usage": {
+        "prompt_tokens": 6415,
+        "completion_tokens": 454,
+        "total_tokens": 6869
+      }
+    },
+    "writer": {
+      "attempts": 5,
+      "successes": 5,
+      "provider_reported_usage": {
+        "prompt_tokens": 2688,
+        "completion_tokens": 275,
+        "total_tokens": 2963
+      }
+    }
+  },
+  "suites": {
+    "tests": {
+      "tests": 208,
+      "failure_records": 50,
+      "error_records": 4,
+      "successful": false
+    },
+    "acceptance": {
+      "tests": 62,
+      "failure_records": 3,
+      "error_records": 0,
+      "successful": false
+    }
+  },
+  "baseline_pass": 14,
+  "baseline_cases": 15,
+  "prospective_pass": 8,
+  "prospective_cases": 8,
+  "part02_holdout_pass": 4,
+  "part02_holdout_cases": 4,
+  "real_faq_sha256": "cca7e17a8e9bf7a862567216839fdd606c34105c430dd03ca8762ccefbe0b0bc",
+  "data_fingerprint": "63011b59b19f5da6cc681364b0e2bd4919d28a99b37f2ceba7a4f9caa27d3b5a",
+  "transition_decision": "NO_GO_original_suites_not_green",
+  "billed_cost": null,
+  "cost_note": "usage.cost is provider-reported, currency/full invoice reconciliation not established; missing cost is unknown, never zero."
+}

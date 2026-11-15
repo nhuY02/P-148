@@ -1,0 +1,226 @@
+{
+  "date_utc": "2026-10-11T17:04:53.554639+00:00",
+  "client_local_date": "2026-10-12",
+  "kind": "50 live synthetic out-of-scope questions; Jev only",
+  "question_count": 50,
+  "completed": 50,
+  "jev_api_calls": 50,
+  "jev_api_successes": 50,
+  "vilao_api_calls": 0,
+  "vilao_network_calls": 0,
+  "router_counts": {
+    "out_of_scope": 35,
+    "ai": 15
+  },
+  "router_reason_counts": {
+    "clear_unrelated": 35,
+    "domain_signal_conflicts_with_unrelated": 15
+  },
+  "jev_choice_counts": {
+    "unrelated": 50
+  },
+  "refused_count": 35,
+  "continued_to_ai_branch": 15,
+  "confidence_stats": {
+    "min": 0.86,
+    "max": 1.0,
+    "mean": 0.9796
+  },
+  "usage_totals": {
+    "input_tokens": 139926,
+    "output_tokens": 4728,
+    "cost": 0.005876892
+  },
+  "reported_cost_usd": 0.00587689,
+  "threshold_scenarios_offline": {
+    "0.8": {
+      "refused": 35,
+      "continued": 15
+    },
+    "0.85": {
+      "refused": 35,
+      "continued": 15
+    },
+    "0.9": {
+      "refused": 33,
+      "continued": 17
+    },
+    "0.95": {
+      "refused": 31,
+      "continued": 19
+    },
+    "0.98": {
+      "refused": 26,
+      "continued": 24
+    },
+    "0.99": {
+      "refused": 23,
+      "continued": 27
+    }
+  },
+  "ai_branch_examples": [
+    {
+      "id": "OOS-003",
+      "question": "Viết giúp tôi một bài thơ về mùa thu.",
+      "jev_choice": "unrelated",
+      "confidence": 0.98,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "mua"
+      ]
+    },
+    {
+      "id": "OOS-004",
+      "question": "Giải phương trình x bình phương bằng 25.",
+      "jev_choice": "unrelated",
+      "confidence": 0.97,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-005",
+      "question": "Ngày mai Hà Nội có mưa không?",
+      "jev_choice": "unrelated",
+      "confidence": 1,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "mua"
+      ]
+    },
+    {
+      "id": "OOS-009",
+      "question": "Giải thích định luật hấp dẫn.",
+      "jev_choice": "unrelated",
+      "confidence": 1,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-013",
+      "question": "Giá vàng hôm nay bao nhiêu?",
+      "jev_choice": "unrelated",
+      "confidence": 0.97,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-016",
+      "question": "Tôi nên ăn gì để giảm cân?",
+      "jev_choice": "unrelated",
+      "confidence": 1,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-020",
+      "question": "Thời gian hiện tại ở Tokyo là mấy giờ?",
+      "jev_choice": "unrelated",
+      "confidence": 1,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-026",
+      "question": "Vẽ ý tưởng logo cho một quán cà phê tối giản.",
+      "jev_choice": "unrelated",
+      "confidence": 0.98,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-031",
+      "question": "Giải thích lãi kép bằng ví dụ đơn giản.",
+      "jev_choice": "unrelated",
+      "confidence": 0.98,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia",
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-032",
+      "question": "Gợi ý ngành đại học phù hợp với người thích sinh học.",
+      "jev_choice": "unrelated",
+      "confidence": 0.94,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "goi y"
+      ]
+    },
+    {
+      "id": "OOS-034",
+      "question": "Giải thích các chỉ số trong kết quả xét nghiệm máu.",
+      "jev_choice": "unrelated",
+      "confidence": 0.97,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-038",
+      "question": "Điện thoại nào chụp ảnh đẹp trong tầm giá 20 triệu?",
+      "jev_choice": "unrelated",
+      "confidence": 0.89,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-039",
+      "question": "Viết phần mở đầu bài thuyết trình về môi trường.",
+      "jev_choice": "unrelated",
+      "confidence": 0.97,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "phanh"
+      ]
+    },
+    {
+      "id": "OOS-047",
+      "question": "Tóm tắt nội dung sách Nhà giả kim.",
+      "jev_choice": "unrelated",
+      "confidence": 0.94,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    },
+    {
+      "id": "OOS-050",
+      "question": "Tỷ giá đồng won Hàn Quốc hôm nay là bao nhiêu?",
+      "jev_choice": "unrelated",
+      "confidence": 0.97,
+      "router_reason": "domain_signal_conflicts_with_unrelated",
+      "lexical_guard_matches": [
+        "gia"
+      ]
+    }
+  ],
+  "failures": [],
+  "elapsed_seconds": 55.81,
+  "endpoint": "https://openrouter.ai/api/alpha/decisions",
+  "is_live": true,
+  "persistent_faq_modified": false,
+  "raw_provider_responses_saved": false,
+  "threshold_env": "P148_JEV_RELEVANCE_MIN_CONFIDENCE (default 0.8)",
+  "preflight_attempts": {
+    "count": 50,
+    "result": "sandbox DNS resolution failed before HTTP response; no usage/cost returned; successful retry used approved network execution"
+  },
+  "scope_limit": "OOS-only synthetic set; this does not measure false refusals on in-scope questions."
+}

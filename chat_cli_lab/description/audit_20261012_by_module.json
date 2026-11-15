@@ -1,0 +1,314 @@
+[
+  {
+    "module": "test_answer_validation",
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.093
+  },
+  {
+    "module": "test_audit_regressions",
+    "tests": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.666
+  },
+  {
+    "module": "test_baseline",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.093
+  },
+  {
+    "module": "test_budget_recommendation",
+    "tests": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.178
+  },
+  {
+    "module": "test_catalog_presentation",
+    "tests": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.103
+  },
+  {
+    "module": "test_clarification_session",
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.148
+  },
+  {
+    "module": "test_cleanup",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.034
+  },
+  {
+    "module": "test_composition",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.056
+  },
+  {
+    "module": "test_config",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.032
+  },
+  {
+    "module": "test_context_data",
+    "tests": 21,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.727
+  },
+  {
+    "module": "test_contract",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.002
+  },
+  {
+    "module": "test_evaluation16",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.441
+  },
+  {
+    "module": "test_evidence_executor",
+    "tests": 20,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.854
+  },
+  {
+    "module": "test_evidence_relevance",
+    "tests": 23,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.211
+  },
+  {
+    "module": "test_exact_faq_routing",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 5.243
+  },
+  {
+    "module": "test_faq_candidates",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.071
+  },
+  {
+    "module": "test_faq_equivalence",
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 3.432
+  },
+  {
+    "module": "test_faq_gate_trace",
+    "tests": 17,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 2.053
+  },
+  {
+    "module": "test_faq_hit",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 1.069
+  },
+  {
+    "module": "test_faq_reuse",
+    "tests": 34,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 3.104
+  },
+  {
+    "module": "test_faq_storage",
+    "tests": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.838
+  },
+  {
+    "module": "test_feedback_faq",
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 1.014
+  },
+  {
+    "module": "test_flow",
+    "tests": 25,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.387
+  },
+  {
+    "module": "test_grounded_writer",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.098
+  },
+  {
+    "module": "test_installment_policy",
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.751
+  },
+  {
+    "module": "test_jev_decision",
+    "tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.051
+  },
+  {
+    "module": "test_legacy_faq",
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.859
+  },
+  {
+    "module": "test_natural_writer",
+    "tests": 31,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 2.753
+  },
+  {
+    "module": "test_price_extrema",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.138
+  },
+  {
+    "module": "test_queryframe_planner",
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.117
+  },
+  {
+    "module": "test_routing",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.203
+  },
+  {
+    "module": "test_session_turns",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.062
+  },
+  {
+    "module": "test_social_faq",
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.711
+  },
+  {
+    "module": "test_source_answers",
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.345
+  },
+  {
+    "module": "test_source_context",
+    "tests": 17,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.645
+  },
+  {
+    "module": "test_source_recovery",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.695
+  },
+  {
+    "module": "test_storage_view",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.225
+  },
+  {
+    "module": "test_tool_answers",
+    "tests": 40,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.648
+  },
+  {
+    "module": "test_vehicle_context",
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 1.705
+  }
+]

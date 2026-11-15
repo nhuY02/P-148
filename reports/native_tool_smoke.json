@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Kyo có những màu gì?",
+    "reply": "Kyo hiện có 5 màu: Đỏ, Xanh Oliu, Trắng Ngọc Trai, Đen Bóng và Nâu Ánh Kim.",
+    "used_tools": [
+      "get_vehicle"
+    ],
+    "model_call_count": 2,
+    "tool_steps": 1,
+    "verifier_pass": true,
+    "stop_reason": "completed",
+    "cost_usd": null,
+    "latency_ms": 4182.8,
+    "passed": true,
+    "model_messages": [
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "id": "call_ceb1ed70c3cf43fea02bc4eefe23af3d",
+            "function": {
+              "arguments": "{\"model\":\"Kyo\"}",
+              "name": "get_vehicle"
+            },
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Kyo hiện có 5 màu: Đỏ, Xanh Oliu, Trắng Ngọc Trai, Đen Bóng và Nâu Ánh Kim."
+      }
+    ]
+  },
+  {
+    "question": "So sánh Kyo và Viper về giá và quãng đường đi được.",
+    "reply": "| Mẫu xe | Giá | Quãng đường đi được |\n|---|---:|---:|\n| **Kyo** | 35,3 triệu đồng | 80 km |\n| **Viper** | 40,6 triệu đồng | 78 km |\n\nTheo dữ liệu hiện có, Kyo có giá thấp hơn và quãng đường công bố nhỉnh hơn Viper.",
+    "used_tools": [
+      "compare_vehicles",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "model_call_count": 2,
+    "tool_steps": 3,
+    "verifier_pass": true,
+    "stop_reason": "completed",
+    "cost_usd": null,
+    "latency_ms": 5363.68,
+    "passed": true,
+    "model_messages": [
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "id": "call_4c7d24f3d087455f986715317a59054f",
+            "function": {
+              "arguments": "{\"models\": [\"Kyo\", \"Viper\"]}",
+              "name": "compare_vehicles"
+            },
+            "type": "function"
+          },
+          {
+            "id": "call_f221fcef024d49a4ba9cae613bab4908",
+            "function": {
+              "arguments": "{\"model\": \"Kyo\"}",
+              "name": "get_vehicle"
+            },
+            "type": "function"
+          },
+          {
+            "id": "call_e31c57bb1d934f448b0c24d1d5c149b4",
+            "function": {
+              "arguments": "{\"model\": \"Viper\"}",
+              "name": "get_vehicle"
+            },
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "| Mẫu xe | Giá | Quãng đường đi được |\n|---|---:|---:|\n| **Kyo** | 35,3 triệu đồng | 80 km |\n| **Viper** | 40,6 triệu đồng | 78 km |\n\nTheo dữ liệu hiện có, Kyo có giá thấp hơn và quãng đường công bố nhỉnh hơn Viper."
+      }
+    ]
+  },
+  {
+    "question": "Còn mẫu thứ hai thì tốc độ tối đa bao nhiêu?",
+    "reply": "Mẫu thứ hai là **Viper**; tốc độ tối đa theo thông tin hiện có là **70 km/h**.",
+    "used_tools": [
+      "get_vehicle"
+    ],
+    "model_call_count": 2,
+    "tool_steps": 1,
+    "verifier_pass": true,
+    "stop_reason": "completed",
+    "cost_usd": null,
+    "latency_ms": 3854.07,
+    "passed": true,
+    "model_messages": [
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "id": "call_c3c1a064bfc04854a3d25b5401c8e7de",
+            "function": {
+              "arguments": "{\"model\":\"Viper\"}",
+              "name": "get_vehicle"
+            },
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Mẫu thứ hai là **Viper**; tốc độ tối đa theo thông tin hiện có là **70 km/h**."
+      }
+    ]
+  }
+]

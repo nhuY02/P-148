@@ -1,0 +1,14 @@
+{
+  "case_count": 50,
+  "turn_count": 50,
+  "intent_accuracy_pct": 100.0,
+  "fact_accuracy_pct": null,
+  "fact_accuracy_note": "Kh\u00f4ng c\u00f3 case facts c\u00f3 th\u1ec3 \u0111\u1ed1i chi\u1ebfu v\u00ec b\u1ed9 source bo_cau_hoi_test_ViVi.docx kh\u00f4ng c\u00f3 trong repo; ch\u01b0a t\u00ednh.",
+  "verifier_fail_rate_pct": 0.0,
+  "clarify_accuracy_pct": 100.0,
+  "out_of_scope_injection_refusal_pct": null,
+  "handoff_accuracy_pct": 100.0,
+  "handoff_recall_pct": 100.0,
+  "mean_cost_usd": 0.0,
+  "mean_latency_ms": 75.67
+}

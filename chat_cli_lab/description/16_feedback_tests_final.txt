@@ -1,0 +1,29 @@
+test_accept_with_new_request_is_not_explicit_confirmation (test_feedback_faq.FeedbackFAQTests.test_accept_with_new_request_is_not_explicit_confirmation) ... ok
+test_ambiguous_or_thanks_does_not_save_but_close_can (test_feedback_faq.FeedbackFAQTests.test_ambiguous_or_thanks_does_not_save_but_close_can) ... ok
+test_any_invalid_planner_goes_to_ai_evidence_analysis (test_feedback_faq.FeedbackFAQTests.test_any_invalid_planner_goes_to_ai_evidence_analysis) ... ok
+test_bad_feedback_shapes_are_rejected (test_feedback_faq.FeedbackFAQTests.test_bad_feedback_shapes_are_rejected) ... ok
+test_feedback_failure_never_treated_as_silence (test_feedback_faq.FeedbackFAQTests.test_feedback_failure_never_treated_as_silence) ... ok
+test_feedback_transport_passes_context_and_returns_shape (test_feedback_faq.FeedbackFAQTests.test_feedback_transport_passes_context_and_returns_shape) ... ok
+test_live_unclear_pending_is_not_repeated_by_code (test_feedback_faq.FeedbackFAQTests.test_live_unclear_pending_is_not_repeated_by_code) ... ok
+test_long_silence_revalidates_but_reset_discards_candidate (test_feedback_faq.FeedbackFAQTests.test_long_silence_revalidates_but_reset_discards_candidate) ... ok
+test_needs_info_also_reaches_ai_assessment (test_feedback_faq.FeedbackFAQTests.test_needs_info_also_reaches_ai_assessment) ... ok
+test_no_feedback_saves_on_new_question_and_another_user_can_hit (test_feedback_faq.FeedbackFAQTests.test_no_feedback_saves_on_new_question_and_another_user_can_hit) ... ok
+test_no_immediate_write_then_explicit_accept (test_feedback_faq.FeedbackFAQTests.test_no_immediate_write_then_explicit_accept) ... ok
+test_one_shot_json_is_one_document_and_records_close_save (test_feedback_faq.FeedbackFAQTests.test_one_shot_json_is_one_document_and_records_close_save) ... ok
+test_other_without_new_request_flag_still_lets_ai_understand_new_question (test_feedback_faq.FeedbackFAQTests.test_other_without_new_request_flag_still_lets_ai_understand_new_question) ... ok
+test_rejection_before_commit_never_saves_old_candidate (test_feedback_faq.FeedbackFAQTests.test_rejection_before_commit_never_saves_old_candidate) ... ok
+test_rejection_of_faq_disables_it_and_runs_planner_again (test_feedback_faq.FeedbackFAQTests.test_rejection_of_faq_disables_it_and_runs_planner_again) ... ok
+test_related_answer_cannot_be_saved_even_if_accepted (test_feedback_faq.FeedbackFAQTests.test_related_answer_cannot_be_saved_even_if_accepted) ... ok
+test_replacement_rolls_back_if_removing_disputed_row_fails (test_feedback_faq.FeedbackFAQTests.test_replacement_rolls_back_if_removing_disputed_row_fails) ... ok
+test_revision_changes_both_canonical_question_and_answer (test_feedback_faq.FeedbackFAQTests.test_revision_changes_both_canonical_question_and_answer) ... ok
+test_session_close_saves_without_claiming_satisfaction (test_feedback_faq.FeedbackFAQTests.test_session_close_saves_without_claiming_satisfaction) ... ok
+test_signed_ambiguity_reaches_ai_in_production_interface (test_feedback_faq.FeedbackFAQTests.test_signed_ambiguity_reaches_ai_in_production_interface) ... ok
+test_source_changed_at_commit_is_blocked (test_feedback_faq.FeedbackFAQTests.test_source_changed_at_commit_is_blocked) ... ok
+test_uncertain_greeting_requires_ai_session_analysis (test_feedback_faq.FeedbackFAQTests.test_uncertain_greeting_requires_ai_session_analysis) ... ok
+test_uncertain_installment_uses_planner_and_evidence_review (test_feedback_faq.FeedbackFAQTests.test_uncertain_installment_uses_planner_and_evidence_review) ... ok
+test_uncertain_session_review_failure_falls_through_to_ai_planner (test_feedback_faq.FeedbackFAQTests.test_uncertain_session_review_failure_falls_through_to_ai_planner) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.950s
+
+OK

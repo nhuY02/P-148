@@ -1,0 +1,16 @@
+[
+  {
+    "mode": "grounded_generation",
+    "blocks": [
+      {
+        "block_type": "fact",
+        "text": "Kyo có quãng đường tham chiếu 80 km ở cấu hình one_battery.",
+        "evidence_ids": ["vinfast-kyo:range_km:0"]
+      }
+    ]
+  },
+  {
+    "mode": "clarification",
+    "blocks": [{"block_type": "clarification", "text": "Bạn đang hỏi mẫu xe nào?"}]
+  }
+]

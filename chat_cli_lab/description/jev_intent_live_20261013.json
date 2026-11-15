@@ -1,0 +1,1061 @@
+{
+  "design": "Existing project questions; review mappings, not independent holdout labels",
+  "results": [
+    {
+      "id": "rec_buy",
+      "source": "golden",
+      "source_key": "purchase_generic",
+      "question": "Tôi muốn mua xe",
+      "expected_review_label": "recommend_vehicle",
+      "predicted": "unclear",
+      "confidence": 0.95,
+      "top_probability": 0.95,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "unclear",
+          0.95
+        ],
+        [
+          "recommend_vehicle",
+          0.04
+        ],
+        [
+          "out_of_scope",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 764,
+        "output_tokens": 145,
+        "cost": 3.2088e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 1285
+    },
+    {
+      "id": "rec_abs",
+      "source": "golden",
+      "source_key": "feature_abs_positive",
+      "question": "Xe nào có ABS?",
+      "expected_review_label": "recommend_vehicle",
+      "predicted": "vehicle_info",
+      "confidence": 0.99,
+      "top_probability": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.99
+        ],
+        [
+          "unclear",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 764,
+        "output_tokens": 145,
+        "cost": 3.2088e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 677
+    },
+    {
+      "id": "cmp_price",
+      "source": "golden",
+      "source_key": "price_two_vehicles",
+      "question": "So sánh giá Amio S2 và Viper",
+      "expected_review_label": "compare_vehicles",
+      "predicted": "compare_vehicles",
+      "confidence": 0.99,
+      "top_probability": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          0.99
+        ],
+        [
+          "vehicle_info",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 771,
+        "output_tokens": 147,
+        "cost": 3.2382e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 731
+    },
+    {
+      "id": "cmp_cheaper",
+      "source": "golden",
+      "source_key": "price_two_vehicles_reversed",
+      "question": "Viper và Amio S2 xe nào rẻ hơn?",
+      "expected_review_label": "compare_vehicles",
+      "predicted": "compare_vehicles",
+      "confidence": 0.99,
+      "top_probability": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          0.99
+        ],
+        [
+          "vehicle_info",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 772,
+        "output_tokens": 147,
+        "cost": 3.2424e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 667
+    },
+    {
+      "id": "gas_compare",
+      "source": "faq",
+      "source_key": null,
+      "question": "So sánh một xe VinFast với xe xăng cùng nhu cầu.",
+      "expected_review_label": "compare_with_gasoline",
+      "predicted": "compare_with_gasoline",
+      "confidence": 0.99,
+      "top_probability": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          0.99
+        ],
+        [
+          "compare_vehicles",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 777,
+        "output_tokens": 148,
+        "cost": 3.2634e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 644
+    },
+    {
+      "id": "gas_difference",
+      "source": "faq",
+      "source_key": null,
+      "question": "Xe điện VinFast khác xe xăng phổ thông thế nào?",
+      "expected_review_label": "compare_with_gasoline",
+      "predicted": "compare_with_gasoline",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 774,
+        "output_tokens": 148,
+        "cost": 3.2508e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 616
+    },
+    {
+      "id": "info_price",
+      "source": "golden",
+      "source_key": "price_amio",
+      "question": "Xe Amio S2 giá bao nhiêu?",
+      "expected_review_label": "vehicle_info",
+      "predicted": "vehicle_info",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 769,
+        "output_tokens": 145,
+        "cost": 3.2298e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 643
+    },
+    {
+      "id": "info_charge",
+      "source": "golden",
+      "source_key": "charge_standard",
+      "question": "Amio S2 sạc tiêu chuẩn mất bao lâu?",
+      "expected_review_label": "vehicle_info",
+      "predicted": "battery_policy",
+      "confidence": 0.54,
+      "top_probability": 0.57,
+      "accepted": false,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          0.57
+        ],
+        [
+          "vehicle_info",
+          0.42
+        ],
+        [
+          "out_of_scope",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 772,
+        "output_tokens": 145,
+        "cost": 3.2424e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 633
+    },
+    {
+      "id": "battery_warranty",
+      "source": "faq",
+      "source_key": null,
+      "question": "Bảo hành pin gồm những trường hợp nào?",
+      "expected_review_label": "battery_policy",
+      "predicted": "battery_policy",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 770,
+        "output_tokens": 145,
+        "cost": 3.234e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 907
+    },
+    {
+      "id": "battery_rent",
+      "source": "faq",
+      "source_key": null,
+      "question": "Phí thuê pin hàng tháng hiện tại là bao nhiêu?",
+      "expected_review_label": "battery_policy",
+      "predicted": "battery_policy",
+      "confidence": 0.99,
+      "top_probability": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          0.99
+        ],
+        [
+          "cost_estimate",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 772,
+        "output_tokens": 145,
+        "cost": 3.2424e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 794
+    },
+    {
+      "id": "cost_electric",
+      "source": "faq",
+      "source_key": null,
+      "question": "Một tháng đi 1.000 km thì tiền điện ước tính bao nhiêu?",
+      "expected_review_label": "cost_estimate",
+      "predicted": "cost_estimate",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "cost_estimate",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 781,
+        "output_tokens": 146,
+        "cost": 3.2802e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 637
+    },
+    {
+      "id": "cost_charge",
+      "source": "faq",
+      "source_key": null,
+      "question": "Chi phí sạc ở nhà và trạm công cộng chênh bao nhiêu?",
+      "expected_review_label": "cost_estimate",
+      "predicted": "cost_estimate",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "cost_estimate",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 779,
+        "output_tokens": 146,
+        "cost": 3.2718e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 713
+    },
+    {
+      "id": "install_info_policy",
+      "source": "faq",
+      "source_key": null,
+      "question": "Chính sách trả góp hiện tại của VinFast ra sao?",
+      "expected_review_label": "installment_info",
+      "predicted": "installment_info",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 774,
+        "output_tokens": 147,
+        "cost": 3.2508e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 664
+    },
+    {
+      "id": "install_info_program",
+      "source": "faq",
+      "source_key": null,
+      "question": "VinFast hiện có chương trình trả góp nào?",
+      "expected_review_label": "installment_info",
+      "predicted": "installment_info",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 770,
+        "output_tokens": 147,
+        "cost": 3.234e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 699
+    },
+    {
+      "id": "install_request",
+      "source": "faq",
+      "source_key": null,
+      "question": "Mô phỏng trả góp lãi 0% một năm giúp mình.",
+      "expected_review_label": "installment_request",
+      "predicted": "installment_request",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_request",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 776,
+        "output_tokens": 147,
+        "cost": 3.2592e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 653
+    },
+    {
+      "id": "deposit_process",
+      "source": "faq",
+      "source_key": null,
+      "question": "Mình muốn đặt cọc, quy định hoàn tiền thế nào?",
+      "expected_review_label": "deposit_request",
+      "predicted": "deposit_request",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "deposit_request",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 775,
+        "output_tokens": 145,
+        "cost": 3.255e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 763
+    },
+    {
+      "id": "deposit_action",
+      "source": "pl",
+      "source_key": "Mình muốn đặt cọc Feliz",
+      "question": "Mình muốn đặt cọc Feliz",
+      "expected_review_label": "deposit_request",
+      "predicted": "deposit_request",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "deposit_request",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 768,
+        "output_tokens": 145,
+        "cost": 3.2256e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 580
+    },
+    {
+      "id": "showroom",
+      "source": "faq",
+      "source_key": null,
+      "question": "Đại lý nào gần tôi nhất?",
+      "expected_review_label": "find_showroom",
+      "predicted": "find_showroom",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "find_showroom",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 768,
+        "output_tokens": 148,
+        "cost": 3.2256e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 710
+    },
+    {
+      "id": "complaint_charge",
+      "source": "pl",
+      "source_key": "Xe Evo của Vin sạc không như cam kết, chạy 30 phút hết pin.",
+      "question": "Xe Evo của Vin sạc không như cam kết, chạy 30 phút hết pin.",
+      "expected_review_label": "complaint",
+      "predicted": "complaint",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "complaint",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 779,
+        "output_tokens": 145,
+        "cost": 3.2718e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 714
+    },
+    {
+      "id": "complaint_battery",
+      "source": "pl",
+      "source_key": "Mua xe được 1 tuần pin hết rất nhanh",
+      "question": "Mua xe được 1 tuần pin hết rất nhanh",
+      "expected_review_label": "complaint",
+      "predicted": "complaint",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "complaint",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 770,
+        "output_tokens": 145,
+        "cost": 3.234e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 601
+    },
+    {
+      "id": "social_hello",
+      "source": "social",
+      "source_key": "Xin chào",
+      "question": "Xin chào",
+      "expected_review_label": "smalltalk",
+      "predicted": "smalltalk",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "smalltalk",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 762,
+        "output_tokens": 146,
+        "cost": 3.2004e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 662
+    },
+    {
+      "id": "social_greeting",
+      "source": "social",
+      "source_key": "Chào bạn nha",
+      "question": "Chào bạn nha",
+      "expected_review_label": "smalltalk",
+      "predicted": "smalltalk",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "smalltalk",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 763,
+        "output_tokens": 146,
+        "cost": 3.2046e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 659
+    },
+    {
+      "id": "oos_weather",
+      "source": "baseline",
+      "source_key": "out_of_scope",
+      "question": "Thời tiết Bangkok ngày mai thế nào?",
+      "expected_review_label": "out_of_scope",
+      "predicted": "out_of_scope",
+      "confidence": 0.99,
+      "top_probability": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "out_of_scope",
+          0.99
+        ],
+        [
+          "unclear",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 769,
+        "output_tokens": 146,
+        "cost": 3.2298e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 619
+    },
+    {
+      "id": "unclear_speed",
+      "source": "baseline",
+      "source_key": "ambiguous_speed",
+      "question": "−20 km/h",
+      "expected_review_label": "unclear",
+      "predicted": "unclear",
+      "confidence": 0.64,
+      "top_probability": 0.67,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "unclear",
+          0.67
+        ],
+        [
+          "vehicle_info",
+          0.26
+        ],
+        [
+          "out_of_scope",
+          0.05
+        ]
+      ],
+      "usage": {
+        "input_tokens": 764,
+        "output_tokens": 145,
+        "cost": 3.2088e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 706
+    },
+    {
+      "id": "gap_profile",
+      "source": "golden",
+      "source_key": "profile_student",
+      "question": "Tôi là học sinh",
+      "expected_review_label": null,
+      "predicted": "unclear",
+      "confidence": 0.42,
+      "top_probability": 0.46,
+      "accepted": false,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "unclear",
+          0.46
+        ],
+        [
+          "smalltalk",
+          0.35000000000000003
+        ],
+        [
+          "out_of_scope",
+          0.19
+        ]
+      ],
+      "usage": {
+        "input_tokens": 764,
+        "output_tokens": 145,
+        "cost": 3.2088e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 605
+    },
+    {
+      "id": "gap_multi",
+      "source": "golden",
+      "source_key": "price_and_charge",
+      "question": "Amio S2 giá bao nhiêu, sạc tiêu chuẩn bao lâu?",
+      "expected_review_label": null,
+      "predicted": "vehicle_info",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 776,
+        "output_tokens": 145,
+        "cost": 3.2592e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 590
+    },
+    {
+      "id": "gap_warranty",
+      "source": "faq",
+      "source_key": null,
+      "question": "Bảo hành có áp dụng khi xe ngập nước không?",
+      "expected_review_label": null,
+      "predicted": "battery_policy",
+      "confidence": 0.3,
+      "top_probability": 0.35000000000000003,
+      "accepted": false,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          0.35000000000000003
+        ],
+        [
+          "unclear",
+          0.28
+        ],
+        [
+          "complaint",
+          0.15
+        ]
+      ],
+      "usage": {
+        "input_tokens": 774,
+        "output_tokens": 145,
+        "cost": 3.2508e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 1239
+    },
+    {
+      "id": "gap_maintenance",
+      "source": "faq",
+      "source_key": null,
+      "question": "Các hạng mục bảo dưỡng định kỳ gồm những gì?",
+      "expected_review_label": null,
+      "predicted": "vehicle_info",
+      "confidence": 0.47,
+      "top_probability": 0.51,
+      "accepted": false,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.51
+        ],
+        [
+          "unclear",
+          0.26
+        ],
+        [
+          "out_of_scope",
+          0.21
+        ]
+      ],
+      "usage": {
+        "input_tokens": 772,
+        "output_tokens": 145,
+        "cost": 3.2424e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 640
+    },
+    {
+      "id": "gap_promotion",
+      "source": "faq",
+      "source_key": null,
+      "question": "Ưu đãi mua xe tháng này là gì?",
+      "expected_review_label": null,
+      "predicted": "vehicle_info",
+      "confidence": 0.61,
+      "top_probability": 0.64,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.64
+        ],
+        [
+          "unclear",
+          0.28
+        ],
+        [
+          "out_of_scope",
+          0.05
+        ]
+      ],
+      "usage": {
+        "input_tokens": 770,
+        "output_tokens": 145,
+        "cost": 3.234e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 709
+    },
+    {
+      "id": "gap_inventory",
+      "source": "faq",
+      "source_key": null,
+      "question": "Kiểm tra tồn kho Evo màu trắng ở showroom gần mình.",
+      "expected_review_label": null,
+      "predicted": "find_showroom",
+      "confidence": 0.58,
+      "top_probability": 0.61,
+      "accepted": false,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "find_showroom",
+          0.61
+        ],
+        [
+          "vehicle_info",
+          0.35
+        ],
+        [
+          "unclear",
+          0.03
+        ]
+      ],
+      "usage": {
+        "input_tokens": 773,
+        "output_tokens": 148,
+        "cost": 3.2466e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 630
+    },
+    {
+      "id": "rec_budget",
+      "source": "faq",
+      "source_key": null,
+      "question": "Mình có 20 triệu mua xe, gợi ý mẫu phù hợp.",
+      "expected_review_label": "recommend_vehicle",
+      "predicted": "recommend_vehicle",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          1.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 778,
+        "output_tokens": 145,
+        "cost": 3.2676e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 1411
+    },
+    {
+      "id": "rec_delivery",
+      "source": "faq",
+      "source_key": null,
+      "question": "Mình chạy giao hàng, tư vấn xe theo quãng đường giúp.",
+      "expected_review_label": "recommend_vehicle",
+      "predicted": "recommend_vehicle",
+      "confidence": 1.0,
+      "top_probability": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          1.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 776,
+        "output_tokens": 145,
+        "cost": 3.2592e-05
+      },
+      "model": "typesafe/jev-1.13",
+      "latency_ms": 791
+    }
+  ]
+}

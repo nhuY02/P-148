@@ -1,0 +1,9 @@
+{
+  "at_utc": "2026-10-11T08:20:08.367936+00:00",
+  "scope": "tests",
+  "provider": "controlled model responses, real Data v4 and deterministic tools; no network",
+  "tests": 315,
+  "successful": true,
+  "failures": [],
+  "errors": []
+}

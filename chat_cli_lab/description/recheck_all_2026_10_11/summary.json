@@ -1,0 +1,46 @@
+{
+  "at_utc": "2026-10-11T08:25:12.072808+00:00",
+  "groups": 27,
+  "group_tests": 378,
+  "groups_successful": true,
+  "suites": [
+    {
+      "scope": "tests",
+      "tests": 316,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "scope": "acceptance",
+      "tests": 62,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    }
+  ],
+  "evaluation": {
+    "baseline": {
+      "passed": 14,
+      "total": 15,
+      "failed_ids": [
+        "faq_same_condition"
+      ]
+    },
+    "part02_holdout": {
+      "passed": 4,
+      "total": 4,
+      "failed_ids": []
+    },
+    "prospective_cases": {
+      "passed": 8,
+      "total": 8,
+      "failed_ids": []
+    }
+  },
+  "data_fingerprint_unchanged": true,
+  "real_faq_file_unchanged_during_run": true,
+  "live_api_calls": 0,
+  "part17": "not implemented, not claimed tested",
+  "limitations": "Controlled providers; frozen baseline offline FAQ-repeat expectation remains unmet; current controlled cache path tested separately"
+}

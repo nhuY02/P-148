@@ -1,0 +1,343 @@
+[
+  {
+    "question": "Có mẫu xe nào màu đỏ tầm 30 củ không?",
+    "metrics": {
+      "reply": "Có 3 mẫu màu đỏ trong tầm ngân sách khoảng 30 triệu:\n\n- **Feliz II** — 28,7 triệu đồng; tầm chạy công bố 78 km.\n- **Evo** — 24,1 triệu đồng; tầm chạy công bố 83 km.\n- **Evo Grand** — 22,5 triệu đồng; tầm chạy công bố 134 km.\n\nCả ba đều có màu **đỏ tươi**. Bạn muốn mình so sánh thêm các mẫu này không?",
+      "intent": "recommend_vehicle",
+      "source": "llm",
+      "path": "llm",
+      "mask": 0,
+      "needs_handoff": false,
+      "ticket_id": null,
+      "used_tools": [
+        "search_vehicles"
+      ],
+      "sources": [
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vehicles",
+          "field": null
+        },
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vinfast-feliz-ii",
+          "field": null
+        },
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vinfast-evo",
+          "field": null
+        },
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vinfast-evo-grand",
+          "field": null
+        }
+      ],
+      "recommendations": [
+        {
+          "vehicle_id": "vinfast-feliz-ii",
+          "reasons": []
+        },
+        {
+          "vehicle_id": "vinfast-evo",
+          "reasons": []
+        },
+        {
+          "vehicle_id": "vinfast-evo-grand",
+          "reasons": []
+        }
+      ],
+      "cost_usd": null,
+      "input_tokens": 4421,
+      "output_tokens": 162,
+      "model": "gmm/cx/gpt-6-luna",
+      "llm_calls": [
+        {
+          "model": "gmm/cx/gpt-6-luna",
+          "stage": "tool_calling",
+          "input_tokens": 1889,
+          "output_tokens": 49,
+          "cost_usd": null
+        },
+        {
+          "model": "gmm/cx/gpt-6-luna",
+          "stage": "tool_calling",
+          "input_tokens": 2532,
+          "output_tokens": 113,
+          "cost_usd": null
+        }
+      ],
+      "model_calls": 2,
+      "model_call_count": 2,
+      "model_calls_total": 2,
+      "tool_steps": 1,
+      "retry_count": 0,
+      "clarify": false,
+      "latency_ms": 5112.19,
+      "verifier_pass": true,
+      "stop_reason": "completed"
+    },
+    "tool_calls": [
+      {
+        "id": "call_10e36625be7445479eadccc4e10928cd",
+        "function": {
+          "arguments": "{\"budget_million\":30,\"budget_mode\":\"near\",\"color\":\"đỏ\",\"daily_km\":null,\"exclude_models\":[],\"preferences\":[],\"user_type\":null}",
+          "name": "search_vehicles"
+        },
+        "type": "function"
+      }
+    ],
+    "model_messages": [
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "id": "call_10e36625be7445479eadccc4e10928cd",
+            "function": {
+              "arguments": "{\"budget_million\":30,\"budget_mode\":\"near\",\"color\":\"đỏ\",\"daily_km\":null,\"exclude_models\":[],\"preferences\":[],\"user_type\":null}",
+              "name": "search_vehicles"
+            },
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Có 3 mẫu màu đỏ trong tầm ngân sách khoảng 30 triệu:\n\n- **Feliz II** — 28,7 triệu đồng; tầm chạy công bố 78 km.\n- **Evo** — 24,1 triệu đồng; tầm chạy công bố 83 km.\n- **Evo Grand** — 22,5 triệu đồng; tầm chạy công bố 134 km.\n\nCả ba đều có màu **đỏ tươi**. Bạn muốn mình so sánh thêm các mẫu này không?"
+      }
+    ]
+  },
+  {
+    "question": "Có mẫu xe nào màu đỏ tầm 30 triệu không?",
+    "metrics": {
+      "reply": "Có nhé — các mẫu màu đỏ tươi có giá gần ngân sách khoảng 30 triệu:\n\n- **Feliz II**: 28,7 triệu đồng\n- **Evo**: 24,1 triệu đồng\n- **Evo Grand**: 22,5 triệu đồng\n\nBạn muốn mình so sánh tầm chạy hoặc thông số của các mẫu này không?",
+      "intent": "recommend_vehicle",
+      "source": "llm",
+      "path": "llm",
+      "mask": 0,
+      "needs_handoff": false,
+      "ticket_id": null,
+      "used_tools": [
+        "search_vehicles"
+      ],
+      "sources": [
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vehicles",
+          "field": null
+        },
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vinfast-feliz-ii",
+          "field": null
+        },
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vinfast-evo",
+          "field": null
+        },
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vinfast-evo-grand",
+          "field": null
+        }
+      ],
+      "recommendations": [
+        {
+          "vehicle_id": "vinfast-feliz-ii",
+          "reasons": []
+        },
+        {
+          "vehicle_id": "vinfast-evo",
+          "reasons": []
+        },
+        {
+          "vehicle_id": "vinfast-evo-grand",
+          "reasons": []
+        }
+      ],
+      "cost_usd": null,
+      "input_tokens": 4421,
+      "output_tokens": 131,
+      "model": "gmm/cx/gpt-6-luna",
+      "llm_calls": [
+        {
+          "model": "gmm/cx/gpt-6-luna",
+          "stage": "tool_calling",
+          "input_tokens": 1889,
+          "output_tokens": 49,
+          "cost_usd": null
+        },
+        {
+          "model": "gmm/cx/gpt-6-luna",
+          "stage": "tool_calling",
+          "input_tokens": 2532,
+          "output_tokens": 82,
+          "cost_usd": null
+        }
+      ],
+      "model_calls": 2,
+      "model_call_count": 2,
+      "model_calls_total": 2,
+      "tool_steps": 1,
+      "retry_count": 0,
+      "clarify": false,
+      "latency_ms": 5092.16,
+      "verifier_pass": true,
+      "stop_reason": "completed"
+    },
+    "tool_calls": [
+      {
+        "id": "call_01789d3fb903483dbd7b975125b04460",
+        "function": {
+          "arguments": "{\"budget_million\":30,\"budget_mode\":\"near\",\"color\":\"đỏ\",\"daily_km\":null,\"exclude_models\":[],\"preferences\":[],\"user_type\":null}",
+          "name": "search_vehicles"
+        },
+        "type": "function"
+      }
+    ],
+    "model_messages": [
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "id": "call_01789d3fb903483dbd7b975125b04460",
+            "function": {
+              "arguments": "{\"budget_million\":30,\"budget_mode\":\"near\",\"color\":\"đỏ\",\"daily_km\":null,\"exclude_models\":[],\"preferences\":[],\"user_type\":null}",
+              "name": "search_vehicles"
+            },
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Có nhé — các mẫu màu đỏ tươi có giá gần ngân sách khoảng 30 triệu:\n\n- **Feliz II**: 28,7 triệu đồng\n- **Evo**: 24,1 triệu đồng\n- **Evo Grand**: 22,5 triệu đồng\n\nBạn muốn mình so sánh tầm chạy hoặc thông số của các mẫu này không?"
+      }
+    ]
+  },
+  {
+    "question": "Học sinh đi 15 km/ngày, ngân sách 13 triệu, gợi ý xe?",
+    "metrics": {
+      "reply": "Mình xác minh được các thông tin sau:\n\n- Amio S2: 12,000,000 VND theo catalog.\n- Amio: 11,600,000 VND theo catalog.\n- Amio S: 11,600,000 VND theo catalog.\n\nCác điều kiện khác cần được xác nhận thêm.",
+      "intent": "recommend_vehicle",
+      "source": "llm",
+      "path": "llm",
+      "mask": 0,
+      "needs_handoff": false,
+      "ticket_id": null,
+      "used_tools": [
+        "search_vehicles"
+      ],
+      "sources": [
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vehicles",
+          "field": null
+        },
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vinfast-amio-s2",
+          "field": null
+        },
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vinfast-amio",
+          "field": null
+        },
+        {
+          "file": "data_v4/structured/vehicles.json",
+          "record_id": "vinfast-amio-s",
+          "field": null
+        }
+      ],
+      "recommendations": [
+        {
+          "vehicle_id": "vinfast-amio-s2",
+          "reasons": []
+        },
+        {
+          "vehicle_id": "vinfast-amio",
+          "reasons": []
+        },
+        {
+          "vehicle_id": "vinfast-amio-s",
+          "reasons": []
+        }
+      ],
+      "cost_usd": null,
+      "input_tokens": 7193,
+      "output_tokens": 309,
+      "model": "gmm/cx/gpt-6-luna",
+      "llm_calls": [
+        {
+          "model": "gmm/cx/gpt-6-luna",
+          "stage": "tool_calling",
+          "input_tokens": 1897,
+          "output_tokens": 50,
+          "cost_usd": null
+        },
+        {
+          "model": "gmm/cx/gpt-6-luna",
+          "stage": "tool_calling",
+          "input_tokens": 2578,
+          "output_tokens": 138,
+          "cost_usd": null
+        },
+        {
+          "model": "gmm/cx/gpt-6-luna",
+          "stage": "repair",
+          "input_tokens": 2718,
+          "output_tokens": 121,
+          "cost_usd": null
+        }
+      ],
+      "model_calls": 3,
+      "model_call_count": 3,
+      "model_calls_total": 3,
+      "tool_steps": 1,
+      "retry_count": 1,
+      "clarify": false,
+      "latency_ms": 9117.22,
+      "verifier_pass": true,
+      "stop_reason": "partial_verified"
+    },
+    "tool_calls": [
+      {
+        "id": "call_2e5df05a4710408b84bfb4c7352885e4",
+        "function": {
+          "arguments": "{\"budget_million\":13,\"budget_mode\":\"near\",\"color\":null,\"daily_km\":15,\"exclude_models\":[],\"preferences\":[],\"user_type\":\"học sinh\"}",
+          "name": "search_vehicles"
+        },
+        "type": "function"
+      }
+    ],
+    "model_messages": [
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "id": "call_2e5df05a4710408b84bfb4c7352885e4",
+            "function": {
+              "arguments": "{\"budget_million\":13,\"budget_mode\":\"near\",\"color\":null,\"daily_km\":15,\"exclude_models\":[],\"preferences\":[],\"user_type\":\"học sinh\"}",
+              "name": "search_vehicles"
+            },
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Với tiêu chí **học sinh, ngân sách khoảng 13 triệu và đi 15 km/ngày**, bạn có thể cân nhắc:\n\n- **Amio S2**: giá trong dữ liệu hiện có là **12 triệu đồng**, tầm chạy công bố **65 km**.\n- **Amio** hoặc **Amio S**: mỗi mẫu **11,6 triệu đồng**, tầm chạy công bố **65 km**.\n\nCả ba đều có tầm chạy công bố cao hơn quãng đường bạn nêu mỗi ngày. Giá và tầm chạy là thông tin từ danh mục hiện có; bạn muốn xem màu của mẫu nào?"
+      },
+      {
+        "role": "assistant",
+        "content": "Với tiêu chí **học sinh, ngân sách khoảng 13 triệu và đi 15 km/ngày**, bạn có thể tham khảo:\n\n- **Amio S2** — giá trong danh mục **12 triệu đồng**, tầm chạy công bố **65 km**.\n- **Amio** — **11,6 triệu đồng**, tầm chạy công bố **65 km**.\n- **Amio S** — **11,6 triệu đồng**, tầm chạy công bố **65 km**.\n\nBạn muốn mình xem thêm thông số hoặc màu sắc của mẫu nào?"
+      }
+    ]
+  }
+]

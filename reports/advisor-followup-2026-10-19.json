@@ -1,0 +1,199 @@
+[
+  {
+    "case": "group_chain_1",
+    "message": "Kinet có những dòng nào?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Kinet",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "group_chain_2",
+    "message": "Kinet có những dòng nào?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Kinet",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "group_chain_1",
+    "message": "Evo thì sao em?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Evo",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "group_chain_2",
+    "message": "Evo thì sao em?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Evo",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "group_chain_1",
+    "message": "Amio thì sao em?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Amio",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "group_chain_3",
+    "message": "Kinet có những dòng nào?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Kinet",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "group_chain_2",
+    "message": "Amio thì sao em?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Amio",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "group_chain_3",
+    "message": "Evo thì sao em?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Evo",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "price_chain",
+    "message": "Kinet giá bao nhiêu?",
+    "passed": true,
+    "stop_reason": "vehicle_facts",
+    "subject": "Kinet",
+    "fields": [
+      "price"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "group_chain_3",
+    "message": "Amio thì sao em?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Amio",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "explicit_task_switch",
+    "message": "Evo có những dòng nào?",
+    "passed": true,
+    "stop_reason": "vehicle_group",
+    "subject": "Evo",
+    "fields": [
+      "price",
+      "range"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "price_chain",
+    "message": "Evo thì sao em?",
+    "passed": true,
+    "stop_reason": "vehicle_facts",
+    "subject": "Evo",
+    "fields": [
+      "price"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "explicit_task_switch",
+    "message": "Amio sạc mấy tiếng?",
+    "passed": true,
+    "stop_reason": "vehicle_facts",
+    "subject": "Amio",
+    "fields": [
+      "charge_time"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "price_chain",
+    "message": "Amio thì sao em?",
+    "passed": true,
+    "stop_reason": "vehicle_facts",
+    "subject": "Amio",
+    "fields": [
+      "price"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "explicit_task_switch",
+    "message": "Còn Kyo chị cũng muốn biết như vậy",
+    "passed": true,
+    "stop_reason": "vehicle_facts",
+    "subject": "Kyo",
+    "fields": [
+      "charge_time"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "explicit_task_switch",
+    "message": "Evo giá bao nhiêu?",
+    "passed": true,
+    "stop_reason": "vehicle_facts",
+    "subject": "Evo",
+    "fields": [
+      "price"
+    ],
+    "model_calls": 1
+  },
+  {
+    "case": "explicit_task_switch",
+    "message": "Amio thì sao em?",
+    "passed": true,
+    "stop_reason": "vehicle_facts",
+    "subject": "Amio",
+    "fields": [
+      "price"
+    ],
+    "model_calls": 1
+  }
+]

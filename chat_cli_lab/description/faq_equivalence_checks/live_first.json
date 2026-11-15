@@ -1,0 +1,183 @@
+{
+  "kind": "live components; synthetic public inputs; seeded FAQ controlled",
+  "total": 25,
+  "completed": 25,
+  "passed": 0,
+  "cases": [
+    {
+      "question": "Evo giá bao nhiêu?",
+      "expected_equivalent": true,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá evo",
+      "expected_equivalent": true,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "Evo bao nhieu tien",
+      "expected_equivalent": true,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "GIA EVO?",
+      "expected_equivalent": true,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "báo giá Evo",
+      "expected_equivalent": true,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "cho tôi biết giá Evo",
+      "expected_equivalent": true,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "mua Evo hết bn tiền",
+      "expected_equivalent": false,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá của xe Evo là bao nhiêu",
+      "expected_equivalent": true,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo trả góp",
+      "expected_equivalent": false,
+      "code_scope_eligible": false,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "Evo lăn bánh bao nhiêu",
+      "expected_equivalent": false,
+      "code_scope_eligible": false,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo ở Hà Nội",
+      "expected_equivalent": false,
+      "code_scope_eligible": false,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo chưa gồm pin",
+      "expected_equivalent": false,
+      "code_scope_eligible": false,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo 2 pin",
+      "expected_equivalent": false,
+      "code_scope_eligible": false,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "Evo đi được bao xa",
+      "expected_equivalent": false,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "Evo sạc bao lâu",
+      "expected_equivalent": false,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo và thời gian sạc",
+      "expected_equivalent": false,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo có giảm không",
+      "expected_equivalent": false,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "không hỏi giá Evo, hỏi bảo hành",
+      "expected_equivalent": false,
+      "code_scope_eligible": false,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo Grand",
+      "expected_equivalent": false,
+      "code_scope_eligible": false,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo năm sau",
+      "expected_equivalent": false,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo và Amio",
+      "expected_equivalent": false,
+      "code_scope_eligible": false,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "Evo giá dưới 25 triệu phải không",
+      "expected_equivalent": false,
+      "code_scope_eligible": false,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo đã thay đổi chưa",
+      "expected_equivalent": false,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "câu trả lời giá Evo sai rồi",
+      "expected_equivalent": false,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    },
+    {
+      "question": "giá Evo bao nhiêu, không cần hỏi thêm",
+      "expected_equivalent": true,
+      "code_scope_eligible": true,
+      "error": "ProviderError",
+      "passed": false
+    }
+  ]
+}

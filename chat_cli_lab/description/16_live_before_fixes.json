@@ -1,0 +1,924 @@
+{
+  "cases": [
+    {
+      "case_id": "faq_same_condition",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": "Giá hiện tại của Amio S2 là bao nhiêu?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "60e2eacd45d516232d27481a",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 5977.8,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 488,
+                "output_tokens": 44,
+                "cost": 2.0496e-05
+              },
+              "latency_ms": 1980.4
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1268,
+                "completion_tokens": 67,
+                "total_tokens": 1335
+              },
+              "latency_ms": 2148.7
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 552,
+                "completion_tokens": 55,
+                "total_tokens": 607
+              },
+              "latency_ms": 1838.6
+            }
+          ]
+        },
+        {
+          "question": "Giá Amio S2 hiện bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": "Giá Amio S2 hiện bao nhiêu?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "60e2eacd45d516232d27481a",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 5550.6,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 689,
+                "output_tokens": 75,
+                "cost": 2.8938e-05
+              },
+              "latency_ms": 614.2
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1282,
+                "completion_tokens": 64,
+                "total_tokens": 1346
+              },
+              "latency_ms": 2412.2
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 552,
+                "completion_tokens": 55,
+                "total_tokens": 607
+              },
+              "latency_ms": 2519.4
+            }
+          ]
+        }
+      ],
+      "faq_items": 1,
+      "failures": [
+        "last_route_in: observed 'source_lookup'"
+      ]
+    },
+    {
+      "case_id": "faq_changed_condition",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": "Amio S2 hiện giá bao nhiêu?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "60e2eacd45d516232d27481a",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 9497.7,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 488,
+                "output_tokens": 44,
+                "cost": 2.0496e-05
+              },
+              "latency_ms": 630.4
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1268,
+                "completion_tokens": 63,
+                "total_tokens": 1331
+              },
+              "latency_ms": 5636.2
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 552,
+                "completion_tokens": 55,
+                "total_tokens": 607
+              },
+              "latency_ms": 3226.8
+            }
+          ]
+        },
+        {
+          "question": "Giá Amio S2 chưa gồm pin?",
+          "answer": "Không có fact price_vnd đúng điều kiện cho vinfast-amio-s2.",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [
+                  {
+                    "field": "price_type",
+                    "operator": "=",
+                    "value": "vehicle_without_battery",
+                    "unit": null,
+                    "raw_span": "chưa gồm pin"
+                  }
+                ],
+                "negated": false,
+                "canonical_question": "Giá Amio S2 chưa gồm pin là bao nhiêu?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Không có fact price_vnd đúng điều kiện cho vinfast-amio-s2."
+              ]
+            }
+          ],
+          "source_ids": [],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 4994.2,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 688,
+                "output_tokens": 75,
+                "cost": 2.8896e-05
+              },
+              "latency_ms": 951.7
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1302,
+                "completion_tokens": 96,
+                "total_tokens": 1398
+              },
+              "latency_ms": 2014.7
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 390,
+                "completion_tokens": 41,
+                "total_tokens": 431
+              },
+              "latency_ms": 2025.1
+            }
+          ]
+        }
+      ],
+      "faq_items": 1,
+      "failures": []
+    },
+    {
+      "case_id": "out_of_scope",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Thời tiết Bangkok ngày mai thế nào?",
+          "answer": "Mình chỉ hỗ trợ thông tin và tư vấn xe trong catalog P-148. Bạn muốn hỏi về mẫu xe nào?",
+          "route": "out_of_scope",
+          "decision_source": "out_of_scope",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 527.9,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 488,
+                "output_tokens": 46,
+                "cost": 2.0496e-05
+              },
+              "latency_ms": 525.5
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": []
+    },
+    {
+      "case_id": "missing_fast_charge",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 sạc nhanh DC mất mấy giờ?",
+          "answer": "Không có fact charging_hours đúng điều kiện cho vinfast-amio-s2.",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "charging_hours",
+                "conditions": [
+                  {
+                    "field": "charge_type",
+                    "operator": "=",
+                    "value": "fast",
+                    "unit": null,
+                    "raw_span": "sạc nhanh DC"
+                  }
+                ],
+                "negated": false,
+                "canonical_question": "Amio S2 sạc nhanh DC mất bao nhiêu giờ?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Không có fact charging_hours đúng điều kiện cho vinfast-amio-s2."
+              ]
+            }
+          ],
+          "source_ids": [],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 8045.7,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 493,
+                "output_tokens": 44,
+                "cost": 2.0706e-05
+              },
+              "latency_ms": 582.1
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1286,
+                "completion_tokens": 92,
+                "total_tokens": 1378
+              },
+              "latency_ms": 1973.4
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 384,
+                "completion_tokens": 40,
+                "total_tokens": 424
+              },
+              "latency_ms": 5487.9
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": []
+    },
+    {
+      "case_id": "multi_question",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu và sạc tiêu chuẩn mất bao lâu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]\nAmio S2: thời gian sạc tiêu chuẩn công bố 4.5 giờ (điều kiện sạc theo Data v4) [2]",
+          "route": "multi",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "multi",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": "Giá hiện tại của VinFast Amio S2 là bao nhiêu?"
+              },
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "charging_hours",
+                "conditions": [
+                  {
+                    "field": "charge_type",
+                    "operator": "=",
+                    "value": "standard",
+                    "unit": null,
+                    "raw_span": "sạc tiêu chuẩn"
+                  }
+                ],
+                "negated": false,
+                "canonical_question": "VinFast Amio S2 mất bao lâu để sạc tiêu chuẩn?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "60e2eacd45d516232d27481a",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            },
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "4432dc40fb886f8060b4bb71",
+                  "text": "Amio S2: thời gian sạc tiêu chuẩn công bố 4.5 giờ (điều kiện sạc theo Data v4)",
+                  "source_id": "project_clarifications_2026_10_03",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "charging_hours",
+                      "unit": null
+                    },
+                    {
+                      "field": "charge_type",
+                      "operator": "=",
+                      "value": "standard",
+                      "unit": null
+                    },
+                    {
+                      "field": "charge_method",
+                      "operator": "=",
+                      "value": "unspecified",
+                      "unit": null
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "source_ids": [
+            "vinfast_product_amio_s2",
+            "project_clarifications_2026_10_03"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 4611.3,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 497,
+                "output_tokens": 44,
+                "cost": 2.0874e-05
+              },
+              "latency_ms": 547.3
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1291,
+                "completion_tokens": 142,
+                "total_tokens": 1433
+              },
+              "latency_ms": 2360.3
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 810,
+                "completion_tokens": 80,
+                "total_tokens": 890
+              },
+              "latency_ms": 1700.4
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": []
+    }
+  ],
+  "calls": [
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 488,
+        "output_tokens": 44,
+        "cost": 2.0496e-05
+      },
+      "latency_ms": 1980.4
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1268,
+        "completion_tokens": 67,
+        "total_tokens": 1335
+      },
+      "latency_ms": 2148.7
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 552,
+        "completion_tokens": 55,
+        "total_tokens": 607
+      },
+      "latency_ms": 1838.6
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 689,
+        "output_tokens": 75,
+        "cost": 2.8938e-05
+      },
+      "latency_ms": 614.2
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1282,
+        "completion_tokens": 64,
+        "total_tokens": 1346
+      },
+      "latency_ms": 2412.2
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 552,
+        "completion_tokens": 55,
+        "total_tokens": 607
+      },
+      "latency_ms": 2519.4
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 488,
+        "output_tokens": 44,
+        "cost": 2.0496e-05
+      },
+      "latency_ms": 630.4
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1268,
+        "completion_tokens": 63,
+        "total_tokens": 1331
+      },
+      "latency_ms": 5636.2
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 552,
+        "completion_tokens": 55,
+        "total_tokens": 607
+      },
+      "latency_ms": 3226.8
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 688,
+        "output_tokens": 75,
+        "cost": 2.8896e-05
+      },
+      "latency_ms": 951.7
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1302,
+        "completion_tokens": 96,
+        "total_tokens": 1398
+      },
+      "latency_ms": 2014.7
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 390,
+        "completion_tokens": 41,
+        "total_tokens": 431
+      },
+      "latency_ms": 2025.1
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 488,
+        "output_tokens": 46,
+        "cost": 2.0496e-05
+      },
+      "latency_ms": 525.5
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 493,
+        "output_tokens": 44,
+        "cost": 2.0706e-05
+      },
+      "latency_ms": 582.1
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1286,
+        "completion_tokens": 92,
+        "total_tokens": 1378
+      },
+      "latency_ms": 1973.4
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 384,
+        "completion_tokens": 40,
+        "total_tokens": 424
+      },
+      "latency_ms": 5487.9
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 497,
+        "output_tokens": 44,
+        "cost": 2.0874e-05
+      },
+      "latency_ms": 547.3
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1291,
+        "completion_tokens": 142,
+        "total_tokens": 1433
+      },
+      "latency_ms": 2360.3
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 810,
+        "completion_tokens": 80,
+        "total_tokens": 890
+      },
+      "latency_ms": 1700.4
+    }
+  ],
+  "actual_cost": null,
+  "cost_reason": "No billing/rate evidence supplied for configured endpoints; token usage is measured, money is unknown"
+}

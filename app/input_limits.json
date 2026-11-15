@@ -1,0 +1,19 @@
+{
+  "daily_km_max": 1000,
+  "daily_km_warn": 300,
+  "monthly_km_max": 31000,
+  "electricity_price_max": 100000,
+  "electricity_price_warn": 10000,
+  "gasoline_price_max": 1000000,
+  "gasoline_price_warn": 100000,
+  "gas_consumption_max": 100,
+  "gas_consumption_warn": 10,
+  "vehicle_price_max": 1000000000,
+  "income_max": 1000000000000,
+  "income_warn": 100000000,
+  "months_min": 6,
+  "months_max": 60,
+  "annual_rate_max": 40,
+  "compare_min": 2,
+  "compare_max": 10
+}

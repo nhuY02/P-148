@@ -1,0 +1,9 @@
+{
+  "cases": 8,
+  "jev_calls": 6,
+  "vilao_calls": 10,
+  "exact_or_alias_zero_calls": 2,
+  "jev_accepted_zero_vilao": 1,
+  "source_errors": 0,
+  "note": "Synthetic public source fixture was seeded with controlled providers; follow-up Jev/AI live, independent RAM store per case."
+}

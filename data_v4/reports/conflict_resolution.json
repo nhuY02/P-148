@@ -1,0 +1,135 @@
+{
+  "schema_version": "4.0.0",
+  "conflicts": [
+    {
+      "vehicle_id": "vinfast-kinet",
+      "field": "charging.standard_charge_hours",
+      "raw_values": [
+        4.5,
+        8.5
+      ],
+      "canonical_value": 4.5,
+      "rejected_values": [
+        8.5
+      ],
+      "decision_source": "project_clarifications_2026_10_03",
+      "reason": "Latest project correction selects 4h30 as current standard charge time.",
+      "status": "resolved"
+    },
+    {
+      "vehicle_id": "vinfast-feliz-2025",
+      "field": "performance.max_motor_power_w",
+      "raw_values": [
+        2800,
+        3000
+      ],
+      "canonical_value": 2800,
+      "rejected_values": [
+        3000
+      ],
+      "decision_source": "project_clarifications_2026_10_03",
+      "reason": "Canonical Feliz 2025 value is 2800 W.",
+      "status": "resolved"
+    },
+    {
+      "vehicle_id": "vinfast-evo",
+      "field": "dimensions.canonical_overall_mm",
+      "raw_values": [
+        {
+          "source": "HDSD",
+          "value": [
+            1850,
+            675,
+            1130
+          ]
+        },
+        {
+          "source": "technical_product_data",
+          "value": [
+            1856,
+            683,
+            1133
+          ]
+        }
+      ],
+      "canonical_value": [
+        1856,
+        683,
+        1133
+      ],
+      "rejected_values": [],
+      "decision_source": "source_priority_technical_product_data",
+      "reason": "Both variants are preserved; technical product data is selected for the canonical view.",
+      "status": "resolved"
+    },
+    {
+      "vehicle_id": "vinfast-evo-grand-limited",
+      "field": "battery_system.rental_and_swap",
+      "raw_values": [
+        "generic conditional rental/swap wording",
+        "model-specific fixed main battery and optional auxiliary battery"
+      ],
+      "canonical_value": {
+        "battery_swap_supported": false,
+        "battery_rental_supported": false,
+        "auxiliary_battery_supported": true
+      },
+      "rejected_values": [
+        "generic conditional rental/swap wording"
+      ],
+      "decision_source": "project_clarifications_2026_10_03",
+      "reason": "Generic wording for compatible models is not a vehicle fact.",
+      "status": "resolved"
+    },
+    {
+      "vehicle_id": "vinfast-zgoo",
+      "field": "performance.acceleration_tests.0",
+      "raw_values": [
+        "0-50 km/h <16s",
+        "max speed 39 km/h"
+      ],
+      "canonical_value": {
+        "classification": "manufacturer_test_protocol",
+        "max_speed_kmh": 39
+      },
+      "rejected_values": [
+        "inference max_speed_kmh >= 50"
+      ],
+      "decision_source": "project_clarifications_2026_10_03",
+      "reason": "Acceleration protocol is retained without inferring real-world attainable speed.",
+      "status": "resolved"
+    },
+    {
+      "vehicle_id": "vinfast-flazz-max",
+      "field": "performance.acceleration_tests.0",
+      "raw_values": [
+        "0-50 km/h <16s",
+        "max speed 49 km/h"
+      ],
+      "canonical_value": {
+        "classification": "manufacturer_test_protocol",
+        "max_speed_kmh": 49
+      },
+      "rejected_values": [
+        "inference max_speed_kmh >= 50"
+      ],
+      "decision_source": "project_clarifications_2026_10_03",
+      "reason": "Acceleration protocol is retained without inferring real-world attainable speed.",
+      "status": "resolved"
+    },
+    {
+      "vehicle_id": "vinfast-flazz-max",
+      "field": "advisory.hill_climb",
+      "raw_values": [
+        "reference to Flazz/same platform"
+      ],
+      "canonical_value": null,
+      "rejected_values": [
+        "exact Flazz Max hill-climb fact"
+      ],
+      "decision_source": "project_clarifications_2026_10_03",
+      "reason": "Sibling/platform reference remains advisory and is not promoted to a vehicle fact.",
+      "status": "resolved"
+    }
+  ]
+}

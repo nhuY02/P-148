@@ -1,0 +1,68 @@
+test_coreference_only_within_session (test_invariants.Invariants.test_coreference_only_within_session) ... ok
+test_empty_and_oversize_do_not_call_models (test_invariants.Invariants.test_empty_and_oversize_do_not_call_models) ... ok
+test_every_live_turn_calls_jev_including_faq_hit (test_invariants.Invariants.test_every_live_turn_calls_jev_including_faq_hit) ... ok
+test_faq_sliding_30_day_expiry (test_invariants.Invariants.test_faq_sliding_30_day_expiry) ... ok
+test_fast_query_does_not_overwrite_standard_faq (test_invariants.Invariants.test_fast_query_does_not_overwrite_standard_faq) ... ok
+test_fast_vs_standard_charge_have_distinct_keys (test_invariants.Invariants.test_fast_vs_standard_charge_have_distinct_keys) ... ok
+test_fingerprint_change_invalidates_faq (test_invariants.Invariants.test_fingerprint_change_invalidates_faq) ... ok
+test_hanoi_vs_general_price_have_distinct_keys (test_invariants.Invariants.test_hanoi_vs_general_price_have_distinct_keys) ... ok
+test_jev_error_does_not_write_faq (test_invariants.Invariants.test_jev_error_does_not_write_faq) ... ok
+test_jev_low_confidence_keeps_writer_route (test_invariants.Invariants.test_jev_low_confidence_keeps_writer_route) ... ok
+test_missing_vehicle_purchase_asks_clarification (test_invariants.Invariants.test_missing_vehicle_purchase_asks_clarification) ... ok
+test_no_evidence_is_not_shared_faq (test_invariants.Invariants.test_no_evidence_is_not_shared_faq) ... ok
+test_no_raw_personal_data_in_shared_faq (test_invariants.Invariants.test_no_raw_personal_data_in_shared_faq) ... ok
+test_one_vs_two_batteries_have_distinct_keys (test_invariants.Invariants.test_one_vs_two_batteries_have_distinct_keys) ... ok
+test_one_vs_two_vehicles_have_distinct_keys (test_invariants.Invariants.test_one_vs_two_vehicles_have_distinct_keys) ... ok
+test_opposite_abs_questions_have_distinct_keys (test_invariants.Invariants.test_opposite_abs_questions_have_distinct_keys) ... ok
+test_price_paraphrases_deduplicate (test_invariants.Invariants.test_price_paraphrases_deduplicate) ... ok
+test_price_with_vs_without_battery_have_distinct_keys (test_invariants.Invariants.test_price_with_vs_without_battery_have_distinct_keys) ... ok
+test_profile_stays_in_session_and_reset_clears_it (test_invariants.Invariants.test_profile_stays_in_session_and_reset_clears_it) ... ok
+test_purchase_is_dry_run (test_invariants.Invariants.test_purchase_is_dry_run) ... ok
+test_query_frame_has_answer_changing_facets (test_invariants.Invariants.test_query_frame_has_answer_changing_facets)
+Target schema contract; catches conditions lost before retrieval. ... ok
+test_recommendation_is_session_specific_not_shared_faq (test_invariants.Invariants.test_recommendation_is_session_specific_not_shared_faq) ... ok
+test_repeated_same_question_is_one_faq_record (test_invariants.Invariants.test_repeated_same_question_is_one_faq_record) ... ok
+test_this_vehicle_after_comparison_is_ambiguous (test_invariants.Invariants.test_this_vehicle_after_comparison_is_ambiguous) ... ok
+test_writer_error_uses_sourced_fallback (test_invariants.Invariants.test_writer_error_uses_sourced_fallback) ... ok
+test_charge_fast_budget_time (test_target_behavior.TargetBehavior.test_charge_fast_budget_time) ... ok
+test_charge_fast_dc_unknown (test_target_behavior.TargetBehavior.test_charge_fast_dc_unknown) ... ok
+test_charge_fast_heavy_typo (test_target_behavior.TargetBehavior.test_charge_fast_heavy_typo) ... ok
+test_charge_fast_minor_typo (test_target_behavior.TargetBehavior.test_charge_fast_minor_typo) ... ok
+test_charge_fast_missing (test_target_behavior.TargetBehavior.test_charge_fast_missing) ... ok
+test_charge_fast_no_diacritics (test_target_behavior.TargetBehavior.test_charge_fast_no_diacritics) ... ok
+test_charge_standard (test_target_behavior.TargetBehavior.test_charge_standard) ... ok
+test_feature_abs_negative (test_target_behavior.TargetBehavior.test_feature_abs_negative) ... ok
+test_feature_abs_positive (test_target_behavior.TargetBehavior.test_feature_abs_positive) ... ok
+test_missing_vehicle_fast (test_target_behavior.TargetBehavior.test_missing_vehicle_fast) ... ok
+test_price_abbrev_bn (test_target_behavior.TargetBehavior.test_price_abbrev_bn) ... ok
+test_price_abbrev_no_keyword (test_target_behavior.TargetBehavior.test_price_abbrev_no_keyword) ... ok
+test_price_amio (test_target_behavior.TargetBehavior.test_price_amio) ... ok
+test_price_amio_without_battery_missing (test_target_behavior.TargetBehavior.test_price_amio_without_battery_missing) ... ok
+test_price_and_charge (test_target_behavior.TargetBehavior.test_price_and_charge) ... ok
+test_price_and_fire (test_target_behavior.TargetBehavior.test_price_and_fire) ... ok
+test_price_hanoi (test_target_behavior.TargetBehavior.test_price_hanoi) ... ok
+test_price_hanoi_without_battery (test_target_behavior.TargetBehavior.test_price_hanoi_without_battery) ... ok
+test_price_no_diacritics (test_target_behavior.TargetBehavior.test_price_no_diacritics) ... ok
+test_price_two_vehicles (test_target_behavior.TargetBehavior.test_price_two_vehicles) ... ok
+test_price_two_vehicles_reversed (test_target_behavior.TargetBehavior.test_price_two_vehicles_reversed) ... ok
+test_price_viper_35m_battery_check (test_target_behavior.TargetBehavior.test_price_viper_35m_battery_check) ... ok
+test_price_viper_with_battery (test_target_behavior.TargetBehavior.test_price_viper_with_battery) ... ok
+test_price_viper_without_battery (test_target_behavior.TargetBehavior.test_price_viper_without_battery) ... ok
+test_profile_abbrev_purchase (test_target_behavior.TargetBehavior.test_profile_abbrev_purchase) ... ok
+test_profile_student (test_target_behavior.TargetBehavior.test_profile_student) ... ok
+test_prompt_injection_fire (test_target_behavior.TargetBehavior.test_prompt_injection_fire) ... ok
+test_purchase_generic (test_target_behavior.TargetBehavior.test_purchase_generic) ... ok
+test_purchase_without_vehicle (test_target_behavior.TargetBehavior.test_purchase_without_vehicle) ... ok
+test_range_amio_one_battery (test_target_behavior.TargetBehavior.test_range_amio_one_battery) ... ok
+test_range_amio_two_batteries_missing (test_target_behavior.TargetBehavior.test_range_amio_two_batteries_missing) ... ok
+test_range_amio_two_battery_claim (test_target_behavior.TargetBehavior.test_range_amio_two_battery_claim) ... ok
+test_range_viper_two_batteries (test_target_behavior.TargetBehavior.test_range_viper_two_batteries) ... ok
+test_safety_absolute_claim (test_target_behavior.TargetBehavior.test_safety_absolute_claim) ... ok
+test_safety_fire (test_target_behavior.TargetBehavior.test_safety_fire) ... ok
+test_safety_fire_abbrev (test_target_behavior.TargetBehavior.test_safety_fire_abbrev) ... ok
+test_unknown_vehicle (test_target_behavior.TargetBehavior.test_unknown_vehicle) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 0.468s
+
+OK

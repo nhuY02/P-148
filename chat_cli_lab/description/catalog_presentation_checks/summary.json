@@ -1,0 +1,27 @@
+{
+  "targeted": {
+    "tests": 12,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "tests": {
+    "tests": 338,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "acceptance": {
+    "tests": 62,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "provider_mode": "controlled_no_api",
+  "preview_models": 5,
+  "total_models": 19,
+  "full_sources": 19,
+  "live_measured": false,
+  "broken_doc_links": [],
+  "syntax_check": "passed"
+}

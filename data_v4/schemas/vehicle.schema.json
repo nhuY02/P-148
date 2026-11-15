@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/data-v4/vehicle.schema.json",
+  "title": "VinFast Motorbike Data v4 Vehicle",
+  "type": "object",
+  "required": [
+    "vehicle_id",
+    "name",
+    "pricing",
+    "battery_system",
+    "configurations",
+    "ranges",
+    "performance",
+    "charging",
+    "features",
+    "connectivity",
+    "policy_refs"
+  ],
+  "$defs": {
+    "provenance": {
+      "type": "object",
+      "required": [
+        "evidence_level",
+        "source_id",
+        "raw_document"
+      ],
+      "properties": {
+        "evidence_level": {
+          "enum": [
+            "official_primary",
+            "official_ai_secondary",
+            "derived",
+            "unknown",
+            "disputed"
+          ]
+        },
+        "source_id": {
+          "type": "string"
+        }
+      }
+    },
+    "fact": {
+      "type": "object",
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "properties": {
+        "value": {},
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        }
+      }
+    },
+    "feature": {
+      "type": "object",
+      "required": [
+        "status",
+        "provenance"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "supported",
+            "not_supported",
+            "optional",
+            "unknown",
+            "config_specific"
+          ]
+        },
+        "detail": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        }
+      }
+    }
+  }
+}

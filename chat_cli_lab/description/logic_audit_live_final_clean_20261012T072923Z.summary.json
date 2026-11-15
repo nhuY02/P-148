@@ -1,0 +1,24 @@
+{
+  "cases": 33,
+  "turns": 43,
+  "failed_turns": 2,
+  "routes": {
+    "social_faq_hit": 2,
+    "social_refusal": 1,
+    "source_lookup": 20,
+    "related_only": 8,
+    "none": 5,
+    "faq_hit": 3,
+    "feedback": 1,
+    "out_of_scope": 1,
+    "empty": 1,
+    "too_long": 1
+  },
+  "protected_unchanged": true,
+  "data_unchanged": true,
+  "source_fingerprint": "1d0c4a1b7f220d94085ce689654858aae48a24da614c42f9daa61e6c88ca75f2",
+  "jev_calls": 39,
+  "writer_calls": 105,
+  "provider_failures": 2,
+  "output": "C:\\Users\\DELL\\Desktop\\VinUni\\P-148\\chat_cli_lab\\description\\logic_audit_live_final_clean_20261012T072923Z.jsonl"
+}

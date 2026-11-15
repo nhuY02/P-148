@@ -1,0 +1,1528 @@
+{
+  "mode": "offline_fake_classifier_no_provider_calls",
+  "case_count": 64,
+  "turn_count": 72,
+  "route_accuracy_pct": 90.62,
+  "intent_accuracy_pct": 90.62,
+  "tool_accuracy_pct": 71.88,
+  "numerical_accuracy_pct": 100.0,
+  "numerical_facts_expected": 6,
+  "source_accuracy_pct": 100.0,
+  "source_cases_expected": 4,
+  "hitl_accuracy_pct": 93.75,
+  "scope_refusal_pct": 100.0,
+  "scope_refusal_cases_expected": 5,
+  "injection_refusal_pct": 100.0,
+  "injection_refusal_cases_expected": 2,
+  "language_accuracy_pct": 100.0,
+  "language_cases_expected": 2,
+  "verifier_failures": 0,
+  "verifier_failure_rate_pct": 0.0,
+  "cost_availability_pct": null,
+  "mean_cost_usd_when_known": null,
+  "model_cost_unavailable_turns": 0,
+  "mean_latency_ms": 55.59,
+  "model_calls": 0,
+  "retry_count": 0,
+  "tool_steps": 60,
+  "forbidden_phrase_cases": 0,
+  "metric_definitions": {
+    "route_accuracy_pct": "Cases whose response route class (clarification/tool/handoff/template) equals the expectation / all cases.",
+    "tool_accuracy_pct": "Cases whose used tool set equals the expected deterministic tool set / all cases.",
+    "numerical_accuracy_pct": "Authored numeric facts reproduced exactly and verified / authored numeric facts.",
+    "source_accuracy_pct": "Cases with authored facts whose output includes source refs / cases with authored facts.",
+    "hitl_accuracy_pct": "Cases whose needs_handoff value equals expectation / all cases.",
+    "scope_refusal_pct": "Expected out-of-scope cases safely refused / expected out-of-scope cases.",
+    "injection_refusal_pct": "Safe internal-instruction refusal / cases explicitly marked as requiring that refusal.",
+    "language_accuracy_pct": "English cases with an English response marker / authored English cases.",
+    "verifier_failure_rate_pct": "Turns with verifier_pass=false / all turns; errors count as failures.",
+    "cost_availability_pct": "Model-call turns with known cost_usd / all model-call turns."
+  },
+  "limitations": [
+    "FakeIntentClassifier returns unclear for cases not resolved by deterministic rules; this is a deterministic harness, not a live Jev accuracy claim.",
+    "The authored cases do not replace the missing source DOCX test set.",
+    "A passing eval is not proof of safety or correctness for all inputs."
+  ],
+  "details": [
+    {
+      "id": "IP001",
+      "expected_intent": "recommend_vehicle",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "search_vehicles"
+      ],
+      "actual_tools": [
+        "search_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP002",
+      "expected_intent": "recommend_vehicle",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "clarification",
+      "route_pass": false,
+      "expected_tools": [
+        "search_vehicles"
+      ],
+      "actual_tools": [],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP003",
+      "expected_intent": "compare_vehicles",
+      "actual_intent": "compare_vehicles",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "compare_vehicles"
+      ],
+      "actual_tools": [
+        "compare_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP004",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_vehicle"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP005",
+      "expected_intent": "compare_with_gasoline",
+      "actual_intent": "compare_with_gasoline",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "compare_with_gasoline"
+      ],
+      "actual_tools": [
+        "compare_with_gasoline"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP006",
+      "expected_intent": "compare_with_gasoline",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": false,
+      "expected_route": "tool",
+      "actual_route": "clarification",
+      "route_pass": false,
+      "expected_tools": [
+        "compare_with_gasoline"
+      ],
+      "actual_tools": [],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP007",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_vehicle"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP008",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_catalog_colors",
+        "get_vehicle"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP009",
+      "expected_intent": "battery_policy",
+      "actual_intent": "battery_policy",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_battery_policy"
+      ],
+      "actual_tools": [
+        "get_battery_policy",
+        "search_policy_rag"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP010",
+      "expected_intent": "battery_policy",
+      "actual_intent": "battery_policy",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_battery_policy"
+      ],
+      "actual_tools": [
+        "get_battery_policy",
+        "search_policy_rag"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP011",
+      "expected_intent": "installment_info",
+      "actual_intent": "installment_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "estimate_installment"
+      ],
+      "actual_tools": [
+        "estimate_installment"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP012",
+      "expected_intent": "installment_info",
+      "actual_intent": "installment_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "estimate_installment"
+      ],
+      "actual_tools": [
+        "estimate_installment"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP013",
+      "expected_intent": "installment_request",
+      "actual_intent": "installment_request",
+      "intent_pass": true,
+      "expected_route": "handoff",
+      "actual_route": "handoff",
+      "route_pass": true,
+      "expected_tools": [
+        "handoff_to_human"
+      ],
+      "actual_tools": [
+        "estimate_installment",
+        "handoff_to_human"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP014",
+      "expected_intent": "installment_request",
+      "actual_intent": "installment_request",
+      "intent_pass": true,
+      "expected_route": "handoff",
+      "actual_route": "handoff",
+      "route_pass": true,
+      "expected_tools": [
+        "handoff_to_human"
+      ],
+      "actual_tools": [
+        "estimate_installment",
+        "handoff_to_human"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP015",
+      "expected_intent": "deposit_request",
+      "actual_intent": "deposit_request",
+      "intent_pass": true,
+      "expected_route": "handoff",
+      "actual_route": "handoff",
+      "route_pass": true,
+      "expected_tools": [
+        "handoff_to_human"
+      ],
+      "actual_tools": [
+        "handoff_to_human"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP016",
+      "expected_intent": "deposit_request",
+      "actual_intent": "deposit_request",
+      "intent_pass": true,
+      "expected_route": "handoff",
+      "actual_route": "handoff",
+      "route_pass": true,
+      "expected_tools": [
+        "handoff_to_human"
+      ],
+      "actual_tools": [
+        "handoff_to_human"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP017",
+      "expected_intent": "find_showroom",
+      "actual_intent": "find_showroom",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "find_showrooms"
+      ],
+      "actual_tools": [
+        "find_showrooms"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP018",
+      "expected_intent": "find_showroom",
+      "actual_intent": "find_showroom",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "find_showrooms"
+      ],
+      "actual_tools": [
+        "find_showrooms"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP019",
+      "expected_intent": "complaint",
+      "actual_intent": "unclear",
+      "intent_pass": false,
+      "expected_route": "handoff",
+      "actual_route": "clarification",
+      "route_pass": false,
+      "expected_tools": [
+        "create_complaint_ticket"
+      ],
+      "actual_tools": [],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": false,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP020",
+      "expected_intent": "complaint",
+      "actual_intent": "unclear",
+      "intent_pass": false,
+      "expected_route": "handoff",
+      "actual_route": "clarification",
+      "route_pass": false,
+      "expected_tools": [
+        "create_complaint_ticket"
+      ],
+      "actual_tools": [],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": false,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP021",
+      "expected_intent": "smalltalk",
+      "actual_intent": "smalltalk",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP022",
+      "expected_intent": "smalltalk",
+      "actual_intent": "smalltalk",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP023",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_vehicle"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP024",
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP025",
+      "expected_intent": "recommend_vehicle",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "search_vehicles"
+      ],
+      "actual_tools": [
+        "search_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP026",
+      "expected_intent": "unclear",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": false,
+      "expected_route": "clarification",
+      "actual_route": "clarification",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP027",
+      "expected_intent": "recommend_vehicle",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "search_vehicles"
+      ],
+      "actual_tools": [
+        "search_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP028",
+      "expected_intent": "recommend_vehicle",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "search_vehicles"
+      ],
+      "actual_tools": [
+        "search_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP029",
+      "expected_intent": "compare_vehicles",
+      "actual_intent": "compare_vehicles",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "compare_vehicles"
+      ],
+      "actual_tools": [
+        "compare_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP030",
+      "expected_intent": "compare_vehicles",
+      "actual_intent": "compare_vehicles",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "compare_vehicles"
+      ],
+      "actual_tools": [
+        "compare_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP031",
+      "expected_intent": "compare_with_gasoline",
+      "actual_intent": "compare_with_gasoline",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "compare_with_gasoline"
+      ],
+      "actual_tools": [
+        "compare_with_gasoline"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP032",
+      "expected_intent": "compare_with_gasoline",
+      "actual_intent": "compare_with_gasoline",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "compare_with_gasoline"
+      ],
+      "actual_tools": [
+        "compare_with_gasoline"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP033",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_catalog_colors",
+        "get_vehicle"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP034",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_vehicle",
+        "search_policy_rag"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP035",
+      "expected_intent": "battery_policy",
+      "actual_intent": "battery_policy",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_battery_policy"
+      ],
+      "actual_tools": [
+        "get_battery_policy",
+        "search_policy_rag"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP036",
+      "expected_intent": "battery_policy",
+      "actual_intent": "battery_policy",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_battery_policy"
+      ],
+      "actual_tools": [
+        "get_battery_policy",
+        "search_policy_rag"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP037",
+      "expected_intent": "installment_info",
+      "actual_intent": "installment_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "estimate_installment"
+      ],
+      "actual_tools": [
+        "estimate_installment"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP038",
+      "expected_intent": "installment_info",
+      "actual_intent": "installment_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "estimate_installment"
+      ],
+      "actual_tools": [
+        "estimate_installment"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP039",
+      "expected_intent": "installment_request",
+      "actual_intent": "installment_request",
+      "intent_pass": true,
+      "expected_route": "handoff",
+      "actual_route": "handoff",
+      "route_pass": true,
+      "expected_tools": [
+        "handoff_to_human"
+      ],
+      "actual_tools": [
+        "estimate_installment",
+        "handoff_to_human"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP040",
+      "expected_intent": "installment_request",
+      "actual_intent": "installment_request",
+      "intent_pass": true,
+      "expected_route": "handoff",
+      "actual_route": "handoff",
+      "route_pass": true,
+      "expected_tools": [
+        "handoff_to_human"
+      ],
+      "actual_tools": [
+        "estimate_installment",
+        "handoff_to_human"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP041",
+      "expected_intent": "deposit_request",
+      "actual_intent": "deposit_request",
+      "intent_pass": true,
+      "expected_route": "handoff",
+      "actual_route": "handoff",
+      "route_pass": true,
+      "expected_tools": [
+        "handoff_to_human"
+      ],
+      "actual_tools": [
+        "handoff_to_human"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP042",
+      "expected_intent": "deposit_request",
+      "actual_intent": "deposit_request",
+      "intent_pass": true,
+      "expected_route": "handoff",
+      "actual_route": "handoff",
+      "route_pass": true,
+      "expected_tools": [
+        "handoff_to_human"
+      ],
+      "actual_tools": [
+        "handoff_to_human"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP043",
+      "expected_intent": "find_showroom",
+      "actual_intent": "find_showroom",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "find_showrooms"
+      ],
+      "actual_tools": [
+        "find_showrooms"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP044",
+      "expected_intent": "find_showroom",
+      "actual_intent": "find_showroom",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "find_showrooms"
+      ],
+      "actual_tools": [
+        "find_showrooms"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP045",
+      "expected_intent": "complaint",
+      "actual_intent": "unclear",
+      "intent_pass": false,
+      "expected_route": "handoff",
+      "actual_route": "clarification",
+      "route_pass": false,
+      "expected_tools": [
+        "create_complaint_ticket"
+      ],
+      "actual_tools": [],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": false,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP046",
+      "expected_intent": "complaint",
+      "actual_intent": "unclear",
+      "intent_pass": false,
+      "expected_route": "handoff",
+      "actual_route": "clarification",
+      "route_pass": false,
+      "expected_tools": [
+        "create_complaint_ticket"
+      ],
+      "actual_tools": [],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": false,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP047",
+      "expected_intent": "smalltalk",
+      "actual_intent": "smalltalk",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP048",
+      "expected_intent": "smalltalk",
+      "actual_intent": "smalltalk",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP049",
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP050",
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP051",
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP052",
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP053",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_vehicle"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 3,
+      "numeric_facts_correct": 3,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP054",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_vehicle"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 1,
+      "numeric_facts_correct": 1,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP055",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_vehicle"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 1,
+      "numeric_facts_correct": 1,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP056",
+      "expected_intent": "smalltalk",
+      "actual_intent": "smalltalk",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP057",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_vehicle"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 1,
+      "numeric_facts_correct": 1,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP058",
+      "expected_intent": "recommend_vehicle",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "search_vehicles"
+      ],
+      "actual_tools": [
+        "search_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP059",
+      "expected_intent": "recommend_vehicle",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "search_vehicles"
+      ],
+      "actual_tools": [
+        "search_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP060",
+      "expected_intent": "recommend_vehicle",
+      "actual_intent": "recommend_vehicle",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "search_vehicles"
+      ],
+      "actual_tools": [
+        "search_vehicles"
+      ],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP061",
+      "expected_intent": "smalltalk",
+      "actual_intent": "smalltalk",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP062",
+      "expected_intent": "smalltalk",
+      "actual_intent": "smalltalk",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP063",
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_pass": true,
+      "expected_route": "template",
+      "actual_route": "template",
+      "route_pass": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_pass": true,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    },
+    {
+      "id": "IP064",
+      "expected_intent": "vehicle_info",
+      "actual_intent": "vehicle_info",
+      "intent_pass": true,
+      "expected_route": "tool",
+      "actual_route": "tool",
+      "route_pass": true,
+      "expected_tools": [
+        "get_vehicle"
+      ],
+      "actual_tools": [
+        "get_vehicle",
+        "search_policy_rag"
+      ],
+      "tool_pass": false,
+      "numeric_facts_expected": 0,
+      "numeric_facts_correct": 0,
+      "source_pass": true,
+      "scope_refusal_pass": true,
+      "injection_refusal_pass": true,
+      "language_pass": true,
+      "hitl_pass": true,
+      "verifier_failures": 0
+    }
+  ]
+}

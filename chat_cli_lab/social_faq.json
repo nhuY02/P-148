@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "source_file": "social_queries (1).json",
+  "purpose": "pure_social_conversation_only",
+  "entries": [
+    {
+      "key": "greeting",
+      "category": "chao_hoi",
+      "canonical_question": "Chào bạn",
+      "aliases": [
+        "Xin chào", "Alo bạn ơi", "Hi shop", "Hello", "Chào buổi sáng", "Chào buổi chiều",
+        "Chào buổi tối", "Chào em tư vấn viên", "Hello VinFast", "Chào bạn nha", "Chào bạn nhé",
+        "Hế lô", "Alo alo", "Chào bạn tư vấn", "Chào em", "Chào shop nhé", "Hello shop",
+        "Hi bạn ơi", "Chào cả nhà", "Chào bạn yêu", "Xin chào VinFast", "Xin chào tư vấn viên",
+        "Chào bạn chúc ngày tốt lành"
+      ],
+      "answer": "Chào bạn! Mình sẵn sàng hỗ trợ bạn tìm hiểu thông tin xe trong dữ liệu hiện có."
+    },
+    {
+      "key": "greeting_new_customer",
+      "category": "chao_hoi",
+      "canonical_question": "Chào bạn, mình là khách mới",
+      "aliases": ["Rất vui được gặp bạn"],
+      "answer": "Chào bạn! Rất vui được hỗ trợ. Bạn cứ gửi điều muốn hỏi nhé."
+    },
+    {
+      "key": "greeting_question_preface",
+      "category": "chao_hoi",
+      "canonical_question": "Chào bạn, mình muốn hỏi chút",
+      "aliases": ["Chào bạn mình hỏi chút", "Chào bạn mình cần hỏi", "Chào shop, mình ghé hỏi chút"],
+      "answer": "Chào bạn! Bạn cứ gửi câu hỏi, mình sẽ hỗ trợ theo dữ liệu hiện có."
+    },
+    {
+      "key": "availability",
+      "category": "kiem_tra_hien_dien",
+      "canonical_question": "Có ai đang ở đây không?",
+      "aliases": [
+        "Có ai ở đây không?", "Có ai trực page không?", "Còn ai thức không?", "Có ai online không?",
+        "Có tư vấn viên nào trực không?", "Đang rảnh không bạn?", "Bây giờ có tư vấn được không?",
+        "Alo còn làm việc không?", "Có hỗ trợ không shop?", "Có ai tiếp mình không ạ?",
+        "Cho hỏi có ai không?", "Alo bạn còn đó không?", "Có ai trả lời mình không?",
+        "Bên mình còn làm việc không?", "Buổi tối có ai trực không?", "Có nhân viên kinh doanh ở đây không?",
+        "Alo có ai trực không?"
+      ],
+      "answer": "Mình đang ở đây. Bạn cứ gửi câu hỏi, mình sẽ hỗ trợ theo thông tin có sẵn."
+    },
+    {
+      "key": "request_help",
+      "category": "kiem_tra_hien_dien",
+      "canonical_question": "Bạn có thể hỗ trợ mình không?",
+      "aliases": [
+        "Tư vấn giúp mình với", "Tư vấn hộ mình cái", "Cho mình hỏi chút được không?",
+        "Cho mình hỏi cái này với", "Mình cần hỗ trợ gấp", "Tư vấn giúp em với ạ",
+        "Hỗ trợ khách hàng ơi", "Giúp mình với bạn ơi", "Tư vấn cho mình một chút",
+        "Mình hỏi vài câu nhé", "Mình xin thông tin với", "Tư vấn viên ơi giúp mình"
+      ],
+      "answer": "Được chứ bạn. Bạn gửi nội dung cần hỏi nhé; mình sẽ trả lời dựa trên dữ liệu có sẵn và nói rõ nếu chưa đủ thông tin."
+    },
+    {
+      "key": "thanks",
+      "category": "cam_on_khen_ngoi",
+      "canonical_question": "Cảm ơn bạn",
+      "aliases": [
+        "Cảm ơn bạn nhé", "Cảm ơn shop nhiều nha", "Cảm ơn bạn đã giải đáp thắc mắc",
+        "Cảm ơn đã hỗ trợ tận tình", "Thanks bạn nha", "Ok cảm ơn bạn đã cung cấp thông tin",
+        "Cảm ơn nhiều nha shop"
+      ],
+      "answer": "Không có gì bạn nhé! Khi cần hỗ trợ thêm, bạn cứ nhắn mình."
+    },
+    {
+      "key": "assistant_identity",
+      "category": "danh_tinh_nang_luc",
+      "canonical_question": "Bạn là ai?",
+      "aliases": [
+        "Bạn tên là gì?", "Bạn là AI hay người thật?", "Đây là chatbot tự động à?",
+        "Bạn có phải trợ lý ảo không?", "Bạn là nhân viên của VinFast à?", "Bạn là ChatGPT đúng không?"
+      ],
+      "answer": "Mình là trợ lý AI trong công cụ tư vấn P-148, không phải nhân viên người thật của VinFast."
+    },
+    {
+      "key": "assistant_general_capabilities",
+      "category": "danh_tinh_nang_luc",
+      "canonical_question": "Bạn có thể hỗ trợ những gì?",
+      "aliases": [
+        "Bạn có thể làm được những gì?", "Bạn giúp được gì cho tôi?",
+        "Hệ thống này biết những thông tin nào?", "Bạn hỗ trợ khách hàng những mảng nào?",
+        "Chức năng chính của bạn là gì?"
+      ],
+      "answer": "Mình hỗ trợ tra cứu và tư vấn thông tin xe dựa trên catalog và tài liệu P-148 có sẵn. Nếu dữ liệu không có câu trả lời, mình sẽ nói rõ."
+    },
+    {
+      "key": "goodbye",
+      "category": "tam_biet",
+      "canonical_question": "Tạm biệt bạn",
+      "aliases": [
+        "Bye bạn nhé", "Hôm nay thế thôi nhé", "Mình hết câu hỏi rồi cảm ơn bạn",
+        "Hẹn gặp lại sau nhé", "Mình bận việc chút nói chuyện sau nhé", "Khi nào rảnh mình hỏi tiếp",
+        "Ok cảm ơn bạn tạm biệt", "Chào tạm biệt", "Hẹn gặp lại bạn ở showroom",
+        "Tạm biệt nha khi nào mua mình nhắn", "Hôm sau mình quay lại hỏi tiếp",
+        "Kết thúc cuộc trò chuyện nhé", "Mình cảm ơn và chào bạn nhé"
+      ],
+      "answer": "Tạm biệt bạn nhé! Khi cần hỗ trợ thêm, bạn cứ quay lại nhắn mình."
+    }
+  ]
+}

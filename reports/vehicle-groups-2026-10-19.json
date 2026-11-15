@@ -1,0 +1,50 @@
+[
+  {
+    "message": "evo có những dòng nào",
+    "passed": true,
+    "model_count": 7,
+    "stop_reason": "vehicle_group",
+    "model_calls": 1,
+    "tool_steps": 1
+  },
+  {
+    "message": "evo có những dòng nào",
+    "passed": true,
+    "model_count": 7,
+    "stop_reason": "vehicle_group",
+    "model_calls": 1,
+    "tool_steps": 1
+  },
+  {
+    "message": "VinFast Evo gồm những mẫu nào?",
+    "passed": true,
+    "model_count": 7,
+    "stop_reason": "vehicle_group",
+    "model_calls": 1,
+    "tool_steps": 1
+  },
+  {
+    "message": "Feliz có các mẫu nào?",
+    "passed": true,
+    "model_count": 2,
+    "stop_reason": "vehicle_group",
+    "model_calls": 1,
+    "tool_steps": 1
+  },
+  {
+    "message": "Amio có những phiên bản nào?",
+    "passed": true,
+    "model_count": 3,
+    "stop_reason": "vehicle_group",
+    "model_calls": 1,
+    "tool_steps": 1
+  },
+  {
+    "message": "Evo Grand gồm những phiên bản nào?",
+    "passed": true,
+    "model_count": 4,
+    "stop_reason": "vehicle_group",
+    "model_calls": 1,
+    "tool_steps": 1
+  }
+]

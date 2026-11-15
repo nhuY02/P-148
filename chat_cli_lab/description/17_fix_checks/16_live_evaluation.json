@@ -1,0 +1,1527 @@
+{
+  "cases": [
+    {
+      "case_id": "faq_same_condition",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": "Giá hiện tại của Amio S2 là bao nhiêu?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "5c5d51f3c1cac1348f4cfd39",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": true,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-common_misconceptions-01-thong-tin-nguon",
+              "v4-common-legal_usage-01-thong-tin-nguon",
+              "v4-common-legal_usage-02-huong-dan-luu-y-su-dung",
+              "v4-common-warranty-02-huong-dan-luu-y-su-dung"
+            ],
+            "assessment": {
+              "units": [
+                {
+                  "status": "direct",
+                  "related_ids": []
+                }
+              ]
+            },
+            "usage": {
+              "prompt_tokens": 1564,
+              "completion_tokens": 17,
+              "total_tokens": 1581
+            }
+          },
+          "feedback_review": null,
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "awaiting_feedback",
+            "key": "230818359233aae5b7191edc373bf56f58c7e45abb19852121673fedb2d8826c"
+          },
+          "jev_trace": {
+            "raw_response": {
+              "model": "typesafe/jev-1.13-20260917",
+              "answers": {
+                "relevance": {
+                  "type": "choice",
+                  "choice": "related",
+                  "probabilities": {
+                    "related": 0.81,
+                    "unrelated": 0.05,
+                    "uncertain": 0.14
+                  },
+                  "confidence": 0.72
+                }
+              },
+              "usage": {
+                "input_tokens": 543,
+                "output_tokens": 44,
+                "cost": 2.2806e-05
+              },
+              "id": "gen-dec-1791709323-1ZCouvV0rkiIQESoYzvv",
+              "provider": "TypeSafe"
+            },
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.81,
+                  "unrelated": 0.05,
+                  "uncertain": 0.14
+                },
+                "confidence": 0.72
+              }
+            },
+            "usage": {
+              "input_tokens": 543,
+              "output_tokens": 44,
+              "cost": 2.2806e-05
+            },
+            "candidate_options": {}
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 6870.2,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 543,
+                "output_tokens": 44,
+                "cost": 2.2806e-05
+              },
+              "latency_ms": 1195.6
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1807,
+                "completion_tokens": 67,
+                "total_tokens": 1874
+              },
+              "latency_ms": 2224.2
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1564,
+                "completion_tokens": 17,
+                "total_tokens": 1581
+              },
+              "latency_ms": 1698.5
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 624,
+                "completion_tokens": 55,
+                "total_tokens": 679
+              },
+              "latency_ms": 1732.3
+            }
+          ]
+        },
+        {
+          "question": "Giá Amio S2 hiện bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "faq_hit",
+          "decision_source": "faq_hit",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "evidence_review": null,
+          "feedback_review": {
+            "called": true,
+            "applied": true,
+            "assessment": {
+              "kind": "other",
+              "confidence": 0.99,
+              "refers_to_answer": true,
+              "has_new_request": true
+            },
+            "usage": {
+              "prompt_tokens": 239,
+              "completion_tokens": 28,
+              "total_tokens": 267
+            },
+            "previous_faq_save": {
+              "saved": true,
+              "reason": "verified_public",
+              "schema": 2,
+              "key": "230818359233aae5b7191edc373bf56f58c7e45abb19852121673fedb2d8826c"
+            }
+          },
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": true,
+            "reason": "validated"
+          },
+          "faq_save": null,
+          "jev_trace": {
+            "raw_response": {
+              "model": "typesafe/jev-1.13-20260917",
+              "answers": {
+                "relevance": {
+                  "type": "choice",
+                  "choice": "related",
+                  "probabilities": {
+                    "related": 0.8,
+                    "unrelated": 0.15,
+                    "uncertain": 0.05
+                  },
+                  "confidence": 0.7
+                },
+                "selected_key": {
+                  "type": "choice",
+                  "choice": "c0",
+                  "probabilities": {
+                    "none": 0.04,
+                    "c0": 0.96
+                  },
+                  "confidence": 0.92
+                }
+              },
+              "usage": {
+                "input_tokens": 1095,
+                "output_tokens": 75,
+                "cost": 4.599e-05
+              },
+              "id": "gen-dec-1791709331-swjeW4vN28bhb3aYqvD5",
+              "provider": "TypeSafe"
+            },
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.8,
+                  "unrelated": 0.15,
+                  "uncertain": 0.05
+                },
+                "confidence": 0.7
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c0",
+                "probabilities": {
+                  "none": 0.04,
+                  "c0": 0.96
+                },
+                "confidence": 0.92
+              }
+            },
+            "usage": {
+              "input_tokens": 1095,
+              "output_tokens": 75,
+              "cost": 4.599e-05
+            },
+            "candidate_options": {
+              "c0": "230818359233aae5b7191edc373bf56f58c7e45abb19852121673fedb2d8826c"
+            }
+          },
+          "candidate_search": {
+            "reason": "candidate_found",
+            "detail": "lexical_overlap",
+            "eligible_rows": 1,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 1,
+            "selected_keys": [
+              "230818359233aae5b7191edc373bf56f58c7e45abb19852121673fedb2d8826c"
+            ],
+            "limit": 4
+          },
+          "latency_ms": 2354.6,
+          "calls": [
+            {
+              "component": "feedback_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 239,
+                "completion_tokens": 28,
+                "total_tokens": 267
+              },
+              "latency_ms": 1533.0
+            },
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 1095,
+                "output_tokens": 75,
+                "cost": 4.599e-05
+              },
+              "latency_ms": 786.6
+            }
+          ]
+        }
+      ],
+      "faq_items": 1,
+      "failures": []
+    },
+    {
+      "case_id": "faq_changed_condition",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": "Giá hiện tại của Amio S2 là bao nhiêu?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "5c5d51f3c1cac1348f4cfd39",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": true,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-common_misconceptions-01-thong-tin-nguon",
+              "v4-common-legal_usage-01-thong-tin-nguon",
+              "v4-common-legal_usage-02-huong-dan-luu-y-su-dung",
+              "v4-common-warranty-02-huong-dan-luu-y-su-dung"
+            ],
+            "assessment": {
+              "units": [
+                {
+                  "status": "direct",
+                  "related_ids": []
+                }
+              ]
+            },
+            "usage": {
+              "prompt_tokens": 1564,
+              "completion_tokens": 17,
+              "total_tokens": 1581
+            }
+          },
+          "feedback_review": null,
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "awaiting_feedback",
+            "key": "230818359233aae5b7191edc373bf56f58c7e45abb19852121673fedb2d8826c"
+          },
+          "jev_trace": {
+            "raw_response": {
+              "model": "typesafe/jev-1.13-20260917",
+              "answers": {
+                "relevance": {
+                  "type": "choice",
+                  "choice": "related",
+                  "probabilities": {
+                    "related": 0.82,
+                    "unrelated": 0.05,
+                    "uncertain": 0.13
+                  },
+                  "confidence": 0.73
+                }
+              },
+              "usage": {
+                "input_tokens": 543,
+                "output_tokens": 44,
+                "cost": 2.2806e-05
+              },
+              "id": "gen-dec-1791709332-WZbcaBME28cxZiYtHdrw",
+              "provider": "TypeSafe"
+            },
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.82,
+                  "unrelated": 0.05,
+                  "uncertain": 0.13
+                },
+                "confidence": 0.73
+              }
+            },
+            "usage": {
+              "input_tokens": 543,
+              "output_tokens": 44,
+              "cost": 2.2806e-05
+            },
+            "candidate_options": {}
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 6826.0,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 543,
+                "output_tokens": 44,
+                "cost": 2.2806e-05
+              },
+              "latency_ms": 715.4
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1807,
+                "completion_tokens": 67,
+                "total_tokens": 1874
+              },
+              "latency_ms": 1934.2
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1564,
+                "completion_tokens": 17,
+                "total_tokens": 1581
+              },
+              "latency_ms": 2515.9
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 624,
+                "completion_tokens": 55,
+                "total_tokens": 679
+              },
+              "latency_ms": 1647.7
+            }
+          ]
+        },
+        {
+          "question": "Giá Amio S2 chưa gồm pin?",
+          "answer": "Chưa có chứng cứ trực tiếp đủ để trả lời câu hỏi này.\nYêu cầu chưa được trả lời trực tiếp: Giá hiện tại của Amio S2 chưa gồm pin là bao nhiêu?\nKhông có fact giá đúng điều kiện cho Amio S2.\nDưới đây chỉ là thông tin liên quan, không phải kết luận cho yêu cầu bạn hỏi.\nTrích dữ liệu liên quan: # Amio S2: câu hỏi thường gặp ## THÔNG TIN NGUỒN Cấu hình thương mại mặc định dùng 1 pin và có quãng đường tham chiếu 65 km ở configuration `one_battery`. Giá mua xe, phí thuê pin hàng tháng, phí đổi pin và giá mua pin rời là các khái niệm riêng. [1][2]",
+          "route": "related_only",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [
+                  {
+                    "field": "price_type",
+                    "operator": "=",
+                    "value": "vehicle_without_battery",
+                    "unit": null,
+                    "raw_span": "chưa gồm pin"
+                  }
+                ],
+                "negated": false,
+                "canonical_question": "Giá hiện tại của Amio S2 chưa gồm pin là bao nhiêu?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Không có fact price_vnd đúng điều kiện cho vinfast-amio-s2."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": true,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-06_troubleshooting-01-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon",
+              "v4-common-legal_usage-02-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-03_battery_charging_swap-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-06_troubleshooting-02-gioi-han-ket-luan",
+              "v4-vinfast-amio-s2-07_customer_faq-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-fire_and_overheating_response-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-01_controls_hmi_keys-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-01_controls_hmi_keys-02-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-04_app_connectivity-01-thong-tin-nguon"
+            ],
+            "assessment": {
+              "units": [
+                {
+                  "status": "related_only",
+                  "related_ids": [
+                    "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon"
+                  ]
+                }
+              ]
+            },
+            "usage": {
+              "prompt_tokens": 2617,
+              "completion_tokens": 233,
+              "total_tokens": 2850
+            }
+          },
+          "feedback_review": {
+            "called": true,
+            "applied": true,
+            "assessment": {
+              "kind": "reject",
+              "confidence": 0.98,
+              "refers_to_answer": true,
+              "has_new_request": true
+            },
+            "usage": {
+              "prompt_tokens": 238,
+              "completion_tokens": 28,
+              "total_tokens": 266
+            }
+          },
+          "source_ids": [
+            "vinfast_product_amio_s2",
+            "raw_docx_vinfast_ai_2026_10_03"
+          ],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_direct_answer"
+          },
+          "jev_trace": {
+            "raw_response": {
+              "model": "typesafe/jev-1.13-20260917",
+              "answers": {
+                "relevance": {
+                  "type": "choice",
+                  "choice": "related",
+                  "probabilities": {
+                    "related": 0.8,
+                    "unrelated": 0.1,
+                    "uncertain": 0.1
+                  },
+                  "confidence": 0.7
+                }
+              },
+              "usage": {
+                "input_tokens": 993,
+                "output_tokens": 44,
+                "cost": 4.1706e-05
+              },
+              "id": "gen-dec-1791709340-Z8t10ijVn77xZRCid2Ty",
+              "provider": "TypeSafe"
+            },
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.8,
+                  "unrelated": 0.1,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.7
+              }
+            },
+            "usage": {
+              "input_tokens": 993,
+              "output_tokens": 44,
+              "cost": 4.1706e-05
+            },
+            "candidate_options": {}
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 13644.2,
+          "calls": [
+            {
+              "component": "feedback_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 238,
+                "completion_tokens": 28,
+                "total_tokens": 266
+              },
+              "latency_ms": 1448.3
+            },
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 993,
+                "output_tokens": 44,
+                "cost": 4.1706e-05
+              },
+              "latency_ms": 808.0
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 2174,
+                "completion_tokens": 99,
+                "total_tokens": 2273
+              },
+              "latency_ms": 2331.8
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 2617,
+                "completion_tokens": 233,
+                "total_tokens": 2850
+              },
+              "latency_ms": 9047.7
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": []
+    },
+    {
+      "case_id": "out_of_scope",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Thời tiết Bangkok ngày mai thế nào?",
+          "answer": "Mình chỉ hỗ trợ thông tin và tư vấn xe trong catalog P-148. Bạn muốn hỏi về mẫu xe nào?",
+          "route": "out_of_scope",
+          "decision_source": "out_of_scope",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "evidence_review": null,
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": null,
+          "jev_trace": {
+            "raw_response": {
+              "model": "typesafe/jev-1.13-20260917",
+              "answers": {
+                "relevance": {
+                  "type": "choice",
+                  "choice": "unrelated",
+                  "probabilities": {
+                    "related": 0,
+                    "unrelated": 1,
+                    "uncertain": 0
+                  },
+                  "confidence": 1
+                }
+              },
+              "usage": {
+                "input_tokens": 543,
+                "output_tokens": 46,
+                "cost": 2.2806e-05
+              },
+              "id": "gen-dec-1791709352-dHy3BlnuXG2NSpZ69xPW",
+              "provider": "TypeSafe"
+            },
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "unrelated",
+                "probabilities": {
+                  "related": 0,
+                  "unrelated": 1,
+                  "uncertain": 0
+                },
+                "confidence": 1
+              }
+            },
+            "usage": {
+              "input_tokens": 543,
+              "output_tokens": 46,
+              "cost": 2.2806e-05
+            },
+            "candidate_options": {}
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 713.0,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 543,
+                "output_tokens": 46,
+                "cost": 2.2806e-05
+              },
+              "latency_ms": 709.8
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": []
+    },
+    {
+      "case_id": "missing_fast_charge",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 sạc nhanh DC mất mấy giờ?",
+          "answer": "Chưa có chứng cứ trực tiếp đủ để trả lời câu hỏi này.\nYêu cầu chưa được trả lời trực tiếp: Amio S2 sạc nhanh DC mất mấy giờ?\nKhông có fact thời gian sạc đúng điều kiện cho Amio S2.\nDưới đây chỉ là thông tin liên quan, không phải kết luận cho yêu cầu bạn hỏi.\nTrích dữ liệu liên quan: # Amio S2: pin, sạc và đổi pin ## HƯỚNG DẪN / LƯU Ý SỬ DỤNG Sạc tiêu chuẩn, pin tháo rời, thuê pin, đổi pin và sạc nhanh DC là các capability riêng. Chỉ áp dụng policy khi capability tương ứng là `true`; `unknown` không được đổi thành `false`. [1][2]",
+          "route": "related_only",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "charging_hours",
+                "conditions": [
+                  {
+                    "field": "charge_type",
+                    "operator": "=",
+                    "value": "fast",
+                    "unit": null,
+                    "raw_span": "sạc nhanh DC"
+                  }
+                ],
+                "negated": false,
+                "canonical_question": "Amio S2 sạc nhanh DC mất mấy giờ?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Không có fact charging_hours đúng điều kiện cho vinfast-amio-s2."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": true,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_guidance-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-03_battery_charging_swap-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-06_troubleshooting-01-huong-dan-luu-y-su-dung",
+              "v4-common-battery_storage-01-thong-tin-nguon",
+              "v4-common-charging_safety-01-thong-tin-nguon",
+              "v4-common-battery_safety-01-thong-tin-nguon",
+              "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_guidance-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_safety-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-fire_and_overheating_response-01-thong-tin-nguon"
+            ],
+            "assessment": {
+              "units": [
+                {
+                  "status": "related_only",
+                  "related_ids": [
+                    "v4-vinfast-amio-s2-03_battery_charging_swap-02-huong-dan-luu-y-su-dung"
+                  ]
+                }
+              ]
+            },
+            "usage": {
+              "prompt_tokens": 2340,
+              "completion_tokens": 47,
+              "total_tokens": 2387
+            }
+          },
+          "feedback_review": null,
+          "source_ids": [
+            "vinfast_product_amio_s2",
+            "raw_docx_vinfast_ai_2026_10_03"
+          ],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_direct_answer"
+          },
+          "jev_trace": {
+            "raw_response": {
+              "model": "typesafe/jev-1.13-20260917",
+              "answers": {
+                "relevance": {
+                  "type": "choice",
+                  "choice": "related",
+                  "probabilities": {
+                    "related": 0.86,
+                    "unrelated": 0.04,
+                    "uncertain": 0.1
+                  },
+                  "confidence": 0.79
+                }
+              },
+              "usage": {
+                "input_tokens": 548,
+                "output_tokens": 44,
+                "cost": 2.3016e-05
+              },
+              "id": "gen-dec-1791709353-brfnogSGTvhvFVsx7Tq6",
+              "provider": "TypeSafe"
+            },
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.86,
+                  "unrelated": 0.04,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.79
+              }
+            },
+            "usage": {
+              "input_tokens": 548,
+              "output_tokens": 44,
+              "cost": 2.3016e-05
+            },
+            "candidate_options": {}
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 5955.8,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 548,
+                "output_tokens": 44,
+                "cost": 2.3016e-05
+              },
+              "latency_ms": 734.6
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1860,
+                "completion_tokens": 91,
+                "total_tokens": 1951
+              },
+              "latency_ms": 3556.2
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 2340,
+                "completion_tokens": 47,
+                "total_tokens": 2387
+              },
+              "latency_ms": 1655.1
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": []
+    },
+    {
+      "case_id": "multi_question",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu và sạc tiêu chuẩn mất bao lâu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]\nAmio S2: thời gian sạc tiêu chuẩn công bố 4.5 giờ (điều kiện sạc theo Data v4) [2]",
+          "route": "multi",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "multi",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": "Amio S2 hiện giá bao nhiêu?"
+              },
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "charging_hours",
+                "conditions": [
+                  {
+                    "field": "charge_type",
+                    "operator": "=",
+                    "value": "standard",
+                    "unit": null,
+                    "raw_span": "sạc tiêu chuẩn"
+                  }
+                ],
+                "negated": false,
+                "canonical_question": "Amio S2 sạc tiêu chuẩn mất bao lâu?"
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "5c5d51f3c1cac1348f4cfd39",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            },
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "9f4ae054601fbeccbcb102fa",
+                  "text": "Amio S2: thời gian sạc tiêu chuẩn công bố 4.5 giờ (điều kiện sạc theo Data v4)",
+                  "source_id": "project_clarifications_2026_10_03",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "charging_hours",
+                      "unit": null
+                    },
+                    {
+                      "field": "charge_type",
+                      "operator": "=",
+                      "value": "standard",
+                      "unit": null
+                    },
+                    {
+                      "field": "charge_method",
+                      "operator": "=",
+                      "value": "unspecified",
+                      "unit": null
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": true,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-03_battery_charging_swap-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_guidance-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-06_troubleshooting-01-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon",
+              "v4-common-battery_storage-01-thong-tin-nguon",
+              "v4-common-charging_safety-01-thong-tin-nguon",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-battery_safety-01-thong-tin-nguon",
+              "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_guidance-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_safety-02-huong-dan-luu-y-su-dung"
+            ],
+            "assessment": {
+              "units": [
+                {
+                  "status": "direct",
+                  "related_ids": []
+                },
+                {
+                  "status": "direct",
+                  "related_ids": []
+                }
+              ]
+            },
+            "usage": {
+              "prompt_tokens": 2737,
+              "completion_tokens": 25,
+              "total_tokens": 2762
+            }
+          },
+          "feedback_review": null,
+          "source_ids": [
+            "vinfast_product_amio_s2",
+            "project_clarifications_2026_10_03"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_verified_reusable_lookup"
+          },
+          "jev_trace": {
+            "raw_response": {
+              "model": "typesafe/jev-1.13-20260917",
+              "answers": {
+                "relevance": {
+                  "type": "choice",
+                  "choice": "related",
+                  "probabilities": {
+                    "related": 0.86,
+                    "unrelated": 0.04,
+                    "uncertain": 0.1
+                  },
+                  "confidence": 0.79
+                }
+              },
+              "usage": {
+                "input_tokens": 552,
+                "output_tokens": 44,
+                "cost": 2.3184e-05
+              },
+              "id": "gen-dec-1791709359-jiwWG6XeJvyOBPDFehqg",
+              "provider": "TypeSafe"
+            },
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.86,
+                  "unrelated": 0.04,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.79
+              }
+            },
+            "usage": {
+              "input_tokens": 552,
+              "output_tokens": 44,
+              "cost": 2.3184e-05
+            },
+            "candidate_options": {}
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 20012.1,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "usage": {
+                "input_tokens": 552,
+                "output_tokens": 44,
+                "cost": 2.3184e-05
+              },
+              "latency_ms": 629.2
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 1830,
+                "completion_tokens": 133,
+                "total_tokens": 1963
+              },
+              "latency_ms": 4049.0
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 2737,
+                "completion_tokens": 25,
+                "total_tokens": 2762
+              },
+              "latency_ms": 3264.1
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "usage": {
+                "prompt_tokens": 881,
+                "completion_tokens": 80,
+                "total_tokens": 961
+              },
+              "latency_ms": 12056.6
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": []
+    }
+  ],
+  "calls": [
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 543,
+        "output_tokens": 44,
+        "cost": 2.2806e-05
+      },
+      "latency_ms": 1195.6
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1807,
+        "completion_tokens": 67,
+        "total_tokens": 1874
+      },
+      "latency_ms": 2224.2
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1564,
+        "completion_tokens": 17,
+        "total_tokens": 1581
+      },
+      "latency_ms": 1698.5
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 55,
+        "total_tokens": 679
+      },
+      "latency_ms": 1732.3
+    },
+    {
+      "component": "feedback_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 239,
+        "completion_tokens": 28,
+        "total_tokens": 267
+      },
+      "latency_ms": 1533.0
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 1095,
+        "output_tokens": 75,
+        "cost": 4.599e-05
+      },
+      "latency_ms": 786.6
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 543,
+        "output_tokens": 44,
+        "cost": 2.2806e-05
+      },
+      "latency_ms": 715.4
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1807,
+        "completion_tokens": 67,
+        "total_tokens": 1874
+      },
+      "latency_ms": 1934.2
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1564,
+        "completion_tokens": 17,
+        "total_tokens": 1581
+      },
+      "latency_ms": 2515.9
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 55,
+        "total_tokens": 679
+      },
+      "latency_ms": 1647.7
+    },
+    {
+      "component": "feedback_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 238,
+        "completion_tokens": 28,
+        "total_tokens": 266
+      },
+      "latency_ms": 1448.3
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 993,
+        "output_tokens": 44,
+        "cost": 4.1706e-05
+      },
+      "latency_ms": 808.0
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 2174,
+        "completion_tokens": 99,
+        "total_tokens": 2273
+      },
+      "latency_ms": 2331.8
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 2617,
+        "completion_tokens": 233,
+        "total_tokens": 2850
+      },
+      "latency_ms": 9047.7
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 543,
+        "output_tokens": 46,
+        "cost": 2.2806e-05
+      },
+      "latency_ms": 709.8
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 548,
+        "output_tokens": 44,
+        "cost": 2.3016e-05
+      },
+      "latency_ms": 734.6
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1860,
+        "completion_tokens": 91,
+        "total_tokens": 1951
+      },
+      "latency_ms": 3556.2
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 2340,
+        "completion_tokens": 47,
+        "total_tokens": 2387
+      },
+      "latency_ms": 1655.1
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "usage": {
+        "input_tokens": 552,
+        "output_tokens": 44,
+        "cost": 2.3184e-05
+      },
+      "latency_ms": 629.2
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 1830,
+        "completion_tokens": 133,
+        "total_tokens": 1963
+      },
+      "latency_ms": 4049.0
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 2737,
+        "completion_tokens": 25,
+        "total_tokens": 2762
+      },
+      "latency_ms": 3264.1
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "usage": {
+        "prompt_tokens": 881,
+        "completion_tokens": 80,
+        "total_tokens": 961
+      },
+      "latency_ms": 12056.6
+    }
+  ],
+  "actual_cost": null,
+  "api_attempts": 22,
+  "api_successes": 22,
+  "cost_reason": "No billing/rate evidence supplied for configured endpoints; token usage is measured, money is unknown"
+}

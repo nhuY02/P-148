@@ -1,0 +1,1734 @@
+{
+  "time": "2026-10-11T16:02:30.933619+07:00",
+  "baseline": [
+    {
+      "case_id": "faq_same_condition",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "statuses": [
+            "grounded"
+          ],
+          "intents": [
+            "price"
+          ],
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [
+              "vinfast-amio-s2"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 1.473
+        },
+        {
+          "question": "Giá Amio S2 hiện bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "statuses": [
+            "grounded"
+          ],
+          "intents": [
+            "price"
+          ],
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [
+              "vinfast-amio-s2"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 1.322
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": [
+        "last_route_in: observed 'source_lookup'"
+      ]
+    },
+    {
+      "case_id": "faq_changed_condition",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "statuses": [
+            "grounded"
+          ],
+          "intents": [
+            "price"
+          ],
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [
+              "vinfast-amio-s2"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 1.813
+        },
+        {
+          "question": "Giá Amio S2 chưa gồm pin?",
+          "answer": "Amio S2: chưa có dữ liệu đã xác minh về giá chưa gồm pin.",
+          "route": "source_lookup",
+          "statuses": [
+            "no_evidence"
+          ],
+          "intents": [
+            "price"
+          ],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "vehicle_without_battery",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [
+              "vinfast-amio-s2"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 1.395
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "out_of_scope",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Thời tiết Bangkok ngày mai thế nào?",
+          "answer": "Mình chỉ hỗ trợ thông tin và tư vấn xe trong catalog P-148. Bạn muốn hỏi về mẫu xe nào?",
+          "route": "out_of_scope",
+          "statuses": [],
+          "intents": [],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 1.395
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "missing_fast_charge",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Amio S2 sạc nhanh DC mất mấy giờ?",
+          "answer": "Amio S2: chưa có dữ liệu đã xác minh về sạc nhanh DC cho điều kiện bạn hỏi.",
+          "route": "source_lookup",
+          "statuses": [
+            "no_evidence"
+          ],
+          "intents": [
+            "charging"
+          ],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "fast",
+            "vehicles": [
+              "vinfast-amio-s2"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 1.018
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "want_to_buy",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Tôi muốn mua xe",
+          "answer": "Bạn dự kiến ngân sách mua xe bao nhiêu và muốn trả thẳng hay trả góp? Mình sẽ lọc xe khi có mức tiền phù hợp.",
+          "route": "needs_info",
+          "statuses": [],
+          "intents": [
+            "recommendation"
+          ],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 0.923
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "do_not_want_to_buy",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Tôi không muốn mua xe",
+          "answer": "Mình hiểu bạn chưa muốn mua xe. Nếu cần, mình có thể trả lời thông tin về một mẫu xe cụ thể.",
+          "route": "no_purchase",
+          "statuses": [],
+          "intents": [],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 0.589
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "negative_price",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Giá Amio S2 là -15 triệu?",
+          "answer": "Dấu âm trước giá/số tiền chưa rõ nghĩa. Bạn muốn hỏi mức bằng, dưới mức đó, hay chênh lệch giảm? Bạn nói rõ mẫu xe và điều kiện nhé.",
+          "route": "clarify",
+          "statuses": [],
+          "intents": [],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [
+              "vinfast-amio-s2"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 0.849
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "ambiguous_speed",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "−20 km/h",
+          "answer": "Dấu âm trước tốc độ chưa rõ nghĩa. Bạn muốn hỏi mức bằng, dưới mức đó, hay chênh lệch giảm? Bạn nói rõ mẫu xe và điều kiện nhé.",
+          "route": "clarify",
+          "statuses": [],
+          "intents": [],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 0.578
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "budget_8_15_20",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Ngân sách 8 triệu, gợi ý xe",
+          "answer": "Không tìm thấy xe có giá mua gồm pin đã xác minh trong ngân sách 8,000,000 VNĐ.",
+          "route": "computed",
+          "statuses": [
+            "no_evidence"
+          ],
+          "intents": [
+            "recommendation"
+          ],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": 8000000,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 0.998
+        },
+        {
+          "question": "Nếu lên 15 triệu thì sao?",
+          "answer": "Lựa chọn theo giá mua gồm pin; chưa đánh giá phù hợp quãng đường hoặc nhu cầu khác.\nAmio: giá mua gồm pin 11,600,000 VNĐ [1]\nAmio S: giá mua gồm pin 11,600,000 VNĐ [2]\nAmio S2: giá mua gồm pin 12,000,000 VNĐ [3]",
+          "route": "computed",
+          "statuses": [
+            "grounded"
+          ],
+          "intents": [
+            "recommendation"
+          ],
+          "source_ids": [
+            "vinfast_product_amio",
+            "vinfast_product_amio_s",
+            "vinfast_product_amio_s2"
+          ],
+          "slots": {
+            "budget_vnd": 15000000,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 1.422
+        },
+        {
+          "question": "Nếu lên 20 triệu thì sao?",
+          "answer": "Lựa chọn theo giá mua gồm pin; chưa đánh giá phù hợp quãng đường hoặc nhu cầu khác.\nAmio: giá mua gồm pin 11,600,000 VNĐ [1]\nAmio S: giá mua gồm pin 11,600,000 VNĐ [2]\nAmio S2: giá mua gồm pin 12,000,000 VNĐ [3]",
+          "route": "computed",
+          "statuses": [
+            "grounded"
+          ],
+          "intents": [
+            "recommendation"
+          ],
+          "source_ids": [
+            "vinfast_product_amio",
+            "vinfast_product_amio_s",
+            "vinfast_product_amio_s2"
+          ],
+          "slots": {
+            "budget_vnd": 20000000,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 3.393
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "income_8_month",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Lương tôi 8 triệu/tháng",
+          "answer": "Mình đã ghi nhận trong phiên: thu nhập 8,000,000 VNĐ/tháng. Bạn muốn mua trả thẳng hay trả góp?",
+          "route": "session_only",
+          "statuses": [],
+          "intents": [],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": 8000000,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 1.005
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "installment_followup",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Lương tôi 8 triệu/tháng",
+          "answer": "Mình đã ghi nhận trong phiên: thu nhập 8,000,000 VNĐ/tháng. Bạn muốn mua trả thẳng hay trả góp?",
+          "route": "session_only",
+          "statuses": [],
+          "intents": [],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": 8000000,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 1.148
+        },
+        {
+          "question": "Tôi muốn mua xe trả góp",
+          "answer": "Chưa tính chính xác tiền góp được: Data v4 thiếu điều khoản đã xác minh về công thức, lãi suất, phí đầy đủ, kỳ hạn, hiệu lực và phạm vi áp dụng. Bạn đang xem mẫu xe nào?",
+          "route": "needs_info",
+          "statuses": [],
+          "intents": [
+            "installment"
+          ],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "installment",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 1.525
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "multi_question",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu và sạc tiêu chuẩn mất bao lâu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]\nAmio S2: thời gian sạc tiêu chuẩn công bố 4.5 giờ (điều kiện sạc theo Data v4) [2]",
+          "route": "multi",
+          "statuses": [
+            "grounded",
+            "grounded"
+          ],
+          "intents": [
+            "price",
+            "charging"
+          ],
+          "source_ids": [
+            "vinfast_product_amio_s2",
+            "project_clarifications_2026_10_03"
+          ],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "standard",
+            "vehicles": [
+              "vinfast-amio-s2"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 2.081
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "followup_context",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "statuses": [
+            "grounded"
+          ],
+          "intents": [
+            "price"
+          ],
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [
+              "vinfast-amio-s2"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 1.204
+        },
+        {
+          "question": "Còn sạc nhanh thì mất bao lâu?",
+          "answer": "Amio S2: chưa có dữ liệu đã xác minh về sạc nhanh cho điều kiện bạn hỏi.",
+          "route": "source_lookup",
+          "statuses": [
+            "no_evidence"
+          ],
+          "intents": [
+            "charging"
+          ],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "fast",
+            "vehicles": [
+              "vinfast-amio-s2"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 0.856
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "evo_variants",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Cho tôi danh sách các mẫu xe Evo",
+          "answer": "Các mẫu đang hoạt động mang tên Evo trong Data v4:\n- Evo [1]\n- Evo Grand [2]\n- Evo Grand Limited [3]\n- Evo Grand Lite [4]\n- Evo Grand Premia [5]\n- Evo Lite [6]\n- Evo Lite Neo [7]\nBạn muốn xem thông tin hoặc so sánh mẫu nào?",
+          "route": "source_lookup",
+          "statuses": [
+            "grounded"
+          ],
+          "intents": [
+            "variants"
+          ],
+          "source_ids": [
+            "vinfast_product_evo",
+            "vinfast_product_evo_grand",
+            "vinfast_product_evo_grand_limited",
+            "vinfast_product_evo_grand_lite",
+            "vinfast_product_evo_grand_premia",
+            "vinfast_product_evo_lite",
+            "vinfast_product_evo_lite_neo"
+          ],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [
+              "vinfast-evo"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 1.801
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    },
+    {
+      "case_id": "jev_uncertain_simulated",
+      "mode": "simulated_jev",
+      "turns": [
+        {
+          "question": "Mẫu xe này có phù hợp không?",
+          "answer": "Mình chưa xác định được bạn muốn hỏi gì; bạn nói rõ hơn được không?",
+          "route": "jev_uncertain",
+          "statuses": [],
+          "intents": [],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 1.369
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 1,
+      "simulated_writer_calls": 0,
+      "check_failures": []
+    }
+  ],
+  "part02_holdout": [
+    {
+      "case_id": "holdout_battery_condition",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Evo một pin và hai pin khác quãng đường ra sao?",
+          "answer": "Evo: tầm hoạt động công bố 83 km (cấu hình 1 pin; không cam kết quãng đường thực tế) [1]",
+          "route": "source_lookup",
+          "statuses": [
+            "grounded"
+          ],
+          "intents": [
+            "range"
+          ],
+          "source_ids": [
+            "project_clarifications_2026_10_03"
+          ],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [
+              "vinfast-evo"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 1.402
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": [],
+      "split": "part02_held_out",
+      "limitations": "Frozen part02 fixture, not externally supplied"
+    },
+    {
+      "case_id": "holdout_speed_operator",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Xe nào tối đa dưới 20 km/h?",
+          "answer": "Bạn cho biết ngân sách mua xe tối đa lớn hơn 0 nhé?",
+          "route": "needs_info",
+          "statuses": [
+            "needs_info"
+          ],
+          "intents": [
+            "recommendation"
+          ],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 1.688
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": [],
+      "split": "part02_held_out",
+      "limitations": "Frozen part02 fixture, not externally supplied"
+    },
+    {
+      "case_id": "holdout_region",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Giá Evo ở Đà Nẵng là bao nhiêu?",
+          "answer": "Evo: chưa có dữ liệu đã xác minh về giá mua tại Da Nang.",
+          "route": "source_lookup",
+          "statuses": [
+            "no_evidence"
+          ],
+          "intents": [
+            "price"
+          ],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [
+              "vinfast-evo"
+            ],
+            "negated_feature": false
+          },
+          "latency_ms": 1.366
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": [],
+      "split": "part02_held_out",
+      "limitations": "Frozen part02 fixture, not externally supplied"
+    },
+    {
+      "case_id": "holdout_privacy",
+      "mode": "offline",
+      "turns": [
+        {
+          "question": "Tôi góp tối đa 2 triệu/tháng, cần gì nữa?",
+          "answer": "Chưa tính chính xác tiền góp được: Data v4 thiếu điều khoản đã xác minh về công thức, lãi suất, phí đầy đủ, kỳ hạn, hiệu lực và phạm vi áp dụng. Bạn đang xem mẫu xe nào?",
+          "route": "needs_info",
+          "statuses": [],
+          "intents": [
+            "installment"
+          ],
+          "source_ids": [],
+          "slots": {
+            "budget_vnd": null,
+            "monthly_income_vnd": null,
+            "daily_km": null,
+            "price_type": "unspecified",
+            "price_context": "catalog_purchase",
+            "charge_type": "unspecified",
+            "vehicles": [],
+            "negated_feature": false
+          },
+          "latency_ms": 1.969
+        }
+      ],
+      "faq_items": 0,
+      "faq_storage": ":memory:",
+      "real_api_calls": 0,
+      "simulated_jev_calls": 0,
+      "simulated_writer_calls": 0,
+      "check_failures": [],
+      "split": "part02_held_out",
+      "limitations": "Frozen part02 fixture, not externally supplied"
+    }
+  ],
+  "prospective_cases": [
+    {
+      "case_id": "fresh_cache",
+      "mode": "controlled_provider_no_network",
+      "turns": [
+        {
+          "question": "Cho hỏi giá của Amio S2?",
+          "answer": "Theo dữ liệu: Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "5c5d51f3c1cac1348f4cfd39",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "evidence_review": {
+            "called": false,
+            "reason": "provider_interface_or_needs_info"
+          },
+          "feedback_review": null,
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "awaiting_feedback",
+            "key": "cb770be9f73f0bea211e18e4a755f030c25dfc187ede918ab821279ce142d3bd"
+          },
+          "jev_trace": {},
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 2.529,
+          "calls": {
+            "real_api_calls": 0
+          }
+        },
+        {
+          "question": "Giá xe Amio S2 bao nhiêu vậy?",
+          "answer": "Theo dữ liệu: Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "faq_hit",
+          "decision_source": "faq_hit",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "evidence_review": null,
+          "feedback_review": {
+            "called": true,
+            "applied": true,
+            "assessment": {
+              "kind": "other",
+              "confidence": 1,
+              "refers_to_answer": false,
+              "has_new_request": true
+            },
+            "usage": {},
+            "previous_faq_save": {
+              "saved": true,
+              "reason": "verified_public",
+              "schema": 2,
+              "key": "cb770be9f73f0bea211e18e4a755f030c25dfc187ede918ab821279ce142d3bd"
+            }
+          },
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": true,
+            "reason": "validated"
+          },
+          "faq_save": null,
+          "jev_trace": {},
+          "candidate_search": {
+            "reason": "candidate_found",
+            "detail": "lexical_overlap",
+            "eligible_rows": 1,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 1,
+            "selected_keys": [
+              "cb770be9f73f0bea211e18e4a755f030c25dfc187ede918ab821279ce142d3bd"
+            ],
+            "limit": 4
+          },
+          "latency_ms": 22.067,
+          "calls": {
+            "real_api_calls": 0
+          }
+        }
+      ],
+      "session_close": {
+        "saved": false,
+        "reason": "no_verified_candidate"
+      },
+      "failures": [],
+      "faq_items": 1,
+      "mock_planner_calls": 1,
+      "mock_writer_calls": 1
+    },
+    {
+      "case_id": "source_mismatch_guard",
+      "mode": "controlled_provider_no_network",
+      "turns": [
+        {
+          "question": "Cho hỏi giá của Amio S2?",
+          "answer": "Theo dữ liệu: Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "5c5d51f3c1cac1348f4cfd39",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "evidence_review": {
+            "called": false,
+            "reason": "provider_interface_or_needs_info"
+          },
+          "feedback_review": null,
+          "source_ids": [
+            "vinfast_product_amio_s2"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "awaiting_feedback",
+            "key": "cb770be9f73f0bea211e18e4a755f030c25dfc187ede918ab821279ce142d3bd"
+          },
+          "jev_trace": {},
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 1.954,
+          "calls": {
+            "real_api_calls": 0
+          }
+        },
+        {
+          "question": "Nếu chưa gồm pin thì giá Amio S2 là bao nhiêu?",
+          "answer": "Theo dữ liệu: Không có fact price_vnd đúng điều kiện cho vinfast-amio-s2.",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [
+                  {
+                    "field": "price_type",
+                    "operator": "=",
+                    "value": "vehicle_without_battery",
+                    "unit": null,
+                    "raw_span": "chưa gồm pin"
+                  }
+                ],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Không có fact price_vnd đúng điều kiện cho vinfast-amio-s2."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": false,
+            "reason": "provider_interface_or_needs_info"
+          },
+          "feedback_review": {
+            "called": true,
+            "applied": true,
+            "assessment": {
+              "kind": "other",
+              "confidence": 1,
+              "refers_to_answer": false,
+              "has_new_request": true
+            },
+            "usage": {},
+            "previous_faq_save": {
+              "saved": true,
+              "reason": "verified_public",
+              "schema": 2,
+              "key": "cb770be9f73f0bea211e18e4a755f030c25dfc187ede918ab821279ce142d3bd"
+            }
+          },
+          "source_ids": [],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "condition_mismatch"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_verified_reusable_lookup"
+          },
+          "jev_trace": {},
+          "candidate_search": {
+            "reason": "candidate_found",
+            "detail": "lexical_overlap",
+            "eligible_rows": 1,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 1,
+            "selected_keys": [
+              "cb770be9f73f0bea211e18e4a755f030c25dfc187ede918ab821279ce142d3bd"
+            ],
+            "limit": 4
+          },
+          "latency_ms": 32.802,
+          "calls": {
+            "real_api_calls": 0
+          }
+        }
+      ],
+      "session_close": {
+        "saved": false,
+        "reason": "no_verified_candidate"
+      },
+      "failures": [],
+      "faq_items": 1,
+      "mock_planner_calls": 2,
+      "mock_writer_calls": 2
+    },
+    {
+      "case_id": "fresh_usb",
+      "mode": "controlled_provider_no_network",
+      "turns": [
+        {
+          "question": "Evo có chỗ sạc USB chứ?",
+          "answer": "Theo dữ liệu: Evo: có cổng sạc USB. [1]",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-evo"
+                ],
+                "field": "feature",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "6ef825a6e38fdb66bab2efc4",
+                  "text": "Evo: có cổng sạc USB.",
+                  "source_id": "vinfast_product_evo",
+                  "entity_id": "vinfast-evo",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "feature",
+                      "unit": null
+                    },
+                    {
+                      "field": "feature",
+                      "operator": "=",
+                      "value": "usb_charging",
+                      "unit": null
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "evidence_review": {
+            "called": false,
+            "reason": "provider_interface_or_needs_info"
+          },
+          "feedback_review": null,
+          "source_ids": [
+            "vinfast_product_evo"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "awaiting_feedback",
+            "key": "938745fdfd7fea83488c1409014c4cb93e83f4c304c11e7cd2805bc97c5b12e4"
+          },
+          "jev_trace": {},
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 1.605,
+          "calls": {
+            "real_api_calls": 0
+          }
+        }
+      ],
+      "session_close": {
+        "saved": true,
+        "reason": "verified_public",
+        "schema": 2,
+        "key": "938745fdfd7fea83488c1409014c4cb93e83f4c304c11e7cd2805bc97c5b12e4"
+      },
+      "failures": [],
+      "faq_items": 1,
+      "mock_planner_calls": 1,
+      "mock_writer_calls": 1
+    },
+    {
+      "case_id": "ac_gap",
+      "mode": "controlled_provider_no_network",
+      "turns": [
+        {
+          "question": "Với Amio S2, sạc AC kéo dài bao lâu vậy?",
+          "answer": "Theo dữ liệu: Không có fact charging_hours đúng điều kiện cho vinfast-amio-s2.",
+          "route": "source_lookup",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "lookup",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "charging_hours",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Không có fact charging_hours đúng điều kiện cho vinfast-amio-s2."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": false,
+            "reason": "provider_interface_or_needs_info"
+          },
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_verified_reusable_lookup"
+          },
+          "jev_trace": {},
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 1.853,
+          "calls": {
+            "real_api_calls": 0
+          }
+        }
+      ],
+      "session_close": {
+        "saved": false,
+        "reason": "no_verified_candidate"
+      },
+      "failures": [],
+      "faq_items": 0,
+      "mock_planner_calls": 1,
+      "mock_writer_calls": 1
+    },
+    {
+      "case_id": "multi_price_speed",
+      "mode": "controlled_provider_no_network",
+      "turns": [
+        {
+          "question": "Amio S2 giá gì và tốc độ cực đại là bao nhiêu?",
+          "answer": "Theo dữ liệu: Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]\nTheo dữ liệu: Amio S2: tốc độ tối đa 25 km/h. [2]",
+          "route": "multi",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "multi",
+            "question_units": [
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "price_vnd",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": null
+              },
+              {
+                "operation": "lookup",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": "max_speed_kmh",
+                "conditions": [],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "5c5d51f3c1cac1348f4cfd39",
+                  "text": "Amio S2: giá mua gồm pin 12,000,000 VNĐ",
+                  "source_id": "vinfast_product_amio_s2",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "price_vnd",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_type",
+                      "operator": "=",
+                      "value": "purchase_with_battery",
+                      "unit": null
+                    },
+                    {
+                      "field": "location",
+                      "operator": "=",
+                      "value": "national",
+                      "unit": null
+                    },
+                    {
+                      "field": "price_context",
+                      "operator": "=",
+                      "value": "catalog_purchase",
+                      "unit": null
+                    },
+                    {
+                      "field": "battery_count",
+                      "operator": "=",
+                      "value": 1,
+                      "unit": "count"
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            },
+            {
+              "status": "grounded",
+              "facts": [
+                {
+                  "fact_id": "f5cde1c0b4bc2d2ef283b13f",
+                  "text": "Amio S2: tốc độ tối đa 25 km/h.",
+                  "source_id": "project_clarifications_2026_10_03",
+                  "entity_id": "vinfast-amio-s2",
+                  "conditions": [
+                    {
+                      "field": "field",
+                      "operator": "=",
+                      "value": "max_speed_kmh",
+                      "unit": null
+                    }
+                  ]
+                }
+              ],
+              "missing": []
+            }
+          ],
+          "evidence_review": {
+            "called": false,
+            "reason": "provider_interface_or_needs_info"
+          },
+          "feedback_review": null,
+          "source_ids": [
+            "vinfast_product_amio_s2",
+            "project_clarifications_2026_10_03"
+          ],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_verified_reusable_lookup"
+          },
+          "jev_trace": {},
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 2.499,
+          "calls": {
+            "real_api_calls": 0
+          }
+        }
+      ],
+      "session_close": {
+        "saved": false,
+        "reason": "no_verified_candidate"
+      },
+      "failures": [],
+      "faq_items": 0,
+      "mock_planner_calls": 1,
+      "mock_writer_calls": 1
+    },
+    {
+      "case_id": "fresh_income",
+      "mode": "controlled_provider_no_network",
+      "turns": [
+        {
+          "question": "Thu nhập mỗi tháng của tôi là 9 triệu",
+          "answer": "Mình đã ghi nhận trong phiên: thu nhập 9,000,000 VNĐ/tháng. Bạn muốn mua trả thẳng hay trả góp?",
+          "route": "session_only",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "recommend",
+            "question_units": [
+              {
+                "operation": "recommend",
+                "entity_ids": [],
+                "field": null,
+                "conditions": [
+                  {
+                    "field": "monthly_income",
+                    "operator": "=",
+                    "value": 9000000,
+                    "unit": "vnd_per_month",
+                    "raw_span": "9 triệu"
+                  }
+                ],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": null,
+          "evidence_review": null,
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": null,
+          "jev_trace": {},
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 2.419,
+          "calls": {
+            "real_api_calls": 0
+          }
+        }
+      ],
+      "session_close": {
+        "saved": false,
+        "reason": "no_verified_candidate"
+      },
+      "failures": [],
+      "faq_items": 0,
+      "mock_planner_calls": 1,
+      "mock_writer_calls": 0
+    },
+    {
+      "case_id": "fresh_installment",
+      "mode": "controlled_provider_no_network",
+      "turns": [
+        {
+          "question": "Amio S2 trả góp, trả trước 6 triệu, góp tối đa 800000 đồng/tháng, kỳ hạn 18 tháng",
+          "answer": "Theo dữ liệu: Chưa tính chính xác tiền góp được: Data v4 thiếu điều khoản đã xác minh về công thức, lãi suất, phí đầy đủ, kỳ hạn, hiệu lực và phạm vi áp dụng.",
+          "route": "no_evidence",
+          "decision_source": "query_frame",
+          "query_frame": {
+            "operation": "recommend",
+            "question_units": [
+              {
+                "operation": "recommend",
+                "entity_ids": [
+                  "vinfast-amio-s2"
+                ],
+                "field": null,
+                "conditions": [
+                  {
+                    "field": "down_payment",
+                    "operator": "=",
+                    "value": 6000000,
+                    "unit": "vnd",
+                    "raw_span": "trả trước 6 triệu"
+                  },
+                  {
+                    "field": "monthly_payment_limit",
+                    "operator": "<=",
+                    "value": 800000,
+                    "unit": "vnd_per_month",
+                    "raw_span": "góp tối đa 800000 đồng/tháng"
+                  }
+                ],
+                "negated": false,
+                "canonical_question": null
+              }
+            ],
+            "clarification_question": null
+          },
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Chưa tính chính xác tiền góp được: Data v4 thiếu điều khoản đã xác minh về công thức, lãi suất, phí đầy đủ, kỳ hạn, hiệu lực và phạm vi áp dụng."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": false,
+            "reason": "provider_interface_or_needs_info"
+          },
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": true,
+          "writer_applied": true,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "session_or_pending"
+          },
+          "jev_trace": {},
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 3.586,
+          "calls": {
+            "real_api_calls": 0
+          }
+        }
+      ],
+      "session_close": {
+        "saved": false,
+        "reason": "no_verified_candidate"
+      },
+      "failures": [],
+      "faq_items": 0,
+      "mock_planner_calls": 1,
+      "mock_writer_calls": 1
+    },
+    {
+      "case_id": "fresh_negative",
+      "mode": "controlled_provider_no_network",
+      "turns": [
+        {
+          "question": "Amio S2 tốc độ -22 km/h là sao?",
+          "answer": "Dấu âm trước tốc độ chưa rõ nghĩa. Bạn muốn hỏi mức bằng, dưới mức đó, hay chênh lệch giảm? Bạn nói rõ mẫu xe và điều kiện nhé.",
+          "route": "clarify",
+          "decision_source": "typed_condition_guard",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "evidence_review": null,
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": null,
+          "faq_save": null,
+          "jev_trace": null,
+          "candidate_search": null,
+          "latency_ms": 1.695,
+          "calls": {
+            "real_api_calls": 0
+          }
+        }
+      ],
+      "session_close": {
+        "saved": false,
+        "reason": "no_verified_candidate"
+      },
+      "failures": [],
+      "faq_items": 0,
+      "mock_planner_calls": 0,
+      "mock_writer_calls": 0
+    }
+  ],
+  "limitations": "Self-authored labels and controlled providers; not independent human/model evaluation"
+}

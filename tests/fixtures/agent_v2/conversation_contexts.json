@@ -1,0 +1,14 @@
+[
+  {
+    "conversation_id": "fixture-conversation",
+    "recent_turns": [{"role": "user", "content": "Tôi đang xem Kyo"}],
+    "active_vehicle_ids": ["vinfast-kyo"],
+    "customer_profile": {},
+    "pending_question": "Mẫu này đi được bao xa?"
+  },
+  {
+    "recent_turns": [],
+    "active_vehicle_ids": [],
+    "customer_profile": {}
+  }
+]

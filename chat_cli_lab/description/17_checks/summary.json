@@ -1,0 +1,63 @@
+{
+  "part": 17,
+  "unit_tests": {
+    "tests": 324,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "targeted": {
+    "tests": 8,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "acceptance": {
+    "tests": 62,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "live": {
+    "api_attempts": 22,
+    "api_successes": 22,
+    "baseline_checks_pass": 3,
+    "cases": 5,
+    "results": [
+      {
+        "case_id": "faq_same_condition",
+        "failures": []
+      },
+      {
+        "case_id": "faq_changed_condition",
+        "failures": [
+          "last_status_in: observed ['related_only']"
+        ]
+      },
+      {
+        "case_id": "out_of_scope",
+        "failures": []
+      },
+      {
+        "case_id": "missing_fast_charge",
+        "failures": [
+          "last_status_in: observed ['related_only']",
+          "last_answer_excludes 4.5 giờ: observed 'Chưa có chứng cứ trực tiếp đủ để trả lời câu hỏi này.\\nDưới đây chỉ là thông tin liên quan, không phải kết luận cho yêu cầu bạn hỏi.\\nTrích dữ liệu liên quan: # Amio S2: pin, sạc và đổi pin ## THÔNG TIN NGUỒN Cấu hình thương mại mặc định: 1 pin. Số pin tối thiểu để vận hành: 1. Số pin tối đa hỗ trợ: 1. Thời gian sạc tiêu chuẩn: 4.5 giờ. `battery_swap_supported`: unknown (chưa xác minh). `battery_rental_supported`: false. [1][2]\\nTrích dữ liệu liên quan: # Amio S2: pin, sạc và đổi pin ## HƯỚNG DẪN / LƯU Ý SỬ DỤNG Sạc tiêu chuẩn, pin tháo rời, thuê pin, đổi pin và sạc nhanh DC là các capability riêng. Chỉ áp dụng policy khi capability tương ứng là `true`; `unknown` không được đổi thành `false`. [1][2]'"
+        ]
+      },
+      {
+        "case_id": "multi_question",
+        "failures": []
+      }
+    ]
+  },
+  "syntax_files": 63,
+  "doc_links": 20,
+  "broken_links": [],
+  "offline": {
+    "frozen_baseline": "14/15",
+    "part02_holdout": "4/4",
+    "controlled_prospective": "8/8"
+  },
+  "data_fingerprint": "1d0c4a1b7f220d94085ce689654858aae48a24da614c42f9daa61e6c88ca75f2"
+}

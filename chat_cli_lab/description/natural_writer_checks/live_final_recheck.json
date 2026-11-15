@@ -1,0 +1,31 @@
+{
+  "kind": "offline latest guards replay of real live_final outputs; no API",
+  "passed": 6,
+  "total": 6,
+  "cases": [
+    {
+      "question": "Evo đi được bao xa",
+      "passed": true
+    },
+    {
+      "question": "giá evo",
+      "passed": true
+    },
+    {
+      "question": "Evo sạc bao lâu",
+      "passed": true
+    },
+    {
+      "question": "bảo hành Evo thế nào",
+      "passed": true
+    },
+    {
+      "question": "Evo có chống cháy không",
+      "passed": true
+    },
+    {
+      "question": "có những xe nào loanh quanh 30tr",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "date_utc": "2026-10-12T02:17:19.914761+00:00",
+  "kind": "100 live synthetic questions absent from FAQ canonical/aliases",
+  "question_count": 100,
+  "completed": 100,
+  "topic_counts": {
+    "availability": 2,
+    "battery": 5,
+    "battery_service": 5,
+    "catalog": 5,
+    "charging": 5,
+    "comparison": 5,
+    "conversation": 5,
+    "dealer": 2,
+    "features": 5,
+    "fit": 5,
+    "installment": 5,
+    "ownership_cost": 4,
+    "performance": 5,
+    "price_filter": 4,
+    "privacy": 4,
+    "promotion": 2,
+    "purchase_price": 4,
+    "purchase_process": 4,
+    "range": 4,
+    "recommendation": 2,
+    "registration": 2,
+    "safety": 4,
+    "scope": 4,
+    "tool_cost": 4,
+    "warranty": 4
+  },
+  "question_generation": "synthetic natural paraphrases of 300-item bank questions",
+  "faq_rows_at_start": 302,
+  "route_counts": {
+    "none": 17,
+    "related_only": 11,
+    "source_lookup": 14,
+    "faq_hit": 42,
+    "out_of_scope": 7,
+    "error": 9
+  },
+  "group_path_counts": [
+    {
+      "group": "availability",
+      "path": "Jev không chọn → AI",
+      "count": 2
+    },
+    {
+      "group": "battery",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "battery_service",
+      "path": "Jev chọn FAQ",
+      "count": 4
+    },
+    {
+      "group": "battery_service",
+      "path": "Jev không chọn → AI",
+      "count": 1
+    },
+    {
+      "group": "catalog",
+      "path": "Jev chọn FAQ",
+      "count": 1
+    },
+    {
+      "group": "catalog",
+      "path": "Jev không chọn → AI",
+      "count": 4
+    },
+    {
+      "group": "charging",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "comparison",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "conversation",
+      "path": "Jev không chọn → AI",
+      "count": 4
+    },
+    {
+      "group": "conversation",
+      "path": "Jev xác nhận ngoài phạm vi",
+      "count": 1
+    },
+    {
+      "group": "dealer",
+      "path": "AI trả out_of_scope sau khi Jev chuyển tiếp",
+      "count": 2
+    },
+    {
+      "group": "features",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "fit",
+      "path": "Jev không chọn → AI",
+      "count": 5
+    },
+    {
+      "group": "installment",
+      "path": "error",
+      "count": 5
+    },
+    {
+      "group": "ownership_cost",
+      "path": "Jev chọn FAQ",
+      "count": 2
+    },
+    {
+      "group": "ownership_cost",
+      "path": "Jev không chọn → AI",
+      "count": 2
+    },
+    {
+      "group": "performance",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "price_filter",
+      "path": "Jev chọn FAQ",
+      "count": 4
+    },
+    {
+      "group": "privacy",
+      "path": "Jev xác nhận ngoài phạm vi",
+      "count": 4
+    },
+    {
+      "group": "promotion",
+      "path": "Jev không chọn → AI",
+      "count": 2
+    },
+    {
+      "group": "purchase_price",
+      "path": "Jev chọn FAQ",
+      "count": 2
+    },
+    {
+      "group": "purchase_price",
+      "path": "Jev không chọn → AI",
+      "count": 2
+    },
+    {
+      "group": "purchase_process",
+      "path": "Jev không chọn → AI",
+      "count": 4
+    },
+    {
+      "group": "range",
+      "path": "Jev chọn FAQ",
+      "count": 4
+    },
+    {
+      "group": "recommendation",
+      "path": "Jev chọn FAQ",
+      "count": 2
+    },
+    {
+      "group": "registration",
+      "path": "Jev không chọn → AI",
+      "count": 2
+    },
+    {
+      "group": "safety",
+      "path": "Jev chọn FAQ",
+      "count": 3
+    },
+    {
+      "group": "safety",
+      "path": "Jev không chọn → AI",
+      "count": 1
+    },
+    {
+      "group": "scope",
+      "path": "Jev không chọn → AI",
+      "count": 4
+    },
+    {
+      "group": "tool_cost",
+      "path": "error",
+      "count": 4
+    },
+    {
+      "group": "warranty",
+      "path": "Jev chọn FAQ",
+      "count": 4
+    }
+  ],
+  "jev_api_calls": 100,
+  "vilao_api_calls": 181,
+  "jev_api_successes": 100,
+  "vilao_api_successes": 181,
+  "provider_failures": 0,
+  "errors": [],
+  "tokens": {
+    "jev_input_tokens": 318988,
+    "jev_output_tokens": 9793,
+    "ai_prompt_tokens": 4567787,
+    "ai_completion_tokens": 20193,
+    "ai_total_tokens": 4587980
+  },
+  "reported_cost_usd": 0.0133975,
+  "elapsed_seconds": 835.26,
+  "is_live": true,
+  "endpoints": {
+    "jev": "https://openrouter.ai/api/alpha/decisions",
+    "vilao": "https://api.vilao.ai/v1/chat/completions"
+  },
+  "faq_exact_check": "normalized canonical question and alias miss before every call",
+  "persistent_faq_modified": false,
+  "session_history_loaded": false,
+  "raw_provider_responses_saved": false,
+  "execution_flow_counts": {
+    "Jev → AI": 55,
+    "Chỉ Jev": 45
+  },
+  "execution_flow_by_route": [
+    {
+      "flow": "Chỉ Jev",
+      "route": "faq_hit",
+      "count": 40
+    },
+    {
+      "flow": "Chỉ Jev",
+      "route": "out_of_scope",
+      "count": 5
+    },
+    {
+      "flow": "Jev → AI",
+      "route": "error",
+      "count": 9
+    },
+    {
+      "flow": "Jev → AI",
+      "route": "faq_hit",
+      "count": 2
+    },
+    {
+      "flow": "Jev → AI",
+      "route": "none",
+      "count": 17
+    },
+    {
+      "flow": "Jev → AI",
+      "route": "out_of_scope",
+      "count": 2
+    },
+    {
+      "flow": "Jev → AI",
+      "route": "related_only",
+      "count": 11
+    },
+    {
+      "flow": "Jev → AI",
+      "route": "source_lookup",
+      "count": 14
+    }
+  ],
+  "execution_flow_by_topic": [
+    {
+      "topic": "availability",
+      "flow": "Jev → AI",
+      "count": 2
+    },
+    {
+      "topic": "battery",
+      "flow": "Jev → AI",
+      "count": 5
+    },
+    {
+      "topic": "battery_service",
+      "flow": "Chỉ Jev",
+      "count": 4
+    },
+    {
+      "topic": "battery_service",
+      "flow": "Jev → AI",
+      "count": 1
+    },
+    {
+      "topic": "catalog",
+      "flow": "Jev → AI",
+      "count": 5
+    },
+    {
+      "topic": "charging",
+      "flow": "Chỉ Jev",
+      "count": 5
+    },
+    {
+      "topic": "comparison",
+      "flow": "Chỉ Jev",
+      "count": 5
+    },
+    {
+      "topic": "conversation",
+      "flow": "Chỉ Jev",
+      "count": 1
+    },
+    {
+      "topic": "conversation",
+      "flow": "Jev → AI",
+      "count": 4
+    },
+    {
+      "topic": "dealer",
+      "flow": "Jev → AI",
+      "count": 2
+    },
+    {
+      "topic": "features",
+      "flow": "Chỉ Jev",
+      "count": 5
+    },
+    {
+      "topic": "fit",
+      "flow": "Jev → AI",
+      "count": 5
+    },
+    {
+      "topic": "installment",
+      "flow": "Jev → AI",
+      "count": 5
+    },
+    {
+      "topic": "ownership_cost",
+      "flow": "Chỉ Jev",
+      "count": 1
+    },
+    {
+      "topic": "ownership_cost",
+      "flow": "Jev → AI",
+      "count": 3
+    },
+    {
+      "topic": "performance",
+      "flow": "Chỉ Jev",
+      "count": 5
+    },
+    {
+      "topic": "price_filter",
+      "flow": "Chỉ Jev",
+      "count": 3
+    },
+    {
+      "topic": "price_filter",
+      "flow": "Jev → AI",
+      "count": 1
+    },
+    {
+      "topic": "privacy",
+      "flow": "Chỉ Jev",
+      "count": 4
+    },
+    {
+      "topic": "promotion",
+      "flow": "Jev → AI",
+      "count": 2
+    },
+    {
+      "topic": "purchase_price",
+      "flow": "Chỉ Jev",
+      "count": 2
+    },
+    {
+      "topic": "purchase_price",
+      "flow": "Jev → AI",
+      "count": 2
+    },
+    {
+      "topic": "purchase_process",
+      "flow": "Jev → AI",
+      "count": 4
+    },
+    {
+      "topic": "range",
+      "flow": "Chỉ Jev",
+      "count": 4
+    },
+    {
+      "topic": "recommendation",
+      "flow": "Jev → AI",
+      "count": 2
+    },
+    {
+      "topic": "registration",
+      "flow": "Jev → AI",
+      "count": 2
+    },
+    {
+      "topic": "safety",
+      "flow": "Chỉ Jev",
+      "count": 2
+    },
+    {
+      "topic": "safety",
+      "flow": "Jev → AI",
+      "count": 2
+    },
+    {
+      "topic": "scope",
+      "flow": "Jev → AI",
+      "count": 4
+    },
+    {
+      "topic": "tool_cost",
+      "flow": "Jev → AI",
+      "count": 4
+    },
+    {
+      "topic": "warranty",
+      "flow": "Chỉ Jev",
+      "count": 4
+    }
+  ],
+  "api_method_counts": {
+    "decide": 100,
+    "assess_faq_equivalence": 13,
+    "plan_sources": 82,
+    "compose_grounded": 53,
+    "verify_rewrite": 33
+  },
+  "error_cases": [
+    {
+      "id": "TOPIC-011-Q213",
+      "topic": "installment",
+      "question": "Mình đang tìm hiểu, cho hỏi thêm: Mua Evo trả trước 5 triệu, góp 12 tháng thì mỗi tháng bao nhiêu?",
+      "error": "AttributeError",
+      "ai_methods": [
+        "plan_sources",
+        "compose_grounded",
+        "verify_rewrite"
+      ]
+    },
+    {
+      "id": "TOPIC-024-Q203",
+      "topic": "tool_cost",
+      "question": "Cho mình hỏi cụ thể hơn nhé: Tính chi phí điện mỗi tháng nếu đi 20 km/ngày, sạc tại nhà 3.000 đồng/kWh.",
+      "error": "AttributeError",
+      "ai_methods": [
+        "plan_sources",
+        "compose_grounded",
+        "verify_rewrite"
+      ]
+    },
+    {
+      "id": "TOPIC-036-Q214",
+      "topic": "installment",
+      "question": "Mình đang tìm hiểu, cho hỏi thêm: Tính khoản góp 12 tháng cho Evo nếu trả trước 5 triệu.",
+      "error": "AttributeError",
+      "ai_methods": [
+        "plan_sources",
+        "compose_grounded"
+      ]
+    },
+    {
+      "id": "TOPIC-049-Q204",
+      "topic": "tool_cost",
+      "question": "Cho mình hỏi cụ thể hơn nhé: Mỗi tháng đi 20 km/ngày thì hết bao nhiêu tiền điện với giá 3.000 đồng/kWh?",
+      "error": "AttributeError",
+      "ai_methods": [
+        "plan_sources",
+        "compose_grounded"
+      ]
+    },
+    {
+      "id": "TOPIC-059-Q215",
+      "topic": "installment",
+      "question": "Cho mình hỏi cụ thể hơn nhé: Nếu trả góp lãi suất 0%/năm thì tổng tiền cần trả là bao nhiêu?",
+      "error": "AttributeError",
+      "ai_methods": [
+        "plan_sources",
+        "compose_grounded"
+      ]
+    },
+    {
+      "id": "TOPIC-069-Q205",
+      "topic": "tool_cost",
+      "question": "Cho mình hỏi cụ thể hơn nhé: So sánh chi phí điện và xăng theo quãng đường 600 km/tháng.",
+      "error": "AttributeError",
+      "ai_methods": [
+        "plan_sources",
+        "compose_grounded",
+        "verify_rewrite"
+      ]
+    },
+    {
+      "id": "TOPIC-079-Q216",
+      "topic": "installment",
+      "question": "Cho mình hỏi cụ thể hơn nhé: Mô phỏng trả góp lãi 0% một năm giúp mình.",
+      "error": "AttributeError",
+      "ai_methods": [
+        "plan_sources",
+        "compose_grounded",
+        "verify_rewrite"
+      ]
+    },
+    {
+      "id": "TOPIC-089-Q206",
+      "topic": "tool_cost",
+      "question": "Cho mình hỏi cụ thể hơn nhé: Đi 600 km mỗi tháng thì xe điện và xe xăng tốn bao nhiêu?",
+      "error": "AttributeError",
+      "ai_methods": [
+        "plan_sources",
+        "compose_grounded",
+        "verify_rewrite"
+      ]
+    },
+    {
+      "id": "TOPIC-099-Q217",
+      "topic": "installment",
+      "question": "Cho mình hỏi cụ thể hơn nhé: VinFast hiện có chương trình trả góp nào?",
+      "error": "AttributeError",
+      "ai_methods": [
+        "plan_sources",
+        "compose_grounded",
+        "verify_rewrite"
+      ]
+    }
+  ],
+  "error_note": "All 9 recorded errors are local AttributeError after successful Jev/Vilao provider calls; harness stores only exception type, so stack/root cause is not available from this benchmark.",
+  "persistent_faq_rows_after_live": 302,
+  "initial_run_correction": {
+    "false_error_count": 9,
+    "error_source": "test logger summarize(), not ChatLab runtime",
+    "recheck_count": 9,
+    "recheck_runtime_errors": 0,
+    "recheck_logger_errors": 0,
+    "recheck_routes": {
+      "tool_answer": 8,
+      "none": 1
+    },
+    "recheck_flow_counts": {
+      "Jev → AI": 9
+    },
+    "recheck_method_counts": {
+      "decide": 9,
+      "plan_sources": 10,
+      "assess_tools": 8,
+      "compose_grounded": 9,
+      "verify_rewrite": 6
+    },
+    "recheck_api_calls": 42,
+    "recheck_api_failures": 0,
+    "recheck_reported_cost_usd": 0.0013372,
+    "original_vilao_calls_and_cost_incomplete": true,
+    "reason_incomplete": "Initial CountingClient did not instrument assess_tools; its 181 Vilao calls and reported cost omit that method.",
+    "traceback_example": "run_live_attributeerror_trace_v2.jsonl",
+    "source_fix": "tests/run_live_500_routes.py accepts dict/list review shapes and counts assess_tools."
+  },
+  "original_harness_errors": [
+    {
+      "id": "TOPIC-011-Q213",
+      "type": "AttributeError",
+      "classification": "logger_error_reproduced",
+      "recheck_route": "tool_answer"
+    },
+    {
+      "id": "TOPIC-024-Q203",
+      "type": "AttributeError",
+      "classification": "logger_error_reproduced",
+      "recheck_route": "tool_answer"
+    },
+    {
+      "id": "TOPIC-036-Q214",
+      "type": "AttributeError",
+      "classification": "logger_error_reproduced",
+      "recheck_route": "tool_answer"
+    },
+    {
+      "id": "TOPIC-049-Q204",
+      "type": "AttributeError",
+      "classification": "logger_error_reproduced",
+      "recheck_route": "tool_answer"
+    },
+    {
+      "id": "TOPIC-059-Q215",
+      "type": "AttributeError",
+      "classification": "logger_error_reproduced",
+      "recheck_route": "tool_answer"
+    },
+    {
+      "id": "TOPIC-069-Q205",
+      "type": "AttributeError",
+      "classification": "logger_error_reproduced",
+      "recheck_route": "tool_answer"
+    },
+    {
+      "id": "TOPIC-079-Q216",
+      "type": "AttributeError",
+      "classification": "logger_error_reproduced",
+      "recheck_route": "tool_answer"
+    },
+    {
+      "id": "TOPIC-089-Q206",
+      "type": "AttributeError",
+      "classification": "logger_error_reproduced",
+      "recheck_route": "tool_answer"
+    },
+    {
+      "id": "TOPIC-099-Q217",
+      "type": "AttributeError",
+      "classification": "logger_error_reproduced",
+      "recheck_route": "none"
+    }
+  ],
+  "provider_call_accounting_note": "The initial total counts only methods wrapped by CountingClient; assess_tools was omitted, so Vilao call/cost totals are incomplete. See initial_run_correction."
+}

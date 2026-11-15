@@ -1,0 +1,211 @@
+{
+  "schema_version": "4.0.0",
+  "sources": [
+    {
+      "source_id": "raw_docx_vinfast_ai_2026_10_03",
+      "source_type": "official_ai_secondary",
+      "title": "Super data VinFast motorbike raw AI consultation archive",
+      "url": null,
+      "raw_document": "sources/super_data_vinfast_motorbike.docx",
+      "captured_at": "2026-10-03",
+      "note": "Raw evidence archive; not a runtime knowledge base."
+    },
+    {
+      "source_id": "project_clarifications_2026_10_03",
+      "source_type": "official_ai_secondary",
+      "title": "Project canonical corrections supplied 2026-10-03",
+      "url": null,
+      "raw_document": null,
+      "captured_at": "2026-10-03",
+      "note": "Latest project decisions override stale statements in the raw archive."
+    },
+    {
+      "source_id": "vinfast_warranty_lfp_2025_08_15",
+      "source_type": "official_primary",
+      "title": "Sổ bảo hành xe máy điện pin LFP từ 15-08-2025",
+      "url": "https://static-cms-prod.vinfastauto.com/sbh-xmd-lfp-6-nam-tu-15-8-2025_0.pdf",
+      "captured_at": "2026-10-03"
+    },
+    {
+      "source_id": "vinfast_battery_service",
+      "source_type": "official_primary",
+      "title": "Dịch vụ pin xe máy điện VinFast",
+      "url": "https://vinfastauto.com/vn_vi/dich-vu-pin-xe-may-dien",
+      "captured_at": "2026-10-03"
+    },
+    {
+      "source_id": "vinfast_motorbike_maintenance",
+      "source_type": "official_primary",
+      "title": "Dịch vụ bảo dưỡng xe máy điện VinFast",
+      "url": "https://vinfastauto.com/vn_vi/dich-vu-bao-duong-xe-may",
+      "captured_at": "2026-10-03"
+    },
+    {
+      "source_id": "vinfast_product_amio_s2",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-amio-s2",
+      "url": "https://vinfastauto.com/xe-may-dien-vinfast-amio-S2",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_product_zgoo",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-zgoo",
+      "url": "https://vinfastauto.com/xe-may-dien-zgoo",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_product_feliz_2025",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+      "url": "https://vinfastauto.com/xe-may-dien-feliz",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_product_viper",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-viper",
+      "url": "https://vinfastauto.com/xe-may-dien-vinfast-viper",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_product_kyo",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-kyo",
+      "url": "https://vinfastauto.com/xe-may-dien-vinfast-kyo",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_product_evo",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-evo",
+      "url": "https://vinfastauto.com/xe-may-dien-evo",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_product_kinet",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-kinet",
+      "url": "https://vinfastauto.com/xe-may-dien-vinfast-kinet",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_product_flazz_max",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-flazz-max",
+      "url": "https://vinfastauto.com/xe-may-dien-vinfast-flazz-max",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_product_feliz_ii",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+      "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_product_evo_grand_limited",
+      "source_type": "official_primary",
+      "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+      "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+      "captured_at": "2026-10-03",
+      "note": "Registry link. Field-level facts remain secondary unless the exact claim is traceable to the page."
+    },
+    {
+      "source_id": "vinfast_faq_evo_lite_neo",
+      "source_type": "official_primary",
+      "title": "VinFast Evo Lite Neo FAQ: 3-year vehicle, 1-year lead-acid battery warranty",
+      "url": "https://vinfastauto.com/vn_vi/cau-hoi-thuong-gap/cau-hoi-xe-may-dien/san-pham/evo-lite-neo",
+      "captured_at": "2026-10-09"
+    },
+    {
+      "source_id": "vinfast_catalog_2026_10_09",
+      "source_type": "official_primary",
+      "title": "VinFast xe máy điện - current model and listing prices",
+      "url": "https://vinfastauto.com/vn_vi/e-scooter",
+      "captured_at": "2026-10-09",
+      "note": "Price listings are snapshots and can change; point-in-time 2026-10-09."
+    },
+    {
+      "source_id": "vinfast_product_vero_x",
+      "source_type": "official_primary",
+      "title": "VinFast Vero X official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+      "captured_at": "2026-10-09",
+      "note": "Technical values on product page verified 2026-10-09; secondary/unknown fields labelled in provenance."
+    },
+    {
+      "source_id": "vinfast_product_evo_grand_premia",
+      "source_type": "official_primary",
+      "title": "VinFast Evo Grand Premia official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+      "captured_at": "2026-10-09",
+      "note": "Technical values on product page verified 2026-10-09; secondary/unknown fields labelled in provenance."
+    },
+    {
+      "source_id": "vinfast_product_evo_grand",
+      "source_type": "official_primary",
+      "title": "VinFast Evo Grand official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand",
+      "captured_at": "2026-10-09",
+      "note": "Technical values on product page verified 2026-10-09; secondary/unknown fields labelled in provenance."
+    },
+    {
+      "source_id": "vinfast_product_amio",
+      "source_type": "official_primary",
+      "title": "VinFast Amio official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+      "captured_at": "2026-10-09",
+      "note": "Technical values on product page verified 2026-10-09; secondary/unknown fields labelled in provenance."
+    },
+    {
+      "source_id": "vinfast_product_amio_s",
+      "source_type": "official_primary",
+      "title": "VinFast Amio S official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+      "captured_at": "2026-10-09",
+      "note": "Technical values on product page verified 2026-10-09; secondary/unknown fields labelled in provenance."
+    },
+    {
+      "source_id": "vinfast_product_flazz",
+      "source_type": "official_primary",
+      "title": "VinFast Flazz official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-flazz",
+      "captured_at": "2026-10-09",
+      "note": "Technical values on product page verified 2026-10-09; secondary/unknown fields labelled in provenance."
+    },
+    {
+      "source_id": "vinfast_product_evo_lite",
+      "source_type": "official_primary",
+      "title": "VinFast Evo Lite official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite",
+      "captured_at": "2026-10-09",
+      "note": "Technical values on product page verified 2026-10-09; secondary/unknown fields labelled in provenance."
+    },
+    {
+      "source_id": "vinfast_product_evo_grand_lite",
+      "source_type": "official_primary",
+      "title": "VinFast Evo Grand Lite official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite",
+      "captured_at": "2026-10-09",
+      "note": "Technical values on product page verified 2026-10-09; secondary/unknown fields labelled in provenance."
+    },
+    {
+      "source_id": "vinfast_product_evo_lite_neo",
+      "source_type": "official_primary",
+      "title": "VinFast Evo Lite Neo official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo",
+      "captured_at": "2026-10-09",
+      "note": "Technical values on product page verified 2026-10-09; secondary/unknown fields labelled in provenance."
+    }
+  ]
+}

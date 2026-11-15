@@ -1,0 +1,20 @@
+{
+  "targeted": {
+    "tests": 94,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  },
+  "unit": {
+    "tests": 442,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  },
+  "acceptance": {
+    "tests": 62,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  }
+}

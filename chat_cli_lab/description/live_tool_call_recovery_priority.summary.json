@@ -1,0 +1,110 @@
+{
+  "date_utc": "2026-10-11T18:24:22.973784+00:00",
+  "is_live": true,
+  "kind": "two still-missed prior tool questions after targeted planner examples",
+  "count": 2,
+  "route_counts": {
+    "tool_answer": 1,
+    "none": 1
+  },
+  "tool_requests": 1,
+  "tool_request_names": {
+    "calculate_operating_cost": 1
+  },
+  "tool_results": 1,
+  "tool_status_counts": {
+    "needs_info": 1
+  },
+  "api_method_counts": {
+    "decide": 2,
+    "plan_sources": 2,
+    "compose_grounded": 2,
+    "verify_rewrite": 1
+  },
+  "jev_calls": 2,
+  "vilao_calls": 5,
+  "faq_exact_absent_for_all": true,
+  "persistent_faq_modified": false,
+  "session_history_loaded": false,
+  "raw_provider_responses_saved": false,
+  "rows": [
+    {
+      "id": "TOOL-015",
+      "question": "Tính tiền điện cho Viper nếu mỗi ngày đi 42 km, dùng giá điện 3.000 đồng/kWh.",
+      "route": "tool_answer",
+      "jev": "related",
+      "jev_confidence": 0.7,
+      "router_reason": "ai_source_selection",
+      "source_status": "none",
+      "source_error": null,
+      "tool_requests": [
+        {
+          "tool_name": "calculate_operating_cost",
+          "argument_fields": [
+            "electricity_price_vnd_per_kwh",
+            "vehicle_id"
+          ],
+          "unresolved_mentions": []
+        }
+      ],
+      "tool_results": [
+        {
+          "tool_name": "calculate_operating_cost",
+          "status": "needs_info",
+          "missing": [
+            "charging_mode",
+            "configuration_id",
+            "daily_distance_km",
+            "days_per_month",
+            "gas_consumption_l_per_100km",
+            "gasoline_price_vnd_per_liter",
+            "verified_energy_profile"
+          ],
+          "output_fields": [],
+          "outputs": {}
+        }
+      ],
+      "api_methods": [
+        "decide",
+        "plan_sources",
+        "compose_grounded",
+        "verify_rewrite"
+      ],
+      "jev_calls": 1,
+      "vilao_calls": 3,
+      "writer": {
+        "called": true,
+        "applied": true,
+        "acceptance": "validated"
+      },
+      "answer_preview": "Giá mua Viper gồm pin là 40,600,000 VNĐ. [1]\nTầm hoạt động công bố của Viper là 78 km với cấu hình 1 pin; đây không phải cam kết về quãng đường thực tế. [2]\nPhạm vi tính toán là chi phí năng lượng mỗi tháng, chưa bao gồm thuê/đổi pin hoặc t",
+      "elapsed_seconds": 14.39
+    },
+    {
+      "id": "TOOL-025",
+      "question": "Nếu đi 20 km một ngày, sạc ở nhà, chi phí năng lượng trong 6 tháng là bao nhiêu?",
+      "route": "none",
+      "jev": "related",
+      "jev_confidence": 0.72,
+      "router_reason": "ai_source_selection",
+      "source_status": "none",
+      "source_error": null,
+      "tool_requests": [],
+      "tool_results": [],
+      "api_methods": [
+        "decide",
+        "plan_sources",
+        "compose_grounded"
+      ],
+      "jev_calls": 1,
+      "vilao_calls": 2,
+      "writer": {
+        "called": true,
+        "applied": false,
+        "acceptance": "rejected"
+      },
+      "answer_preview": "Dữ liệu hiện có chưa đủ để trả lời câu hỏi này.",
+      "elapsed_seconds": 6.44
+    }
+  ]
+}

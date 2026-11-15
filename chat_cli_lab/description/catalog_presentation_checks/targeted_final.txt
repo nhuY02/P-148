@@ -1,0 +1,17 @@
+test_allowed_writer_lead_in_does_not_hide_preview_sources (test_catalog_presentation.CatalogPresentationTests.test_allowed_writer_lead_in_does_not_hide_preview_sources) ... ok
+test_cli_preview_trace_does_not_repeat_entire_writer_list (test_catalog_presentation.CatalogPresentationTests.test_cli_preview_trace_does_not_repeat_entire_writer_list) ... ok
+test_dont_need_complete_list_stays_short (test_catalog_presentation.CatalogPresentationTests.test_dont_need_complete_list_stays_short) ... ok
+test_filtered_list_keeps_every_match (test_catalog_presentation.CatalogPresentationTests.test_filtered_list_keeps_every_match) ... ok
+test_full_followup_after_preview (test_catalog_presentation.CatalogPresentationTests.test_full_followup_after_preview) ... ok
+test_full_list_is_explicit_and_complete (test_catalog_presentation.CatalogPresentationTests.test_full_list_is_explicit_and_complete) ... ok
+test_general_question_has_bounded_preview_and_full_evidence (test_catalog_presentation.CatalogPresentationTests.test_general_question_has_bounded_preview_and_full_evidence) ... ok
+test_multiple_questions_are_not_silently_shortened (test_catalog_presentation.CatalogPresentationTests.test_multiple_questions_are_not_silently_shortened) ... ok
+test_negated_full_list_stays_short (test_catalog_presentation.CatalogPresentationTests.test_negated_full_list_stays_short) ... ok
+test_session_json_keeps_full_output_for_inspection (test_catalog_presentation.CatalogPresentationTests.test_session_json_keeps_full_output_for_inspection) ... ok
+test_single_model_info_not_replaced_by_catalog_preview (test_catalog_presentation.CatalogPresentationTests.test_single_model_info_not_replaced_by_catalog_preview) ... ok
+test_small_named_list_is_not_abbreviated (test_catalog_presentation.CatalogPresentationTests.test_small_named_list_is_not_abbreviated) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.088s
+
+OK

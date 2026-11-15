@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "validated_at": "2026-10-04",
+  "counts": {
+    "vehicles": 10,
+    "configurations": 17,
+    "policies": 4,
+    "rag_documents": 83,
+    "rag_chunks": 171,
+    "unknown_or_null_values_preserved": 2423,
+    "resolved_conflicts": 7
+  },
+  "errors": [],
+  "warnings": []
+}

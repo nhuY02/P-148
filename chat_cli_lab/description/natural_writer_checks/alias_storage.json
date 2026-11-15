@@ -1,0 +1,25 @@
+{
+  "kind": "controlled disposable storage benchmark; generated alias strings, not semantic model evaluation",
+  "insert_attempts": 100,
+  "limit": 32,
+  "before": {
+    "db_bytes": 32768,
+    "json_bytes": 6530
+  },
+  "after": {
+    "db_bytes": 73728,
+    "json_bytes": 40609
+  },
+  "faq_count": 1,
+  "alias_count": 32,
+  "answer_unchanged": true,
+  "alias_columns": [
+    "question",
+    "canonical_key",
+    "scope_json",
+    "payload_hash",
+    "created_at",
+    "last_asked_at",
+    "hit_count"
+  ]
+}

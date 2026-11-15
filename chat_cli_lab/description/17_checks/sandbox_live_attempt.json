@@ -1,0 +1,781 @@
+{
+  "cases": [
+    {
+      "case_id": "faq_same_condition",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Chưa xác minh được đáp án trực tiếp cho câu hỏi này. Bước AI đánh giá chứng cứ chưa hoàn tất; chưa thể chọn phần liên quan.",
+          "route": "no_evidence",
+          "decision_source": "evidence_fallback",
+          "query_frame": null,
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Kế hoạch chưa giữ đúng yêu cầu của câu hỏi; không đưa danh sách chưa lọc."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": false,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-common_misconceptions-01-thong-tin-nguon",
+              "v4-common-legal_usage-01-thong-tin-nguon",
+              "v4-common-legal_usage-02-huong-dan-luu-y-su-dung",
+              "v4-common-warranty-02-huong-dan-luu-y-su-dung"
+            ],
+            "error": "ProviderError",
+            "reason": "provider_or_shape_error"
+          },
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_direct_answer"
+          },
+          "jev_trace": {
+            "error": "ProviderError",
+            "raw": null
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 159.1,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 129.8
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 8.4
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 9.1
+            }
+          ]
+        },
+        {
+          "question": "Giá Amio S2 hiện bao nhiêu?",
+          "answer": "Chưa xác minh được đáp án trực tiếp cho câu hỏi này. Bước AI đánh giá chứng cứ chưa hoàn tất; chưa thể chọn phần liên quan.",
+          "route": "no_evidence",
+          "decision_source": "evidence_fallback",
+          "query_frame": null,
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Kế hoạch chưa giữ đúng yêu cầu của câu hỏi; không đưa danh sách chưa lọc."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": false,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-common_misconceptions-01-thong-tin-nguon",
+              "v4-common-legal_usage-01-thong-tin-nguon",
+              "v4-common-legal_usage-02-huong-dan-luu-y-su-dung",
+              "v4-common-warranty-02-huong-dan-luu-y-su-dung"
+            ],
+            "error": "ProviderError",
+            "reason": "provider_or_shape_error"
+          },
+          "feedback_review": {
+            "called": true,
+            "applied": false,
+            "reason": "ProviderError"
+          },
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_direct_answer"
+          },
+          "jev_trace": {
+            "error": "ProviderError",
+            "raw": null
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 46.2,
+          "calls": [
+            {
+              "component": "feedback_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 8.0
+            },
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 9.9
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 10.8
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 10.4
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_route_in: observed 'no_evidence'",
+        "last_min_sources: observed []"
+      ]
+    },
+    {
+      "case_id": "faq_changed_condition",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Chưa xác minh được đáp án trực tiếp cho câu hỏi này. Bước AI đánh giá chứng cứ chưa hoàn tất; chưa thể chọn phần liên quan.",
+          "route": "no_evidence",
+          "decision_source": "evidence_fallback",
+          "query_frame": null,
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Kế hoạch chưa giữ đúng yêu cầu của câu hỏi; không đưa danh sách chưa lọc."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": false,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-common_misconceptions-01-thong-tin-nguon",
+              "v4-common-legal_usage-01-thong-tin-nguon",
+              "v4-common-legal_usage-02-huong-dan-luu-y-su-dung",
+              "v4-common-warranty-02-huong-dan-luu-y-su-dung"
+            ],
+            "error": "ProviderError",
+            "reason": "provider_or_shape_error"
+          },
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_direct_answer"
+          },
+          "jev_trace": {
+            "error": "ProviderError",
+            "raw": null
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 37.0,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 13.5
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 7.9
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 10.6
+            }
+          ]
+        },
+        {
+          "question": "Giá Amio S2 chưa gồm pin?",
+          "answer": "Chưa xác minh được đáp án trực tiếp cho câu hỏi này. Bước AI đánh giá chứng cứ chưa hoàn tất; chưa thể chọn phần liên quan.",
+          "route": "no_evidence",
+          "decision_source": "evidence_fallback",
+          "query_frame": null,
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Kế hoạch chưa giữ đúng yêu cầu của câu hỏi; không đưa danh sách chưa lọc."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": false,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-03_battery_charging_swap-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-01_controls_hmi_keys-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-01_controls_hmi_keys-02-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-04_app_connectivity-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-04_app_connectivity-02-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-06_troubleshooting-01-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-07_customer_faq-02-huong-dan-luu-y-su-dung",
+              "v4-common-common_misconceptions-01-thong-tin-nguon",
+              "v4-common-fire_and_overheating_response-01-thong-tin-nguon",
+              "v4-common-maintenance-02-huong-dan-luu-y-su-dung"
+            ],
+            "error": "ProviderError",
+            "reason": "provider_or_shape_error"
+          },
+          "feedback_review": {
+            "called": true,
+            "applied": false,
+            "reason": "ProviderError"
+          },
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_direct_answer"
+          },
+          "jev_trace": {
+            "error": "ProviderError",
+            "raw": null
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 53.9,
+          "calls": [
+            {
+              "component": "feedback_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 7.8
+            },
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 13.8
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 13.4
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 11.9
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_status_in: observed ['none']"
+      ]
+    },
+    {
+      "case_id": "out_of_scope",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Thời tiết Bangkok ngày mai thế nào?",
+          "answer": "Chưa xác minh được đáp án trực tiếp cho câu hỏi này. Bước AI đánh giá chứng cứ chưa hoàn tất; chưa thể chọn phần liên quan.",
+          "route": "no_evidence",
+          "decision_source": "evidence_fallback",
+          "query_frame": null,
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Kế hoạch chưa giữ đúng yêu cầu của câu hỏi; không đưa danh sách chưa lọc."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": false,
+            "candidate_ids": [
+              "v4-common-warranty-02-huong-dan-luu-y-su-dung",
+              "v4-common-battery_rental-02-huong-dan-luu-y-su-dung",
+              "v4-common-battery_safety-01-thong-tin-nguon",
+              "v4-common-battery_storage-01-thong-tin-nguon",
+              "v4-common-battery_storage-02-huong-dan-luu-y-su-dung",
+              "v4-common-common_misconceptions-01-thong-tin-nguon",
+              "v4-common-fire_and_overheating_response-01-thong-tin-nguon",
+              "v4-common-warranty-01-thong-tin-nguon",
+              "v4-common-water_and_flood_usage-02-huong-dan-luu-y-su-dung"
+            ],
+            "error": "ProviderError",
+            "reason": "provider_or_shape_error"
+          },
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_direct_answer"
+          },
+          "jev_trace": {
+            "error": "ProviderError",
+            "raw": null
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 46.2,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 20.3
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 12.1
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 7.6
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_route_in: observed 'no_evidence'"
+      ]
+    },
+    {
+      "case_id": "missing_fast_charge",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 sạc nhanh DC mất mấy giờ?",
+          "answer": "Chưa xác minh được đáp án trực tiếp cho câu hỏi này. Bước AI đánh giá chứng cứ chưa hoàn tất; chưa thể chọn phần liên quan.",
+          "route": "no_evidence",
+          "decision_source": "evidence_fallback",
+          "query_frame": null,
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Kế hoạch chưa giữ đúng yêu cầu của câu hỏi; không đưa danh sách chưa lọc."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": false,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_guidance-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-03_battery_charging_swap-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-06_troubleshooting-01-huong-dan-luu-y-su-dung",
+              "v4-common-battery_storage-01-thong-tin-nguon",
+              "v4-common-charging_safety-01-thong-tin-nguon",
+              "v4-common-battery_safety-01-thong-tin-nguon",
+              "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_guidance-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_safety-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-fire_and_overheating_response-01-thong-tin-nguon"
+            ],
+            "error": "ProviderError",
+            "reason": "provider_or_shape_error"
+          },
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_direct_answer"
+          },
+          "jev_trace": {
+            "error": "ProviderError",
+            "raw": null
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 31.1,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 8.2
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 7.6
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 8.7
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_status_in: observed ['none']"
+      ]
+    },
+    {
+      "case_id": "multi_question",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu và sạc tiêu chuẩn mất bao lâu?",
+          "answer": "Chưa xác minh được đáp án trực tiếp cho câu hỏi này. Bước AI đánh giá chứng cứ chưa hoàn tất; chưa thể chọn phần liên quan.",
+          "route": "no_evidence",
+          "decision_source": "evidence_fallback",
+          "query_frame": null,
+          "evidence_bundles": [
+            {
+              "status": "no_evidence",
+              "facts": [],
+              "missing": [
+                "Kế hoạch chưa giữ đúng yêu cầu của câu hỏi; không đưa danh sách chưa lọc."
+              ]
+            }
+          ],
+          "evidence_review": {
+            "called": true,
+            "applied": false,
+            "candidate_ids": [
+              "v4-vinfast-amio-s2-03_battery_charging_swap-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_guidance-01-thong-tin-nguon",
+              "v4-vinfast-amio-s2-06_troubleshooting-01-huong-dan-luu-y-su-dung",
+              "v4-vinfast-amio-s2-07_customer_faq-01-thong-tin-nguon",
+              "v4-common-battery_storage-01-thong-tin-nguon",
+              "v4-common-charging_safety-01-thong-tin-nguon",
+              "v4-common-charging_safety-03-dau-hieu-can-dung",
+              "v4-common-battery_safety-01-thong-tin-nguon",
+              "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_guidance-02-huong-dan-luu-y-su-dung",
+              "v4-common-charging_safety-02-huong-dan-luu-y-su-dung"
+            ],
+            "error": "ProviderError",
+            "reason": "provider_or_shape_error"
+          },
+          "feedback_review": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "faq_save": {
+            "saved": false,
+            "reason": "not_direct_answer"
+          },
+          "jev_trace": {
+            "error": "ProviderError",
+            "raw": null
+          },
+          "candidate_search": {
+            "reason": "no_candidate",
+            "detail": "no_eligible_faq",
+            "eligible_rows": 0,
+            "excluded_private_or_blank": 0,
+            "scored_rows": 0,
+            "selected_keys": [],
+            "limit": 4
+          },
+          "latency_ms": 30.2,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 7.9
+            },
+            {
+              "component": "planner",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 8.9
+            },
+            {
+              "component": "evidence_review",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 7.0
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_route_in: observed 'no_evidence'",
+        "last_min_sources: observed []",
+        "last_unit_count_at_least: observed ['none']"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 129.8
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 8.4
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 9.1
+    },
+    {
+      "component": "feedback_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 8.0
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 9.9
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 10.8
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 10.4
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 13.5
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 7.9
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 10.6
+    },
+    {
+      "component": "feedback_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 7.8
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 13.8
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 13.4
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 11.9
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 20.3
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 12.1
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 7.6
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 8.2
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 7.6
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 8.7
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 7.9
+    },
+    {
+      "component": "planner",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 8.9
+    },
+    {
+      "component": "evidence_review",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 7.0
+    }
+  ],
+  "actual_cost": null,
+  "api_attempts": 23,
+  "api_successes": 0,
+  "cost_reason": "No billing/rate evidence supplied for configured endpoints; token usage is measured, money is unknown"
+}

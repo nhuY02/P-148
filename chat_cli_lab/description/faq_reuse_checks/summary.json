@@ -1,0 +1,23 @@
+{
+  "targeted_final": {
+    "tests": 41,
+    "failures": 0,
+    "errors": 0,
+    "success": true,
+    "kind": "controlled/offline; no API"
+  },
+  "tests_final": {
+    "tests": 389,
+    "failures": 0,
+    "errors": 0,
+    "success": true,
+    "kind": "controlled/offline; no API"
+  },
+  "acceptance_final": {
+    "tests": 62,
+    "failures": 0,
+    "errors": 0,
+    "success": true,
+    "kind": "controlled/offline; no API"
+  }
+}

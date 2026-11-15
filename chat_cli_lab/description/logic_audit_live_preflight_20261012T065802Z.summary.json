@@ -1,0 +1,16 @@
+{
+  "cases": 4,
+  "turns": 4,
+  "failed_turns": 3,
+  "routes": {
+    "social_faq_hit": 1,
+    "none": 3
+  },
+  "protected_unchanged": true,
+  "data_unchanged": true,
+  "source_fingerprint": "1d0c4a1b7f220d94085ce689654858aae48a24da614c42f9daa61e6c88ca75f2",
+  "jev_calls": 4,
+  "writer_calls": 6,
+  "provider_failures": 10,
+  "output": "C:\\Users\\DELL\\Desktop\\VinUni\\P-148\\chat_cli_lab\\description\\logic_audit_live_preflight_20261012T065802Z.jsonl"
+}

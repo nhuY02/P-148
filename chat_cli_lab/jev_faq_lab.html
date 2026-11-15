@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiểm tra Jev / FAQ</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #172329; background: #f3f7f6; }
+    * { box-sizing: border-box; }
+    body { max-width: 840px; margin: 32px auto; padding: 0 16px; }
+    h1 { margin-bottom: 8px; font-size: 1.8rem; }
+    p { line-height: 1.5; }
+    .panel { background: white; border: 1px solid #dbe5e1; border-radius: 14px; padding: 20px; margin: 16px 0; }
+    textarea { width: 100%; min-height: 92px; padding: 12px; border: 1px solid #aebfba; border-radius: 9px; font: inherit; resize: vertical; }
+    textarea:focus, button:focus { outline: 2px solid #127966; outline-offset: 2px; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
+    button { border: 0; border-radius: 9px; background: #146d5d; color: white; padding: 10px 14px; font: inherit; cursor: pointer; }
+    button.secondary { background: #e7efec; color: #183f36; }
+    button:disabled { opacity: .5; cursor: wait; }
+    label { display: flex; align-items: center; gap: 8px; }
+    .muted { color: #536960; font-size: .92rem; }
+    .status { min-height: 24px; font-weight: 600; }
+    .answer { white-space: pre-wrap; line-height: 1.55; }
+    pre { background: #f5f8f7; border: 1px solid #e2eae7; border-radius: 9px; padding: 12px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .error { color: #a02626; }
+  </style>
+</head>
+<body>
+  <h1>Kiểm tra Jev / FAQ</h1>
+  <p class="muted">Trang chạy trên máy bạn. Nút chạy đầy đủ gửi câu hỏi và dữ liệu catalog/RAG cần thiết tới API AI đã cấu hình để chọn nguồn, kiểm chứng và viết đáp án. Chỉ nhập câu hỏi công khai; API key nằm ở Python, không nằm trong HTML.</p>
+
+  <section class="panel">
+    <label for="question"><strong>Câu hỏi</strong></label>
+    <textarea id="question" maxlength="1000" placeholder="Ví dụ: Xe nào có ABS?">Xe nào có ABS?</textarea>
+    <div class="row">
+      <button id="jev" type="button">Thử Jev riêng</button>
+      <button id="chat" type="button">Chạy FAQ → Jev</button>
+      <button id="full-faq" type="button">Jev → FAQ → đáp án</button>
+      <button id="full" type="button">Jev → đáp án, bỏ FAQ</button>
+      <button id="reset" class="secondary" type="button">Đặt lại phiên thử</button>
+    </div>
+    <div class="row">
+      <label><input id="require-jev" type="checkbox"> Buộc gọi Jev ở nút FAQ → Jev (giả lập tín hiệu ưu tiên từ rule)</label>
+    </div>
+    <p class="muted">“Jev → FAQ → đáp án” chỉ dùng FAQ đã kiểm chứng cho câu độc lập; trượt FAQ sẽ chọn nguồn và viết đáp án. Nút bỏ FAQ dùng để so sánh. Hai nút dùng cùng phiên thử; “Đặt lại phiên thử” xóa ngữ cảnh và FAQ tạm.</p>
+    <p id="ready" class="muted">Đang kiểm tra cấu hình…</p>
+  </section>
+
+  <section class="panel" aria-live="polite">
+    <div id="status" class="status">Chưa chạy.</div>
+    <h2>Đáp án hoặc bước tiếp</h2>
+    <div id="answer" class="answer muted">Chọn một cách kiểm tra ở trên.</div>
+    <button id="show-sources" class="secondary" type="button" hidden>Xem nguồn chi tiết</button>
+    <div id="source-details" class="answer" hidden></div>
+    <h2>Luồng và nhãn</h2>
+    <pre id="trace">—</pre>
+  </section>
+
+  <script>
+    const question = document.getElementById("question");
+    const status = document.getElementById("status");
+    const answer = document.getElementById("answer");
+    const showSources = document.getElementById("show-sources");
+    const sourceDetails = document.getElementById("source-details");
+    const trace = document.getElementById("trace");
+    const ready = document.getElementById("ready");
+    const buttons = ["jev", "chat", "full-faq", "full", "reset"].map(id => document.getElementById(id));
+    let writerReady = false;
+    let lastCitations = [];
+    let lastSourceDetails = [];
+
+    function safeUrl(raw) {
+      try {
+        const url = new URL(raw);
+        return ["https:", "http:"].includes(url.protocol) ? url.href : null;
+      } catch { return null; }
+    }
+
+    function renderAnswer(value, citations = []) {
+      answer.replaceChildren();
+      const byNumber = new Map(citations.map(source => [source.number, source]));
+      const usedNumbers = new Set();
+      const clean = String(value).replace(/\s*\[(\d+)\]/g, (marker, number) => {
+        const id = Number(number);
+        if (!byNumber.has(id)) return marker;
+        usedNumbers.add(id);
+        return "";
+      });
+      answer.append(document.createTextNode(clean.trimEnd()));
+      const seen = new Set();
+      const uniqueSources = [];
+      for (const number of usedNumbers) {
+        const source = byNumber.get(number);
+        const url = safeUrl(source.url);
+        const key = url || source.source_id || source.title;
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        uniqueSources.push({ source, url });
+      }
+      if (uniqueSources.length) {
+        const list = document.createElement("p");
+        list.className = "muted";
+        list.append(document.createTextNode("Nguồn: "));
+        uniqueSources.forEach(({ source, url }, index) => {
+          if (index) list.append(document.createTextNode(" · "));
+          if (url) {
+            const link = document.createElement("a");
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = url;
+            list.append(link);
+          } else {
+            list.append(document.createTextNode(
+              `${source.title || source.source_id || "Nguồn nội bộ"} (không có link)`));
+          }
+        });
+        answer.append(list);
+      }
+    }
+
+    function renderSourceDetails() {
+      sourceDetails.replaceChildren();
+      const shownLinks = new Set();
+      if (lastSourceDetails.length) {
+        lastSourceDetails.forEach((record, index) => {
+          const heading = document.createElement("h3");
+          heading.textContent = `Nguồn ${index + 1}`;
+          const body = document.createElement("pre");
+          body.textContent = record.text || "";
+          sourceDetails.append(heading, body);
+          for (const source of record.sources || []) {
+            const url = safeUrl(source.url);
+            if (!url || shownLinks.has(url)) continue;
+            shownLinks.add(url);
+            const link = document.createElement("a");
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = url;
+            sourceDetails.append(link, document.createElement("br"));
+          }
+        });
+      } else {
+        lastCitations.forEach(source => {
+          const url = safeUrl(source.url);
+          const key = url || source.source_id || source.title;
+          if (key && shownLinks.has(key)) return;
+          if (key) shownLinks.add(key);
+          const line = document.createElement("p");
+          line.textContent = `${source.title || source.source_id || "Nguồn"}: `;
+          if (url) {
+            const link = document.createElement("a");
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = url;
+            line.append(link);
+          }
+          sourceDetails.append(line);
+        });
+      }
+      sourceDetails.hidden = false;
+    }
+
+    function busy(value) {
+      buttons.forEach(button => button.disabled = value);
+      if (!value && !writerReady) {
+        document.getElementById("full").disabled = true;
+        document.getElementById("full-faq").disabled = true;
+      }
+    }
+
+    async function request(path, body) {
+      const response = await fetch(path, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body)
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || "Yêu cầu thất bại.");
+      return data;
+    }
+
+    async function run(kind) {
+      if ((kind === "full" || kind === "full_faq") && /^(?:cho (?:tôi|mình) xem )?nguồn chi tiết[?.! ]*$/i.test(question.value.trim())) {
+        if (lastSourceDetails.length || lastCitations.length) {
+          renderSourceDetails();
+          status.textContent = "Đang xem nguồn chi tiết của câu trước.";
+        } else {
+          status.textContent = "Chưa có nguồn của câu trước để hiển thị.";
+        }
+        return;
+      }
+      if (!question.value.trim()) {
+        status.textContent = "Hãy nhập một câu hỏi.";
+        return;
+      }
+      busy(true);
+      status.className = "status";
+      status.textContent = kind === "jev" ? "Đang gọi Jev…" :
+        kind === "full_faq" ? "Đang chạy Jev → FAQ đã kiểm → chọn nguồn nếu cần…" :
+        kind === "full" ? "Đang chạy Jev → chọn nguồn → viết đáp án…" :
+        "Đang kiểm FAQ, rồi gọi Jev nếu cần…";
+      answer.textContent = "";
+      sourceDetails.hidden = true;
+      showSources.hidden = true;
+      trace.textContent = "Đang chờ kết quả…";
+      try {
+        const data = await request(kind === "jev" ? "/api/jev" :
+          kind === "full_faq" ? "/api/full-with-faq" :
+          kind === "full" ? "/api/full" : "/api/boundary", {
+          question: question.value.trim(),
+          require_jev: document.getElementById("require-jev").checked
+        });
+        if (kind === "jev") {
+          status.textContent = "Jev đã phân loại.";
+          answer.textContent = "Jev chỉ gắn intent; chưa tạo đáp án.";
+          trace.textContent = JSON.stringify(data, null, 2);
+        } else {
+          const routeLabels = {
+            related_only: "có thông tin liên quan nhưng chưa đủ",
+            uncertain: "nguồn chưa xác nhận",
+            irrelevant: "nguồn đã chọn không liên quan"
+          };
+          status.textContent = "Luồng xong · " +
+            (routeLabels[data.route] || data.route || "không rõ route");
+          lastCitations = data.citations || [];
+          lastSourceDetails = data.source_details || [];
+          renderAnswer(data.answer || data.next_step || "Không có đáp án.", lastCitations);
+          showSources.hidden = !(lastCitations.length || lastSourceDetails.length);
+          const { answer: ignored, citations: hiddenCitations,
+            source_details: hiddenSourceDetails, ...details } = data;
+          trace.textContent = JSON.stringify(details, null, 2);
+        }
+      } catch (error) {
+        status.className = "status error";
+        status.textContent = "Không chạy được.";
+        answer.textContent = error.message;
+        trace.textContent = "—";
+      } finally {
+        busy(false);
+      }
+    }
+
+    document.getElementById("jev").addEventListener("click", () => run("jev"));
+    document.getElementById("chat").addEventListener("click", () => run("chat"));
+    document.getElementById("full-faq").addEventListener("click", () => run("full_faq"));
+    document.getElementById("full").addEventListener("click", () => run("full"));
+    showSources.addEventListener("click", renderSourceDetails);
+    document.getElementById("reset").addEventListener("click", async () => {
+      busy(true);
+      try {
+        await request("/api/reset", {});
+        status.className = "status";
+        status.textContent = "Đã đặt lại phiên và FAQ thử nghiệm.";
+        answer.textContent = "";
+        lastCitations = [];
+        lastSourceDetails = [];
+        showSources.hidden = true;
+        sourceDetails.hidden = true;
+        trace.textContent = "—";
+      } catch (error) {
+        status.className = "status error";
+        status.textContent = error.message;
+      } finally {
+        busy(false);
+      }
+    });
+    fetch("/api/health").then(response => response.json()).then(data => {
+      writerReady = Boolean(data.ai_writer_enabled);
+      ready.textContent = "Jev: " + (data.jev_ready ? "đã có key" : "thiếu key") +
+        " · AI viết: " + (writerReady ? "đã có key" : "thiếu key") +
+        " · FAQ dùng bản sao tạm; nút đặt lại sẽ xóa bản sao.";
+      if (!writerReady) {
+        document.getElementById("full").disabled = true;
+        document.getElementById("full-faq").disabled = true;
+      }
+    }).catch(() => { ready.textContent = "Không kết nối được với server cục bộ."; });
+  </script>
+</body>
+</html>

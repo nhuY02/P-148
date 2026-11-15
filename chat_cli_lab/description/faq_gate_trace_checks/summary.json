@@ -1,0 +1,27 @@
+{
+  "date_utc": "2026-10-12T01:53:03.079607+00:00",
+  "provider": "controlled/offline",
+  "suites": {
+    "targeted_final": {
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    "tests_final": {
+      "tests": 519,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    "acceptance_final": {
+      "tests": 62,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  }
+}

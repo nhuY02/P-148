@@ -1,0 +1,19 @@
+{
+  "tests": 62,
+  "successful": false,
+  "failures": [
+    [
+      "test_fast_query_does_not_overwrite_standard_faq (test_invariants.Invariants.test_fast_query_does_not_overwrite_standard_faq)",
+      "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\Desktop\\VinUni\\P-148\\chat_cli_lab\\acceptance\\test_invariants.py\", line 87, in test_fast_query_does_not_overwrite_standard_faq\n    self.assertEqual(self.store.stats()[\"items\"], 1,\nAssertionError: 0 != 1 : Only verified standard charging should enter shared FAQ\n"
+    ],
+    [
+      "test_price_paraphrases_deduplicate (test_invariants.Invariants.test_price_paraphrases_deduplicate)",
+      "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\Desktop\\VinUni\\P-148\\chat_cli_lab\\acceptance\\test_invariants.py\", line 124, in test_price_paraphrases_deduplicate\n    self.assertEqual(self.store.stats()[\"items\"], 1)\nAssertionError: 0 != 1\n"
+    ],
+    [
+      "test_repeated_same_question_is_one_faq_record (test_invariants.Invariants.test_repeated_same_question_is_one_faq_record)",
+      "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\Desktop\\VinUni\\P-148\\chat_cli_lab\\acceptance\\test_invariants.py\", line 151, in test_repeated_same_question_is_one_faq_record\n    self.assertEqual(self.store.stats()[\"items\"], 1)\nAssertionError: 0 != 1\n"
+    ]
+  ],
+  "errors": []
+}

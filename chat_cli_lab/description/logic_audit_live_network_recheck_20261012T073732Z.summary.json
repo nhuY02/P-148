@@ -1,0 +1,15 @@
+{
+  "cases": 2,
+  "turns": 2,
+  "failed_turns": 0,
+  "routes": {
+    "related_only": 2
+  },
+  "protected_unchanged": true,
+  "data_unchanged": true,
+  "source_fingerprint": "1d0c4a1b7f220d94085ce689654858aae48a24da614c42f9daa61e6c88ca75f2",
+  "jev_calls": 2,
+  "writer_calls": 6,
+  "provider_failures": 0,
+  "output": "C:\\Users\\DELL\\Desktop\\VinUni\\P-148\\chat_cli_lab\\description\\logic_audit_live_network_recheck_20261012T073732Z.jsonl"
+}

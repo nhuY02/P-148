@@ -1,0 +1,113 @@
+{
+  "date": "2026-10-11T16:28:15.421945+00:00",
+  "kind": "500 live synthetic questions, Jev at OpenRouter and Writer at Vilao",
+  "question_count": 500,
+  "completed": 500,
+  "route_counts": {
+    "faq_hit": 256,
+    "faq_review_hit": 121,
+    "none": 49,
+    "source_lookup": 19,
+    "related_only": 29,
+    "out_of_scope": 26
+  },
+  "group_path_counts": [
+    {
+      "group": "changed_condition",
+      "path": "Jev chọn FAQ → AI",
+      "count": 2
+    },
+    {
+      "group": "changed_condition",
+      "path": "Jev chọn FAQ → FAQ",
+      "count": 1
+    },
+    {
+      "group": "changed_condition",
+      "path": "Jev không chọn → AI",
+      "count": 47
+    },
+    {
+      "group": "faq_canonical",
+      "path": "FAQ exact",
+      "count": 300
+    },
+    {
+      "group": "faq_normalized",
+      "path": "FAQ exact",
+      "count": 50
+    },
+    {
+      "group": "out_of_scope",
+      "path": "Jev unrelated → AI",
+      "count": 25
+    },
+    {
+      "group": "paraphrase",
+      "path": "Jev chọn FAQ → AI",
+      "count": 17
+    },
+    {
+      "group": "paraphrase",
+      "path": "Jev chọn FAQ → FAQ",
+      "count": 26
+    },
+    {
+      "group": "paraphrase",
+      "path": "Jev không chọn → AI",
+      "count": 7
+    },
+    {
+      "group": "tool_or_calculation",
+      "path": "Jev không chọn → AI",
+      "count": 23
+    },
+    {
+      "group": "tool_or_calculation",
+      "path": "Jev unrelated → AI",
+      "count": 2
+    }
+  ],
+  "jev_api_calls": 150,
+  "vilao_api_calls": 358,
+  "jev_api_successes": 150,
+  "vilao_api_successes": 357,
+  "provider_failures": 1,
+  "tokens": {
+    "jev_input_tokens": 468215,
+    "jev_output_tokens": 14712,
+    "vilao_prompt_tokens": 9292638,
+    "vilao_completion_tokens": 32568,
+    "vilao_total_tokens": 9325206
+  },
+  "reported_cost_usd": 0.01966503,
+  "errors": [],
+  "elapsed_seconds": 1440.67,
+  "test_data": "300 canonical FAQ questions plus 200 synthetic variants across normalization, paraphrase, changed conditions, tools and out-of-scope",
+  "is_live": true,
+  "faq_persistent_file_modified": false,
+  "raw_provider_responses_saved": false,
+  "faq_exact_direct": 350,
+  "jev_selected_faq": 46,
+  "jev_selected_faq_reused": 27,
+  "jev_unrelated": 27,
+  "jev_no_faq_selection": 104,
+  "provider_error_cases": 1,
+  "provider_failure_details": [
+    {
+      "id": "SCOPE-023",
+      "method": "compose_grounded",
+      "type": "ProviderError",
+      "message": "API trả HTTP 403 tại https://api.vilao.ai/v1/chat/completions"
+    }
+  ],
+  "tool_questions": 25,
+  "tool_questions_with_tool_result": 0,
+  "ai_method_calls": {
+    "assess_faq_equivalence": 60,
+    "plan_sources": 123,
+    "compose_grounded": 123,
+    "verify_rewrite": 52
+  },
+  "cost_limit_note": "Chi phí trên chỉ cộng trường cost provider đã trả về (Jev); Vilao không trả trường cost nên chưa phải tổng chi phí hóa đơn."
+}

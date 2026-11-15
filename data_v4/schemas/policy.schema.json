@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Data v4 Policy",
+  "type": "object",
+  "required": [
+    "policy_id",
+    "policy_type",
+    "effective_from",
+    "effective_to",
+    "applicability",
+    "source_refs"
+  ]
+}

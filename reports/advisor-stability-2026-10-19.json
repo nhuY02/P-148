@@ -1,0 +1,563 @@
+{
+  "summary": {
+    "passed": 60,
+    "total": 60,
+    "same_answers_per_case": true,
+    "distinct_answers": {
+      "amio_price": 1,
+      "evo_price_range": 1,
+      "evo_colloquial": 1,
+      "battery_followup": 1,
+      "missing_accents": 1,
+      "two_batteries": 1,
+      "short_reference": 1,
+      "switch_to_evo": 1,
+      "switch_to_amio": 1,
+      "switch_configuration": 1,
+      "connection_recovery": 1,
+      "timeout_recovery": 1
+    }
+  },
+  "checks": [
+    {
+      "case": "amio_price",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "evo_price_range",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "evo_colloquial",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "battery_followup",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "missing_accents",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "two_batteries",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "2da48fddbbf6"
+    },
+    {
+      "case": "short_reference",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "switch_to_evo",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "switch_to_amio",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "switch_configuration",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "677d06269d65"
+    },
+    {
+      "case": "connection_recovery",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "timeout_recovery",
+      "iteration": 1,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "evo_colloquial",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "evo_price_range",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "amio_price",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "two_batteries",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "2da48fddbbf6"
+    },
+    {
+      "case": "battery_followup",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "short_reference",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "switch_to_amio",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "missing_accents",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "switch_to_evo",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "switch_configuration",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "677d06269d65"
+    },
+    {
+      "case": "connection_recovery",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "evo_price_range",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "timeout_recovery",
+      "iteration": 2,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "amio_price",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "battery_followup",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "evo_colloquial",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "missing_accents",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "short_reference",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "two_batteries",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "2da48fddbbf6"
+    },
+    {
+      "case": "switch_to_evo",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "switch_configuration",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "677d06269d65"
+    },
+    {
+      "case": "switch_to_amio",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "connection_recovery",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "evo_price_range",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "timeout_recovery",
+      "iteration": 3,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "evo_colloquial",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "amio_price",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "battery_followup",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "two_batteries",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "2da48fddbbf6"
+    },
+    {
+      "case": "missing_accents",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "short_reference",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "switch_to_evo",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "switch_configuration",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "677d06269d65"
+    },
+    {
+      "case": "switch_to_amio",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "connection_recovery",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "timeout_recovery",
+      "iteration": 4,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "amio_price",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "evo_colloquial",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "evo_price_range",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "battery_followup",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "missing_accents",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "two_batteries",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "2da48fddbbf6"
+    },
+    {
+      "case": "short_reference",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "8f37f2ae204f"
+    },
+    {
+      "case": "switch_to_amio",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    },
+    {
+      "case": "switch_to_evo",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "switch_configuration",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 1,
+      "transport_retries": 0,
+      "answer_fingerprint": "677d06269d65"
+    },
+    {
+      "case": "connection_recovery",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "55ff487c7df1"
+    },
+    {
+      "case": "timeout_recovery",
+      "iteration": 5,
+      "passed": true,
+      "stop_reason": "vehicle_facts",
+      "model_calls": 2,
+      "transport_retries": 1,
+      "answer_fingerprint": "fb8c4e4c1cb6"
+    }
+  ]
+}

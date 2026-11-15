@@ -1,0 +1,20 @@
+[
+  {
+    "scope": "supported_catalog",
+    "answerability": "answerable",
+    "query_class": "vehicle_fact",
+    "entities": [{"raw_text": "Kyo", "entity_type": "vehicle", "normalized_id": "vinfast-kyo", "supported": true}],
+    "supported_vehicle_ids": ["vinfast-kyo"],
+    "retrieval_needs": ["structured"],
+    "reason": "Fixture for independent owner development.",
+    "confidence": 1.0
+  },
+  {
+    "scope": "unsupported_entity",
+    "answerability": "insufficient_evidence",
+    "query_class": "vehicle_fact",
+    "unsupported_entities": ["VF11"],
+    "reason": "Unsupported fixture.",
+    "confidence": 1.0
+  }
+]

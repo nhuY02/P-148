@@ -1,0 +1,56 @@
+[
+  {
+    "question": "Ước tính trả góp Amio, trả trước 8 triệu, kỳ hạn mong muốn 12 tháng, tôi chọn lãi suất giả định 12%/năm để mô phỏng.",
+    "reply": "Với **Amio**, theo mức giá trong dữ liệu hiện tại là **11,6 triệu đồng**, khoản trả trước anh chọn là **8 triệu đồng**, kỳ hạn mong muốn **12 tháng** và lãi suất giả định **12%/năm**:\n\n- Số tiền mô phỏng cần trả góp: **3,6 triệu đồng**\n- Khoản góp ước tính: **319.856 đồng/tháng**\n- Tổng trả góp ước tính: **3.838.268 đồng**, trong đó lãi ước tính **238.268 đồng**\n\nĐây là mô phỏng theo giả định anh chọn, **không phải đề nghị tín dụng hay mức lãi suất được bảo đảm**; chưa gồm phí, bảo hiểm hoặc điều kiện từ bên cho vay. Anh có thể **tự điền biểu mẫu** hoặc **nhờ AI hỗ trợ chuẩn bị yêu cầu**; hiện chưa tạo đơn.\n\nNguồn tham khảo:\n1. VinFast Amio official product page — https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio\n2. Tài liệu tư vấn của dự án (dữ liệu nội bộ dự án)",
+    "used_tools": [
+      "prepare_finance_options"
+    ],
+    "suggested_actions": [
+      {
+        "action_id": "finance-self",
+        "label": "Tự điền và gửi yêu cầu",
+        "action_type": "open_url",
+        "href": "/installment?kind=installment&vehicle=vinfast-amio&price=11600000&down=8000000.0&months=12&rate=12.0&requestKey=d32ed370-1747-5291-92bd-6677bf4e0225"
+      },
+      {
+        "action_id": "finance-assisted",
+        "label": "Nhờ AI lập yêu cầu",
+        "action_type": "send_message",
+        "prompt": "Tôi muốn nhờ AI hỗ trợ lập yêu cầu trả góp theo thông tin đã có. Hãy hỏi phần còn thiếu và cho tôi kiểm tra trước khi gửi."
+      }
+    ],
+    "stop_reason": "completed",
+    "verifier_pass": true,
+    "model_calls": 2,
+    "retry_count": 0,
+    "latency_ms": 6476.8,
+    "passed": true
+  },
+  {
+    "question": "Tôi muốn đề xuất đặt cọc Amio 1 triệu. Tôi muốn được chọn tự điền form hoặc nhờ AI hỗ trợ.",
+    "reply": "Bạn muốn đặt cọc Amio với khoản đề xuất là **1 triệu đồng**. Chưa có đơn nào được tạo. Bạn có thể chọn:\n\n1. **Tự điền form** và gửi yêu cầu.\n2. **Nhờ AI hỗ trợ lập yêu cầu**.\n\nBạn chọn cách nào?\n\nNguồn tham khảo:\n1. VinFast Amio official product page — https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio\n2. Tài liệu tư vấn của dự án (dữ liệu nội bộ dự án)",
+    "used_tools": [
+      "prepare_finance_options"
+    ],
+    "suggested_actions": [
+      {
+        "action_id": "finance-self",
+        "label": "Tự điền và gửi yêu cầu",
+        "action_type": "open_url",
+        "href": "/installment?kind=deposit&vehicle=vinfast-amio&price=11600000&deposit=1000000.0&requestKey=73be7b5b-0c49-5e11-b117-70b254bf2826"
+      },
+      {
+        "action_id": "finance-assisted",
+        "label": "Nhờ AI lập yêu cầu",
+        "action_type": "send_message",
+        "prompt": "Tôi muốn nhờ AI hỗ trợ lập yêu cầu đặt cọc theo thông tin đã có. Hãy hỏi phần còn thiếu và cho tôi kiểm tra trước khi gửi."
+      }
+    ],
+    "stop_reason": "completed",
+    "verifier_pass": true,
+    "model_calls": 2,
+    "retry_count": 0,
+    "latency_ms": 4094.62,
+    "passed": true
+  }
+]

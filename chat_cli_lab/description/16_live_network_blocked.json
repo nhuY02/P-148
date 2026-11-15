@@ -1,0 +1,362 @@
+{
+  "cases": [
+    {
+      "case_id": "faq_same_condition",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Mình chưa xác định được bạn muốn hỏi gì; bạn nói rõ hơn được không?",
+          "route": "jev_uncertain",
+          "decision_source": "unresolved",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 149.9,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 124.6
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 13.9
+            }
+          ]
+        },
+        {
+          "question": "Giá Amio S2 hiện bao nhiêu?",
+          "answer": "Mình chưa xác định được bạn muốn hỏi gì; bạn nói rõ hơn được không?",
+          "route": "jev_uncertain",
+          "decision_source": "unresolved",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 27.2,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 15.1
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 9.5
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_route_in: observed 'jev_uncertain'",
+        "last_min_sources: observed []"
+      ]
+    },
+    {
+      "case_id": "faq_changed_condition",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu?",
+          "answer": "Mình chưa xác định được bạn muốn hỏi gì; bạn nói rõ hơn được không?",
+          "route": "jev_uncertain",
+          "decision_source": "unresolved",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 22.9,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 8.8
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 12.6
+            }
+          ]
+        },
+        {
+          "question": "Giá Amio S2 chưa gồm pin?",
+          "answer": "Mình chưa xác định được bạn muốn hỏi gì; bạn nói rõ hơn được không?",
+          "route": "jev_uncertain",
+          "decision_source": "unresolved",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 19.8,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 10.9
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 7.3
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_status_in: observed []"
+      ]
+    },
+    {
+      "case_id": "out_of_scope",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Thời tiết Bangkok ngày mai thế nào?",
+          "answer": "Mình chưa xác định được bạn muốn hỏi gì; bạn nói rõ hơn được không?",
+          "route": "jev_uncertain",
+          "decision_source": "unresolved",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 19.7,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 9.0
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 8.6
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_route_in: observed 'jev_uncertain'"
+      ]
+    },
+    {
+      "case_id": "missing_fast_charge",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 sạc nhanh DC mất mấy giờ?",
+          "answer": "Mình chưa xác định được bạn muốn hỏi gì; bạn nói rõ hơn được không?",
+          "route": "jev_uncertain",
+          "decision_source": "unresolved",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 23.6,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 10.1
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 11.8
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_status_in: observed []"
+      ]
+    },
+    {
+      "case_id": "multi_question",
+      "mode": "real_api_public_baseline",
+      "turns": [
+        {
+          "question": "Amio S2 hiện giá bao nhiêu và sạc tiêu chuẩn mất bao lâu?",
+          "answer": "Mình chưa xác định được bạn muốn hỏi gì; bạn nói rõ hơn được không?",
+          "route": "jev_uncertain",
+          "decision_source": "unresolved",
+          "query_frame": null,
+          "evidence_bundles": null,
+          "source_ids": [],
+          "writer_called": false,
+          "writer_applied": false,
+          "writer_reason": null,
+          "faq_validation": {
+            "valid": false,
+            "reason": "no_selection"
+          },
+          "latency_ms": 18.4,
+          "calls": [
+            {
+              "component": "jev",
+              "model": "typesafe/jev-1.13",
+              "error": "ProviderError",
+              "latency_ms": 9.4
+            },
+            {
+              "component": "writer",
+              "model": "gmm/cx/gpt-6-luna",
+              "error": "ProviderError",
+              "latency_ms": 6.7
+            }
+          ]
+        }
+      ],
+      "faq_items": 0,
+      "failures": [
+        "last_route_in: observed 'jev_uncertain'",
+        "last_min_sources: observed []",
+        "last_unit_count_at_least: observed []"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 124.6
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 13.9
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 15.1
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 9.5
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 8.8
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 12.6
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 10.9
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 7.3
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 9.0
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 8.6
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 10.1
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 11.8
+    },
+    {
+      "component": "jev",
+      "model": "typesafe/jev-1.13",
+      "error": "ProviderError",
+      "latency_ms": 9.4
+    },
+    {
+      "component": "writer",
+      "model": "gmm/cx/gpt-6-luna",
+      "error": "ProviderError",
+      "latency_ms": 6.7
+    }
+  ],
+  "actual_cost": null,
+  "cost_reason": "No billing/rate evidence supplied for configured endpoints; token usage is measured, money is unknown"
+}

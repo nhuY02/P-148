@@ -1,0 +1,13 @@
+test_cli_uses_current_class_not_historical_test_adapter (test_cleanup.Cleanup.test_cli_uses_current_class_not_historical_test_adapter) ... ok
+test_installment_policy_uses_bundle_after_plan_validation (test_cleanup.Cleanup.test_installment_policy_uses_bundle_after_plan_validation) ... ok
+test_live_lookup_cannot_use_offline_executor (test_cleanup.Cleanup.test_live_lookup_cannot_use_offline_executor) ... ok
+test_missing_planner_does_not_call_legacy_interpreter (test_cleanup.Cleanup.test_missing_planner_does_not_call_legacy_interpreter) ... ok
+test_offline_still_runs_without_provider (test_cleanup.Cleanup.test_offline_still_runs_without_provider) ... ok
+test_provider_exposes_only_current_composition (test_cleanup.Cleanup.test_provider_exposes_only_current_composition) ... ok
+test_recommendation_cannot_fall_back_to_label_rules (test_cleanup.Cleanup.test_recommendation_cannot_fall_back_to_label_rules) ... ok
+test_session_turn_does_not_use_label_executor (test_cleanup.Cleanup.test_session_turn_does_not_use_label_executor) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.052s
+
+OK

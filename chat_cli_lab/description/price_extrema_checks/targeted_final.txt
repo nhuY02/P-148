@@ -1,0 +1,15 @@
+test_cheapest_returns_only_real_lowest_price (test_price_extrema.PriceExtremaTests.test_cheapest_returns_only_real_lowest_price) ... ok
+test_does_not_accept_wrong_direction_or_drop_superlative (test_price_extrema.PriceExtremaTests.test_does_not_accept_wrong_direction_or_drop_superlative) ... ok
+test_equal_prices_return_all_ties (test_price_extrema.PriceExtremaTests.test_equal_prices_return_all_ties) ... ok
+test_explicit_without_battery_does_not_use_battery_included_price (test_price_extrema.PriceExtremaTests.test_explicit_without_battery_does_not_use_battery_included_price) ... ok
+test_most_expensive_is_not_minimum (test_price_extrema.PriceExtremaTests.test_most_expensive_is_not_minimum) ... ok
+test_named_scope_is_not_ignored (test_price_extrema.PriceExtremaTests.test_named_scope_is_not_ignored) ... ok
+test_no_price_is_not_zero (test_price_extrema.PriceExtremaTests.test_no_price_is_not_zero) ... ok
+test_runtime_returns_scope_and_does_not_save_faq (test_price_extrema.PriceExtremaTests.test_runtime_returns_scope_and_does_not_save_faq) ... ok
+test_unknown_brand_does_not_fall_back_to_entire_catalog (test_price_extrema.PriceExtremaTests.test_unknown_brand_does_not_fall_back_to_entire_catalog) ... ok
+test_unspecified_region_does_not_compare_a_regional_price (test_price_extrema.PriceExtremaTests.test_unspecified_region_does_not_compare_a_regional_price) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.110s
+
+OK

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "queries": [
+    {"id": "structured-price", "query": "Kyo giá bao nhiêu?", "expected_route": "structured"},
+    {"id": "structured-range", "query": "Kyo đi được bao xa?", "expected_route": "structured"},
+    {"id": "battery-fireproof", "query": "Có xe nào chống cháy không?", "expected_topic": "battery_safety"},
+    {"id": "battery-explosion", "query": "Pin có cháy nổ không?", "expected_topic": "battery_safety"},
+    {"id": "overheat", "query": "Pin nóng quá thì làm gì?", "expected_topic": "fire_and_overheating_response"},
+    {"id": "fire-response", "query": "Nếu pin bốc khói hoặc cháy thì xử lý thế nào?", "expected_topic": "fire_and_overheating_response"},
+    {"id": "flood", "query": "Đi ngập nước có sao không?", "expected_topic": "water_and_flood_usage"},
+    {"id": "ip-misconception", "query": "Động cơ IP67 nghĩa là xe đi ngập an toàn à?", "expected_topic": "water_and_flood_usage"},
+    {"id": "overnight", "query": "Sạc qua đêm được không?", "expected_topic": "charging_safety"},
+    {"id": "hot-charge", "query": "Xe vừa chạy đường dài về có sạc ngay được không?", "expected_topic": "charging_safety"},
+    {"id": "storage", "query": "Không dùng xe lâu thì bảo quản pin thế nào?", "expected_topic": "battery_storage"},
+    {"id": "low-battery-storage", "query": "Có nên để pin dưới 20% nhiều ngày không?", "expected_topic": "battery_storage"},
+    {"id": "maintenance", "query": "Lịch bảo dưỡng xe máy điện thế nào?", "expected_topic": "maintenance"},
+    {"id": "warranty", "query": "Bảo hành pin LFP bao lâu?", "expected_topic": "warranty"},
+    {"id": "rental-fee", "query": "Thuê 2 pin mỗi tháng bao nhiêu?", "expected_route": "policy"},
+    {"id": "swap-meaning", "query": "Pin tháo được có nghĩa là đổi pin ở trạm được à?", "expected_topic": "common_misconceptions"},
+    {"id": "kinet-count", "query": "Kinet bắt buộc 2 pin mới chạy à?", "expected_topic": "battery_charging_swap", "vehicle_id": "vinfast-kinet"},
+    {"id": "kinet-swap", "query": "Kinet có hỗ trợ đổi pin không?", "expected_topic": "battery_charging_swap", "vehicle_id": "vinfast-kinet"},
+    {"id": "evo-grand-no-swap", "query": "Evo Grand Limited đổi pin được không?", "expected_topic": "battery_charging_swap", "vehicle_id": "vinfast-evo-grand-limited", "forbidden_topics": ["battery_swap", "battery_rental"]},
+    {"id": "unknown-usb", "query": "USB của Amio S2 có không?", "expected_topic": "controls_hmi_keys", "vehicle_id": "vinfast-amio-s2"},
+    {"id": "app", "query": "Kyo có kết nối app và xem pin không?", "expected_topic": "app_connectivity", "vehicle_id": "vinfast-kyo"},
+    {"id": "troubleshooting", "query": "Xe có hành vi điện bất thường thì làm gì?", "expected_topic": "troubleshooting", "vehicle_id": "vinfast-kyo"},
+    {"id": "configuration-leak", "query": "Feliz 2025 lắp hai pin thì range nào?", "expected_topic": "customer_faq", "vehicle_id": "vinfast-feliz-2025"},
+    {"id": "unknown-semantics", "query": "Unknown có nghĩa là xe không có tính năng đúng không?", "expected_topic": "common_misconceptions"},
+    {"id": "charging-vs-swap", "query": "Đổi pin có phải là sạc nhanh DC không?", "expected_topic": "charging_guidance"},
+    {"id": "service", "query": "Có nên tự mở pin để sửa không?", "expected_topic": "service"}
+  ]
+}

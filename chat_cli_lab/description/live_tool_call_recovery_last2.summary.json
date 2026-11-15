@@ -1,0 +1,78 @@
+{
+  "date_utc": "2026-10-11T18:23:19.820642+00:00",
+  "is_live": true,
+  "kind": "two still-missed prior tool questions after targeted planner examples",
+  "count": 2,
+  "route_counts": {
+    "none": 2
+  },
+  "tool_requests": 0,
+  "tool_request_names": {},
+  "tool_results": 0,
+  "tool_status_counts": {},
+  "api_method_counts": {
+    "decide": 2,
+    "plan_sources": 2,
+    "compose_grounded": 2
+  },
+  "jev_calls": 2,
+  "vilao_calls": 4,
+  "faq_exact_absent_for_all": true,
+  "persistent_faq_modified": false,
+  "session_history_loaded": false,
+  "raw_provider_responses_saved": false,
+  "rows": [
+    {
+      "id": "TOOL-015",
+      "question": "Tính tiền điện cho Viper nếu mỗi ngày đi 42 km, dùng giá điện 3.000 đồng/kWh.",
+      "route": "none",
+      "jev": "related",
+      "jev_confidence": 0.77,
+      "router_reason": "ai_source_selection",
+      "source_status": "none",
+      "source_error": null,
+      "tool_requests": [],
+      "tool_results": [],
+      "api_methods": [
+        "decide",
+        "plan_sources",
+        "compose_grounded"
+      ],
+      "jev_calls": 1,
+      "vilao_calls": 2,
+      "writer": {
+        "called": true,
+        "applied": false,
+        "acceptance": "rejected"
+      },
+      "answer_preview": "Dữ liệu hiện có chưa đủ để trả lời câu hỏi này.",
+      "elapsed_seconds": 8.67
+    },
+    {
+      "id": "TOOL-025",
+      "question": "Nếu đi 20 km một ngày, sạc ở nhà, chi phí năng lượng trong 6 tháng là bao nhiêu?",
+      "route": "none",
+      "jev": "related",
+      "jev_confidence": 0.74,
+      "router_reason": "ai_source_selection",
+      "source_status": "none",
+      "source_error": null,
+      "tool_requests": [],
+      "tool_results": [],
+      "api_methods": [
+        "decide",
+        "plan_sources",
+        "compose_grounded"
+      ],
+      "jev_calls": 1,
+      "vilao_calls": 2,
+      "writer": {
+        "called": true,
+        "applied": false,
+        "acceptance": "rejected"
+      },
+      "answer_preview": "Dữ liệu hiện có chưa đủ để trả lời câu hỏi này.",
+      "elapsed_seconds": 7.78
+    }
+  ]
+}

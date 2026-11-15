@@ -1,0 +1,1047 @@
+{
+  "kind": "live FAQ integration; RAM controlled seed; miss source blocked",
+  "passed": 9,
+  "total": 9,
+  "cases": [
+    {
+      "question": "giá evo",
+      "expected_hit": true,
+      "route": "faq_hit",
+      "calls_first_jev_vilao": [
+        0,
+        0
+      ],
+      "decision": {
+        "source": "faq_hit",
+        "intents": [
+          "source_answer"
+        ],
+        "faq_decision": {
+          "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+          "relevance": "related",
+          "confidence": 1.0,
+          "reason": "verified_exact_question"
+        },
+        "jev_trace": {
+          "called": false,
+          "reason": "verified_exact_question"
+        },
+        "faq_validation": {
+          "valid": true,
+          "reason": "validated_source_answer"
+        },
+        "candidate_search": {
+          "reason": "candidate_found",
+          "detail": "lexical_overlap",
+          "eligible_rows": 1,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 1,
+          "selected_keys": [
+            "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          ],
+          "limit": 4
+        },
+        "faq_equivalence": {
+          "called": false
+        },
+        "routing": {
+          "branch": "faq_hit",
+          "reason": "validated_faq_hit",
+          "relevance": "related",
+          "confidence": 1.0,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "passed": true,
+      "calls_repeat_jev_vilao": [
+        0,
+        0
+      ]
+    },
+    {
+      "question": "Evo bao nhieu tien",
+      "expected_hit": true,
+      "route": "faq_hit",
+      "calls_first_jev_vilao": [
+        1,
+        1
+      ],
+      "decision": {
+        "source": "faq_hit",
+        "intents": [
+          "source_answer"
+        ],
+        "faq_decision": {
+          "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+          "relevance": "related",
+          "confidence": 0.97,
+          "reason": "ai_verified_equivalence"
+        },
+        "jev_trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.92,
+                  "unrelated": 0.04,
+                  "uncertain": 0.04
+                },
+                "confidence": 0.88
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c0",
+                "probabilities": {
+                  "none": 0.24,
+                  "c0": 0.76
+                },
+                "confidence": 0.52
+              }
+            },
+            "usage": {
+              "input_tokens": 1432,
+              "output_tokens": 75,
+              "cost": 6.0144e-05
+            },
+            "id": "gen-dec-1791726057-Hu2bG1qOIzJwDeFzx0aO",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.92,
+                "unrelated": 0.04,
+                "uncertain": 0.04
+              },
+              "confidence": 0.88
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c0",
+              "probabilities": {
+                "none": 0.24,
+                "c0": 0.76
+              },
+              "confidence": 0.52
+            }
+          },
+          "usage": {
+            "input_tokens": 1432,
+            "output_tokens": 75,
+            "cost": 6.0144e-05
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          }
+        },
+        "faq_validation": {
+          "valid": true,
+          "reason": "validated_source_alias"
+        },
+        "candidate_search": {
+          "reason": "candidate_found",
+          "detail": "lexical_overlap",
+          "eligible_rows": 1,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 1,
+          "selected_keys": [
+            "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          ],
+          "limit": 4
+        },
+        "faq_equivalence": {
+          "called": true,
+          "applied": true,
+          "assessment": {
+            "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "relation": "equivalent",
+            "confidence": 0.97
+          },
+          "usage": {
+            "prompt_tokens": 827,
+            "completion_tokens": 60,
+            "total_tokens": 887
+          }
+        },
+        "routing": {
+          "branch": "faq_hit",
+          "reason": "validated_faq_hit",
+          "relevance": "related",
+          "confidence": 0.97,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "passed": true,
+      "calls_repeat_jev_vilao": [
+        0,
+        0
+      ]
+    },
+    {
+      "question": "Evo giá bao nhiêu?",
+      "expected_hit": true,
+      "route": "faq_hit",
+      "calls_first_jev_vilao": [
+        1,
+        1
+      ],
+      "decision": {
+        "source": "faq_hit",
+        "intents": [
+          "source_answer"
+        ],
+        "faq_decision": {
+          "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+          "relevance": "related",
+          "confidence": 0.98,
+          "reason": "ai_verified_equivalence"
+        },
+        "jev_trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.9,
+                  "unrelated": 0.05,
+                  "uncertain": 0.05
+                },
+                "confidence": 0.85
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c0",
+                "probabilities": {
+                  "none": 0.07,
+                  "c0": 0.93
+                },
+                "confidence": 0.86
+              }
+            },
+            "usage": {
+              "input_tokens": 1436,
+              "output_tokens": 75,
+              "cost": 6.0312e-05
+            },
+            "id": "gen-dec-1791726061-FQomviGf4VK8BX2ENcsg",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.9,
+                "unrelated": 0.05,
+                "uncertain": 0.05
+              },
+              "confidence": 0.85
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c0",
+              "probabilities": {
+                "none": 0.07,
+                "c0": 0.93
+              },
+              "confidence": 0.86
+            }
+          },
+          "usage": {
+            "input_tokens": 1436,
+            "output_tokens": 75,
+            "cost": 6.0312e-05
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          }
+        },
+        "faq_validation": {
+          "valid": true,
+          "reason": "validated_source_alias"
+        },
+        "candidate_search": {
+          "reason": "candidate_found",
+          "detail": "lexical_overlap",
+          "eligible_rows": 1,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 1,
+          "selected_keys": [
+            "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          ],
+          "limit": 4
+        },
+        "faq_equivalence": {
+          "called": true,
+          "applied": true,
+          "assessment": {
+            "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "relation": "equivalent",
+            "confidence": 0.98
+          },
+          "usage": {
+            "prompt_tokens": 830,
+            "completion_tokens": 60,
+            "total_tokens": 890
+          }
+        },
+        "routing": {
+          "branch": "faq_hit",
+          "reason": "validated_faq_hit",
+          "relevance": "related",
+          "confidence": 0.98,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "passed": true,
+      "calls_repeat_jev_vilao": [
+        0,
+        0
+      ]
+    },
+    {
+      "question": "báo giá Evo",
+      "expected_hit": true,
+      "route": "faq_hit",
+      "calls_first_jev_vilao": [
+        1,
+        1
+      ],
+      "decision": {
+        "source": "faq_hit",
+        "intents": [
+          "source_answer"
+        ],
+        "faq_decision": {
+          "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+          "relevance": "related",
+          "confidence": 0.98,
+          "reason": "ai_verified_equivalence"
+        },
+        "jev_trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.89,
+                  "unrelated": 0.06,
+                  "uncertain": 0.05
+                },
+                "confidence": 0.83
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c0",
+                "probabilities": {
+                  "none": 0.05,
+                  "c0": 0.95
+                },
+                "confidence": 0.9
+              }
+            },
+            "usage": {
+              "input_tokens": 1435,
+              "output_tokens": 75,
+              "cost": 6.027e-05
+            },
+            "id": "gen-dec-1791726064-ByMho2ZLZV6SxzFf5wIw",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.89,
+                "unrelated": 0.06,
+                "uncertain": 0.05
+              },
+              "confidence": 0.83
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c0",
+              "probabilities": {
+                "none": 0.05,
+                "c0": 0.95
+              },
+              "confidence": 0.9
+            }
+          },
+          "usage": {
+            "input_tokens": 1435,
+            "output_tokens": 75,
+            "cost": 6.027e-05
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          }
+        },
+        "faq_validation": {
+          "valid": true,
+          "reason": "validated_source_alias"
+        },
+        "candidate_search": {
+          "reason": "candidate_found",
+          "detail": "lexical_overlap",
+          "eligible_rows": 1,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 1,
+          "selected_keys": [
+            "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          ],
+          "limit": 4
+        },
+        "faq_equivalence": {
+          "called": true,
+          "applied": true,
+          "assessment": {
+            "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "relation": "equivalent",
+            "confidence": 0.98
+          },
+          "usage": {
+            "prompt_tokens": 829,
+            "completion_tokens": 60,
+            "total_tokens": 889
+          }
+        },
+        "routing": {
+          "branch": "faq_hit",
+          "reason": "validated_faq_hit",
+          "relevance": "related",
+          "confidence": 0.98,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "passed": true,
+      "calls_repeat_jev_vilao": [
+        0,
+        0
+      ]
+    },
+    {
+      "question": "cho tôi biết giá Evo",
+      "expected_hit": true,
+      "route": "faq_hit",
+      "calls_first_jev_vilao": [
+        1,
+        1
+      ],
+      "decision": {
+        "source": "faq_hit",
+        "intents": [
+          "source_answer"
+        ],
+        "faq_decision": {
+          "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+          "relevance": "related",
+          "confidence": 0.98,
+          "reason": "ai_verified_equivalence"
+        },
+        "jev_trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.92,
+                  "unrelated": 0.04,
+                  "uncertain": 0.04
+                },
+                "confidence": 0.88
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c0",
+                "probabilities": {
+                  "none": 0.04,
+                  "c0": 0.96
+                },
+                "confidence": 0.92
+              }
+            },
+            "usage": {
+              "input_tokens": 1433,
+              "output_tokens": 75,
+              "cost": 6.0186e-05
+            },
+            "id": "gen-dec-1791726068-oXVz77WoBVQSL0Xildti",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.92,
+                "unrelated": 0.04,
+                "uncertain": 0.04
+              },
+              "confidence": 0.88
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c0",
+              "probabilities": {
+                "none": 0.04,
+                "c0": 0.96
+              },
+              "confidence": 0.92
+            }
+          },
+          "usage": {
+            "input_tokens": 1433,
+            "output_tokens": 75,
+            "cost": 6.0186e-05
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          }
+        },
+        "faq_validation": {
+          "valid": true,
+          "reason": "validated_source_alias"
+        },
+        "candidate_search": {
+          "reason": "candidate_found",
+          "detail": "lexical_overlap",
+          "eligible_rows": 1,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 1,
+          "selected_keys": [
+            "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          ],
+          "limit": 4
+        },
+        "faq_equivalence": {
+          "called": true,
+          "applied": true,
+          "assessment": {
+            "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "relation": "equivalent",
+            "confidence": 0.98
+          },
+          "usage": {
+            "prompt_tokens": 828,
+            "completion_tokens": 60,
+            "total_tokens": 888
+          }
+        },
+        "routing": {
+          "branch": "faq_hit",
+          "reason": "validated_faq_hit",
+          "relevance": "related",
+          "confidence": 0.98,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "passed": true,
+      "calls_repeat_jev_vilao": [
+        0,
+        0
+      ]
+    },
+    {
+      "question": "mua Evo hết bn tiền",
+      "expected_hit": false,
+      "route": "none",
+      "calls_first_jev_vilao": [
+        1,
+        1
+      ],
+      "decision": {
+        "source": "ai_sources",
+        "source_error": "Evaluation intentionally stops source miss; no full catalog sent",
+        "source_selection": {
+          "status": "none",
+          "selected_ids": [],
+          "price_query": null,
+          "tool_requests": []
+        },
+        "selected_evidence": [],
+        "faq_decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 0.88,
+          "reason": "jev_choice:related"
+        },
+        "jev_trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.92,
+                  "unrelated": 0.05,
+                  "uncertain": 0.03
+                },
+                "confidence": 0.88
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c0",
+                "probabilities": {
+                  "none": 0.23,
+                  "c0": 0.77
+                },
+                "confidence": 0.54
+              }
+            },
+            "usage": {
+              "input_tokens": 1434,
+              "output_tokens": 75,
+              "cost": 6.0228e-05
+            },
+            "id": "gen-dec-1791726071-6pKcbpFsUB7lMWEJyHn8",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.92,
+                "unrelated": 0.05,
+                "uncertain": 0.03
+              },
+              "confidence": 0.88
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c0",
+              "probabilities": {
+                "none": 0.23,
+                "c0": 0.77
+              },
+              "confidence": 0.54
+            }
+          },
+          "usage": {
+            "input_tokens": 1434,
+            "output_tokens": 75,
+            "cost": 6.0228e-05
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          }
+        },
+        "faq_validation": {
+          "valid": false,
+          "reason": "no_selection"
+        },
+        "candidate_search": {
+          "reason": "candidate_found",
+          "detail": "lexical_overlap",
+          "eligible_rows": 1,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 1,
+          "selected_keys": [
+            "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          ],
+          "limit": 4
+        },
+        "faq_equivalence": {
+          "called": true,
+          "applied": false,
+          "assessment": {
+            "selected_key": null,
+            "relation": "uncertain",
+            "confidence": 0.94
+          },
+          "usage": {
+            "prompt_tokens": 829,
+            "completion_tokens": 21,
+            "total_tokens": 850
+          }
+        },
+        "routing": {
+          "branch": "ai",
+          "reason": "ai_source_selection",
+          "relevance": "related",
+          "confidence": 0.88,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "passed": true
+    },
+    {
+      "question": "Evo lăn bánh bao nhiêu",
+      "expected_hit": false,
+      "route": "none",
+      "calls_first_jev_vilao": [
+        1,
+        0
+      ],
+      "decision": {
+        "source": "ai_sources",
+        "source_error": "Evaluation intentionally stops source miss; no full catalog sent",
+        "source_selection": {
+          "status": "none",
+          "selected_ids": [],
+          "price_query": null,
+          "tool_requests": []
+        },
+        "selected_evidence": [],
+        "faq_decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 0.55,
+          "reason": "jev_choice:related"
+        },
+        "jev_trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.7,
+                  "unrelated": 0.15,
+                  "uncertain": 0.15
+                },
+                "confidence": 0.55
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "none",
+                "probabilities": {
+                  "none": 0.94,
+                  "c0": 0.06
+                },
+                "confidence": 0.88
+              }
+            },
+            "usage": {
+              "input_tokens": 1374,
+              "output_tokens": 74,
+              "cost": 5.7708e-05
+            },
+            "id": "gen-dec-1791726076-Pk5rSo4fdIbLL16SQszn",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.7,
+                "unrelated": 0.15,
+                "uncertain": 0.15
+              },
+              "confidence": 0.55
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "none",
+              "probabilities": {
+                "none": 0.94,
+                "c0": 0.06
+              },
+              "confidence": 0.88
+            }
+          },
+          "usage": {
+            "input_tokens": 1374,
+            "output_tokens": 74,
+            "cost": 5.7708e-05
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          }
+        },
+        "faq_validation": {
+          "valid": false,
+          "reason": "no_selection"
+        },
+        "candidate_search": {
+          "reason": "candidate_found",
+          "detail": "lexical_overlap",
+          "eligible_rows": 1,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 1,
+          "selected_keys": [
+            "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          ],
+          "limit": 4
+        },
+        "faq_equivalence": {
+          "called": false
+        },
+        "routing": {
+          "branch": "ai",
+          "reason": "ai_source_selection",
+          "relevance": "related",
+          "confidence": 0.55,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "passed": true
+    },
+    {
+      "question": "giá Evo và thời gian sạc",
+      "expected_hit": false,
+      "route": "none",
+      "calls_first_jev_vilao": [
+        1,
+        1
+      ],
+      "decision": {
+        "source": "ai_sources",
+        "source_error": "Evaluation intentionally stops source miss; no full catalog sent",
+        "source_selection": {
+          "status": "none",
+          "selected_ids": [],
+          "price_query": null,
+          "tool_requests": []
+        },
+        "selected_evidence": [],
+        "faq_decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 0.76,
+          "reason": "jev_choice:related"
+        },
+        "jev_trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.84,
+                  "unrelated": 0.07,
+                  "uncertain": 0.09
+                },
+                "confidence": 0.76
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "none",
+                "probabilities": {
+                  "none": 0.58,
+                  "c0": 0.42
+                },
+                "confidence": 0.16
+              }
+            },
+            "usage": {
+              "input_tokens": 1377,
+              "output_tokens": 74,
+              "cost": 5.7834e-05
+            },
+            "id": "gen-dec-1791726079-xlplpVYRb7Y2EenwukvZ",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.84,
+                "unrelated": 0.07,
+                "uncertain": 0.09
+              },
+              "confidence": 0.76
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "none",
+              "probabilities": {
+                "none": 0.58,
+                "c0": 0.42
+              },
+              "confidence": 0.16
+            }
+          },
+          "usage": {
+            "input_tokens": 1377,
+            "output_tokens": 74,
+            "cost": 5.7834e-05
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          }
+        },
+        "faq_validation": {
+          "valid": false,
+          "reason": "no_selection"
+        },
+        "candidate_search": {
+          "reason": "candidate_found",
+          "detail": "lexical_overlap",
+          "eligible_rows": 1,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 1,
+          "selected_keys": [
+            "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          ],
+          "limit": 4
+        },
+        "faq_equivalence": {
+          "called": true,
+          "applied": false,
+          "assessment": {
+            "selected_key": null,
+            "relation": "different",
+            "confidence": 0.99
+          },
+          "usage": {
+            "prompt_tokens": 791,
+            "completion_tokens": 20,
+            "total_tokens": 811
+          }
+        },
+        "routing": {
+          "branch": "ai",
+          "reason": "ai_source_selection",
+          "relevance": "related",
+          "confidence": 0.76,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "passed": true
+    },
+    {
+      "question": "câu trả lời giá Evo sai rồi",
+      "expected_hit": false,
+      "route": "none",
+      "calls_first_jev_vilao": [
+        1,
+        1
+      ],
+      "decision": {
+        "source": "ai_sources",
+        "source_error": "Evaluation intentionally stops source miss; no full catalog sent",
+        "source_selection": {
+          "status": "none",
+          "selected_ids": [],
+          "price_query": null,
+          "tool_requests": []
+        },
+        "selected_evidence": [],
+        "faq_decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 0.85,
+          "reason": "jev_choice:related"
+        },
+        "jev_trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.9,
+                  "unrelated": 0.03,
+                  "uncertain": 0.07
+                },
+                "confidence": 0.85
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c0",
+                "probabilities": {
+                  "none": 0.36,
+                  "c0": 0.64
+                },
+                "confidence": 0.28
+              }
+            },
+            "usage": {
+              "input_tokens": 1377,
+              "output_tokens": 75,
+              "cost": 5.7834e-05
+            },
+            "id": "gen-dec-1791726084-7dTvFbzbLJcJ4ihRytdl",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.9,
+                "unrelated": 0.03,
+                "uncertain": 0.07
+              },
+              "confidence": 0.85
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c0",
+              "probabilities": {
+                "none": 0.36,
+                "c0": 0.64
+              },
+              "confidence": 0.28
+            }
+          },
+          "usage": {
+            "input_tokens": 1377,
+            "output_tokens": 75,
+            "cost": 5.7834e-05
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          }
+        },
+        "faq_validation": {
+          "valid": false,
+          "reason": "no_selection"
+        },
+        "candidate_search": {
+          "reason": "candidate_found",
+          "detail": "lexical_overlap",
+          "eligible_rows": 1,
+          "excluded_private_or_blank": 0,
+          "scored_rows": 1,
+          "selected_keys": [
+            "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62"
+          ],
+          "limit": 4
+        },
+        "faq_equivalence": {
+          "called": true,
+          "applied": false,
+          "assessment": {
+            "selected_key": null,
+            "relation": "related",
+            "confidence": 0.98
+          },
+          "usage": {
+            "prompt_tokens": 791,
+            "completion_tokens": 20,
+            "total_tokens": 811
+          }
+        },
+        "routing": {
+          "branch": "ai",
+          "reason": "ai_source_selection",
+          "relevance": "related",
+          "confidence": 0.85,
+          "unrelated_min_confidence": 0.8
+        }
+      },
+      "passed": true
+    }
+  ]
+}

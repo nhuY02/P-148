@@ -1,0 +1,67 @@
+{
+  "consultation100": {
+    "cases": 100,
+    "route": {
+      "pass": 89,
+      "fail": 9,
+      "review": 2
+    },
+    "response_completed": 54,
+    "verifier_pass": 54,
+    "model_requests": 298,
+    "input_tokens": 678127,
+    "output_tokens": 17458,
+    "reasons": {
+      "verification_failed": 45,
+      "max_tool_steps": 3,
+      "invalid_tool_protocol": 1,
+      "wrong_tool_family": 9,
+      "no_tool_check_clarification_or_missing_route": 2
+    }
+  },
+  "pipeline64": {
+    "cases": 64,
+    "route": {
+      "pass": 53,
+      "fail": 8,
+      "review": 3
+    },
+    "response_completed": 52,
+    "verifier_pass": 53,
+    "model_requests": 166,
+    "input_tokens": 338433,
+    "output_tokens": 10324,
+    "reasons": {
+      "verification_failed": 11,
+      "wrong_tool_family": 8,
+      "confirmation_gate_expected_native_policy": 4,
+      "conversation_called_tools": 2,
+      "provider_or_runtime_error": 1,
+      "no_tool_check_clarification_or_missing_route": 1,
+      "max_tool_steps": 1
+    }
+  },
+  "all": {
+    "cases": 164,
+    "route": {
+      "pass": 142,
+      "fail": 17,
+      "review": 5
+    },
+    "response_completed": 106,
+    "verifier_pass": 107,
+    "model_requests": 464,
+    "input_tokens": 1016560,
+    "output_tokens": 27782,
+    "reasons": {
+      "verification_failed": 56,
+      "max_tool_steps": 4,
+      "invalid_tool_protocol": 1,
+      "wrong_tool_family": 17,
+      "no_tool_check_clarification_or_missing_route": 3,
+      "confirmation_gate_expected_native_policy": 4,
+      "conversation_called_tools": 2,
+      "provider_or_runtime_error": 1
+    }
+  }
+}

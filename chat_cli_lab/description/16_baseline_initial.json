@@ -1,0 +1,684 @@
+[
+  {
+    "case_id": "faq_same_condition",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Amio S2 hiện giá bao nhiêu?",
+        "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+        "route": "source_lookup",
+        "statuses": [
+          "grounded"
+        ],
+        "intents": [
+          "price"
+        ],
+        "source_ids": [
+          "vinfast_product_amio_s2"
+        ],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [
+            "vinfast-amio-s2"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 2.663
+      },
+      {
+        "question": "Giá Amio S2 hiện bao nhiêu?",
+        "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+        "route": "source_lookup",
+        "statuses": [
+          "grounded"
+        ],
+        "intents": [
+          "price"
+        ],
+        "source_ids": [
+          "vinfast_product_amio_s2"
+        ],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [
+            "vinfast-amio-s2"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 0.501
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": [
+      "last_route_in: observed 'source_lookup'"
+    ]
+  },
+  {
+    "case_id": "faq_changed_condition",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Amio S2 hiện giá bao nhiêu?",
+        "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+        "route": "source_lookup",
+        "statuses": [
+          "grounded"
+        ],
+        "intents": [
+          "price"
+        ],
+        "source_ids": [
+          "vinfast_product_amio_s2"
+        ],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [
+            "vinfast-amio-s2"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 0.542
+      },
+      {
+        "question": "Giá Amio S2 chưa gồm pin?",
+        "answer": "Amio S2: chưa có dữ liệu đã xác minh về giá chưa gồm pin.",
+        "route": "source_lookup",
+        "statuses": [
+          "no_evidence"
+        ],
+        "intents": [
+          "price"
+        ],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "vehicle_without_battery",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [
+            "vinfast-amio-s2"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 0.531
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "out_of_scope",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Thời tiết Bangkok ngày mai thế nào?",
+        "answer": "Mình chỉ hỗ trợ thông tin và tư vấn xe trong catalog P-148. Bạn muốn hỏi về mẫu xe nào?",
+        "route": "out_of_scope",
+        "statuses": [],
+        "intents": [],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 0.725
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "missing_fast_charge",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Amio S2 sạc nhanh DC mất mấy giờ?",
+        "answer": "Amio S2: chưa có dữ liệu đã xác minh về sạc nhanh DC cho điều kiện bạn hỏi.",
+        "route": "source_lookup",
+        "statuses": [
+          "no_evidence"
+        ],
+        "intents": [
+          "charging"
+        ],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "fast",
+          "vehicles": [
+            "vinfast-amio-s2"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 0.649
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "want_to_buy",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Tôi muốn mua xe",
+        "answer": "Bạn dự kiến ngân sách mua xe bao nhiêu và muốn trả thẳng hay trả góp? Mình sẽ lọc xe khi có mức tiền phù hợp.",
+        "route": "needs_info",
+        "statuses": [],
+        "intents": [
+          "recommendation"
+        ],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 1.347
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "do_not_want_to_buy",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Tôi không muốn mua xe",
+        "answer": "Mình hiểu bạn chưa muốn mua xe. Nếu cần, mình có thể trả lời thông tin về một mẫu xe cụ thể.",
+        "route": "no_purchase",
+        "statuses": [],
+        "intents": [],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 0.215
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "negative_price",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Giá Amio S2 là -15 triệu?",
+        "answer": "Dấu âm trước giá/số tiền chưa rõ nghĩa. Bạn muốn hỏi mức bằng, dưới mức đó, hay chênh lệch giảm? Bạn nói rõ mẫu xe và điều kiện nhé.",
+        "route": "clarify",
+        "statuses": [],
+        "intents": [],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [
+            "vinfast-amio-s2"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 0.71
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "ambiguous_speed",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "−20 km/h",
+        "answer": "Dấu âm trước tốc độ chưa rõ nghĩa. Bạn muốn hỏi mức bằng, dưới mức đó, hay chênh lệch giảm? Bạn nói rõ mẫu xe và điều kiện nhé.",
+        "route": "clarify",
+        "statuses": [],
+        "intents": [],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 0.356
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "budget_8_15_20",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Ngân sách 8 triệu, gợi ý xe",
+        "answer": "Không tìm thấy xe có giá mua gồm pin đã xác minh trong ngân sách này.",
+        "route": "computed",
+        "statuses": [
+          "no_evidence"
+        ],
+        "intents": [
+          "recommendation"
+        ],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": 8000000,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 1.063
+      },
+      {
+        "question": "Nếu lên 15 triệu thì sao?",
+        "answer": "Lựa chọn theo giá mua gồm pin; chưa đánh giá phù hợp quãng đường hoặc nhu cầu khác.\nAmio: giá mua gồm pin 11,600,000 VNĐ [1]\nAmio S: giá mua gồm pin 11,600,000 VNĐ [2]\nAmio S2: giá mua gồm pin 12,000,000 VNĐ [3]",
+        "route": "computed",
+        "statuses": [
+          "grounded"
+        ],
+        "intents": [
+          "recommendation"
+        ],
+        "source_ids": [
+          "vinfast_product_amio",
+          "vinfast_product_amio_s",
+          "vinfast_product_amio_s2"
+        ],
+        "slots": {
+          "budget_vnd": 15000000,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 0.637
+      },
+      {
+        "question": "Nếu lên 20 triệu thì sao?",
+        "answer": "Lựa chọn theo giá mua gồm pin; chưa đánh giá phù hợp quãng đường hoặc nhu cầu khác.\nAmio: giá mua gồm pin 11,600,000 VNĐ [1]\nAmio S: giá mua gồm pin 11,600,000 VNĐ [2]\nAmio S2: giá mua gồm pin 12,000,000 VNĐ [3]",
+        "route": "computed",
+        "statuses": [
+          "grounded"
+        ],
+        "intents": [
+          "recommendation"
+        ],
+        "source_ids": [
+          "vinfast_product_amio",
+          "vinfast_product_amio_s",
+          "vinfast_product_amio_s2"
+        ],
+        "slots": {
+          "budget_vnd": 20000000,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 0.618
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "income_8_month",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Lương tôi 8 triệu/tháng",
+        "answer": "Mình đã ghi nhận trong phiên: thu nhập 8,000,000 VNĐ/tháng. Bạn muốn mua trả thẳng hay trả góp?",
+        "route": "session_only",
+        "statuses": [],
+        "intents": [],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": 8000000,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 0.414
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "installment_followup",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Lương tôi 8 triệu/tháng",
+        "answer": "Mình đã ghi nhận trong phiên: thu nhập 8,000,000 VNĐ/tháng. Bạn muốn mua trả thẳng hay trả góp?",
+        "route": "session_only",
+        "statuses": [],
+        "intents": [],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": 8000000,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 0.4
+      },
+      {
+        "question": "Tôi muốn mua xe trả góp",
+        "answer": "Chưa tính chính xác tiền góp được: Data v4 thiếu điều khoản đã xác minh về công thức, lãi suất, phí đầy đủ, kỳ hạn, hiệu lực và phạm vi áp dụng. Bạn đang xem mẫu xe nào?",
+        "route": "needs_info",
+        "statuses": [],
+        "intents": [
+          "installment"
+        ],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "installment",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 1.182
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "multi_question",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Amio S2 hiện giá bao nhiêu và sạc tiêu chuẩn mất bao lâu?",
+        "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]\nAmio S2: thời gian sạc tiêu chuẩn công bố 4.5 giờ (điều kiện sạc theo Data v4) [2]",
+        "route": "multi",
+        "statuses": [
+          "grounded",
+          "grounded"
+        ],
+        "intents": [
+          "price",
+          "charging"
+        ],
+        "source_ids": [
+          "vinfast_product_amio_s2",
+          "project_clarifications_2026_10_03"
+        ],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "standard",
+          "vehicles": [
+            "vinfast-amio-s2"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 0.748
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "followup_context",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Amio S2 hiện giá bao nhiêu?",
+        "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+        "route": "source_lookup",
+        "statuses": [
+          "grounded"
+        ],
+        "intents": [
+          "price"
+        ],
+        "source_ids": [
+          "vinfast_product_amio_s2"
+        ],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [
+            "vinfast-amio-s2"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 0.39
+      },
+      {
+        "question": "Còn sạc nhanh thì mất bao lâu?",
+        "answer": "Amio S2: chưa có dữ liệu đã xác minh về sạc nhanh cho điều kiện bạn hỏi.",
+        "route": "source_lookup",
+        "statuses": [
+          "no_evidence"
+        ],
+        "intents": [
+          "charging"
+        ],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "fast",
+          "vehicles": [
+            "vinfast-amio-s2"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 0.256
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "evo_variants",
+    "mode": "offline",
+    "turns": [
+      {
+        "question": "Cho tôi danh sách các mẫu xe Evo",
+        "answer": "Các mẫu đang hoạt động mang tên Evo trong Data v4:\n- Evo [1]\n- Evo Grand [2]\n- Evo Grand Limited [3]\n- Evo Grand Lite [4]\n- Evo Grand Premia [5]\n- Evo Lite [6]\n- Evo Lite Neo [7]\nBạn muốn xem thông tin hoặc so sánh mẫu nào?",
+        "route": "source_lookup",
+        "statuses": [
+          "grounded"
+        ],
+        "intents": [
+          "variants"
+        ],
+        "source_ids": [
+          "vinfast_product_evo",
+          "vinfast_product_evo_grand",
+          "vinfast_product_evo_grand_limited",
+          "vinfast_product_evo_grand_lite",
+          "vinfast_product_evo_grand_premia",
+          "vinfast_product_evo_lite",
+          "vinfast_product_evo_lite_neo"
+        ],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [
+            "vinfast-evo"
+          ],
+          "negated_feature": false
+        },
+        "latency_ms": 0.516
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 0,
+    "simulated_writer_calls": 0,
+    "check_failures": []
+  },
+  {
+    "case_id": "jev_uncertain_simulated",
+    "mode": "simulated_jev",
+    "turns": [
+      {
+        "question": "Mẫu xe này có phù hợp không?",
+        "answer": "Mình chưa xác định được bạn muốn hỏi gì; bạn nói rõ hơn được không?",
+        "route": "jev_uncertain",
+        "statuses": [],
+        "intents": [],
+        "source_ids": [],
+        "slots": {
+          "budget_vnd": null,
+          "monthly_income_vnd": null,
+          "daily_km": null,
+          "price_type": "unspecified",
+          "price_context": "catalog_purchase",
+          "charge_type": "unspecified",
+          "vehicles": [],
+          "negated_feature": false
+        },
+        "latency_ms": 0.475
+      }
+    ],
+    "faq_items": 0,
+    "faq_storage": ":memory:",
+    "real_api_calls": 0,
+    "simulated_jev_calls": 1,
+    "simulated_writer_calls": 1,
+    "check_failures": []
+  }
+]

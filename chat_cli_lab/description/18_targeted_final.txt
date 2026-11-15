@@ -1,0 +1,37 @@
+test_all_unknown (test_tool_answers.Tools.test_all_unknown) ... ok
+test_ambiguous_same_field_not_previous (test_tool_answers.Tools.test_ambiguous_same_field_not_previous) ... ok
+test_changed_energy_fingerprint (test_tool_answers.Tools.test_changed_energy_fingerprint) ... ok
+test_changed_vehicle_drops_old_explicit_price (test_tool_answers.Tools.test_changed_vehicle_drops_old_explicit_price) ... ok
+test_cost_invalid_days (test_tool_answers.Tools.test_cost_invalid_days) ... ok
+test_cost_invalid_distance (test_tool_answers.Tools.test_cost_invalid_distance) ... ok
+test_cost_missing_no_defaults (test_tool_answers.Tools.test_cost_missing_no_defaults) ... ok
+test_cost_negative_saving (test_tool_answers.Tools.test_cost_negative_saving) ... ok
+test_expired_profile_source (test_tool_answers.Tools.test_expired_profile_source) ... ok
+test_followup_recalculates (test_tool_answers.Tools.test_followup_recalculates) ... ok
+test_income_not_down_payment (test_tool_answers.Tools.test_income_not_down_payment) ... ok
+test_installment_invalid (test_tool_answers.Tools.test_installment_invalid) ... ok
+test_installment_missing_rate (test_tool_answers.Tools.test_installment_missing_rate) ... ok
+test_installment_zero_rate (test_tool_answers.Tools.test_installment_zero_rate) ... ok
+test_missing_source_profile (test_tool_answers.Tools.test_missing_source_profile) ... ok
+test_mixed_catalog_and_tool (test_tool_answers.Tools.test_mixed_catalog_and_tool) ... ok
+test_null_comparison_not_zero (test_tool_answers.Tools.test_null_comparison_not_zero) ... ok
+test_old_faq_cannot_replace_personal_calculation (test_tool_answers.Tools.test_old_faq_cannot_replace_personal_calculation) ... ok
+test_plan_error_keeps_known_catalog (test_tool_answers.Tools.test_plan_error_keeps_known_catalog) ... ok
+test_production_provider_protocol_without_network (test_tool_answers.Tools.test_production_provider_protocol_without_network) ... ok
+test_public_mode_followup (test_tool_answers.Tools.test_public_mode_followup) ... ok
+test_real_compare_two (test_tool_answers.Tools.test_real_compare_two) ... ok
+test_real_cost (test_tool_answers.Tools.test_real_cost) ... ok
+test_real_tool_exception_retains_catalog (test_tool_answers.Tools.test_real_tool_exception_retains_catalog) ... ok
+test_review_invalid_retries_retains_data (test_tool_answers.Tools.test_review_invalid_retries_retains_data) ... ok
+test_session_json_and_no_faq (test_tool_answers.Tools.test_session_json_and_no_faq) ... ok
+test_stale_snapshot_warning_shared_core (test_tool_answers.Tools.test_stale_snapshot_warning_shared_core) ... ok
+test_two_batteries_profile (test_tool_answers.Tools.test_two_batteries_profile) ... ok
+test_unknown_side_retains_evo_not_previous (test_tool_answers.Tools.test_unknown_side_retains_evo_not_previous) ... ok
+test_unknown_tool_and_invented_refs (test_tool_answers.Tools.test_unknown_tool_and_invented_refs) ... ok
+test_writer_tamper_rejected (test_tool_answers.Tools.test_writer_tamper_rejected) ... ok
+test_wrong_profile (test_tool_answers.Tools.test_wrong_profile) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.236s
+
+OK

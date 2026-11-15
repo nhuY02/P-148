@@ -1,0 +1,223 @@
+{
+  "at_utc": "2026-10-11T08:25:06.651662+00:00",
+  "groups": [
+    {
+      "part": 1,
+      "file": "tests/test_config.py",
+      "tests": 2,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 1,
+      "file": "tests/test_contract.py",
+      "tests": 8,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 2,
+      "file": "tests/test_baseline.py",
+      "tests": 5,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 3,
+      "file": "tests/test_faq_candidates.py",
+      "tests": 5,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 4,
+      "file": "tests/test_jev_decision.py",
+      "tests": 7,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 5,
+      "file": "tests/test_faq_hit.py",
+      "tests": 10,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 6,
+      "file": "tests/test_routing.py",
+      "tests": 8,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 7,
+      "file": "tests/test_queryframe_planner.py",
+      "tests": 15,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 8,
+      "file": "tests/test_clarification_session.py",
+      "tests": 14,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 9,
+      "file": "tests/test_evidence_executor.py",
+      "tests": 20,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 10,
+      "file": "tests/test_budget_recommendation.py",
+      "tests": 16,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 11,
+      "file": "tests/test_installment_policy.py",
+      "tests": 14,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 12,
+      "file": "tests/test_grounded_writer.py",
+      "tests": 11,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 13,
+      "file": "tests/test_answer_validation.py",
+      "tests": 14,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": "13 compatibility",
+      "file": "tests/test_composition.py",
+      "tests": 10,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 14,
+      "file": "tests/test_faq_storage.py",
+      "tests": 13,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": "14 compatibility",
+      "file": "tests/test_storage_view.py",
+      "tests": 1,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 15,
+      "file": "tests/test_legacy_faq.py",
+      "tests": 9,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": "16 supplementary",
+      "file": "tests/test_context_data.py",
+      "tests": 21,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 16,
+      "file": "tests/test_evaluation16.py",
+      "tests": 5,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": "16 supplementary",
+      "file": "tests/test_evidence_relevance.py",
+      "tests": 21,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": "16 supplementary",
+      "file": "tests/test_feedback_faq.py",
+      "tests": 24,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": "16 supplementary",
+      "file": "tests/test_flow.py",
+      "tests": 25,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": "16 supplementary",
+      "file": "tests/test_session_turns.py",
+      "tests": 6,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": 18,
+      "file": "tests/test_tool_answers.py",
+      "tests": 32,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": "acceptance",
+      "file": "acceptance/test_invariants.py",
+      "tests": 25,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    },
+    {
+      "part": "acceptance",
+      "file": "acceptance/test_target_behavior.py",
+      "tests": 37,
+      "successful": true,
+      "failures": [],
+      "errors": []
+    }
+  ],
+  "successful": true,
+  "live_api_calls": 0
+}

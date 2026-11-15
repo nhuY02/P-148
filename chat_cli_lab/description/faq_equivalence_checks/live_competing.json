@@ -1,0 +1,1172 @@
+{
+  "kind": "live components; 4 controlled public FAQ seeds",
+  "total": 12,
+  "completed": 12,
+  "passed": 12,
+  "cases": [
+    {
+      "question": "Evo chạy được bao nhiêu km",
+      "expected_key": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+      "jev": {
+        "decision": {
+          "selected_key": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+          "relevance": "related",
+          "confidence": 0.97,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.88,
+                  "unrelated": 0.04,
+                  "uncertain": 0.08
+                },
+                "confidence": 0.82
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c1",
+                "probabilities": {
+                  "none": 0.02,
+                  "c0": 0,
+                  "c1": 0.98,
+                  "c2": 0,
+                  "c3": 0
+                },
+                "confidence": 0.97
+              }
+            },
+            "usage": {
+              "input_tokens": 3009,
+              "output_tokens": 99,
+              "cost": 0.000126378
+            },
+            "id": "gen-dec-1791726208-uOEmTPhtkCvwn7g1wiI7",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.88,
+                "unrelated": 0.04,
+                "uncertain": 0.08
+              },
+              "confidence": 0.82
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c1",
+              "probabilities": {
+                "none": 0.02,
+                "c0": 0,
+                "c1": 0.98,
+                "c2": 0,
+                "c3": 0
+              },
+              "confidence": 0.97
+            }
+          },
+          "usage": {
+            "input_tokens": 3009,
+            "output_tokens": 99,
+            "cost": 0.000126378
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+          "relation": "equivalent",
+          "confidence": 0.99
+        },
+        "usage": {
+          "prompt_tokens": 1747,
+          "completion_tokens": 56,
+          "total_tokens": 1803
+        }
+      },
+      "actual_key": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+      "passed": true
+    },
+    {
+      "question": "báo giá Evo",
+      "expected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+      "jev": {
+        "decision": {
+          "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+          "relevance": "related",
+          "confidence": 0.96,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.87,
+                  "unrelated": 0.03,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.8
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c0",
+                "probabilities": {
+                  "none": 0.03,
+                  "c0": 0.97,
+                  "c1": 0,
+                  "c2": 0,
+                  "c3": 0
+                },
+                "confidence": 0.96
+              }
+            },
+            "usage": {
+              "input_tokens": 3006,
+              "output_tokens": 99,
+              "cost": 0.000126252
+            },
+            "id": "gen-dec-1791726208-ngrMxQvgR9Y7gjVyIZ01",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.87,
+                "unrelated": 0.03,
+                "uncertain": 0.1
+              },
+              "confidence": 0.8
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c0",
+              "probabilities": {
+                "none": 0.03,
+                "c0": 0.97,
+                "c1": 0,
+                "c2": 0,
+                "c3": 0
+              },
+              "confidence": 0.96
+            }
+          },
+          "usage": {
+            "input_tokens": 3006,
+            "output_tokens": 99,
+            "cost": 0.000126252
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+          "relation": "equivalent",
+          "confidence": 0.98
+        },
+        "usage": {
+          "prompt_tokens": 1744,
+          "completion_tokens": 60,
+          "total_tokens": 1804
+        }
+      },
+      "actual_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+      "passed": true
+    },
+    {
+      "question": "quãng đường Evo đi được là bao nhiêu",
+      "expected_key": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+      "jev": {
+        "decision": {
+          "selected_key": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+          "relevance": "related",
+          "confidence": 0.97,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.86,
+                  "unrelated": 0.04,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.79
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c1",
+                "probabilities": {
+                  "none": 0.02,
+                  "c0": 0,
+                  "c1": 0.98,
+                  "c2": 0,
+                  "c3": 0
+                },
+                "confidence": 0.97
+              }
+            },
+            "usage": {
+              "input_tokens": 3012,
+              "output_tokens": 99,
+              "cost": 0.000126504
+            },
+            "id": "gen-dec-1791726209-T55rCSmB51Ik5NfKOxfr",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.86,
+                "unrelated": 0.04,
+                "uncertain": 0.1
+              },
+              "confidence": 0.79
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c1",
+              "probabilities": {
+                "none": 0.02,
+                "c0": 0,
+                "c1": 0.98,
+                "c2": 0,
+                "c3": 0
+              },
+              "confidence": 0.97
+            }
+          },
+          "usage": {
+            "input_tokens": 3012,
+            "output_tokens": 99,
+            "cost": 0.000126504
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+          "relation": "equivalent",
+          "confidence": 1
+        },
+        "usage": {
+          "prompt_tokens": 1749,
+          "completion_tokens": 54,
+          "total_tokens": 1803
+        }
+      },
+      "actual_key": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+      "passed": true
+    },
+    {
+      "question": "Evo Grand giá bao nhiêu",
+      "expected_key": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+      "jev": {
+        "decision": {
+          "selected_key": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+          "relevance": "related",
+          "confidence": 0.99,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.87,
+                  "unrelated": 0.03,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.8
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c2",
+                "probabilities": {
+                  "none": 0.01,
+                  "c0": 0,
+                  "c1": 0,
+                  "c2": 0.99,
+                  "c3": 0
+                },
+                "confidence": 0.99
+              }
+            },
+            "usage": {
+              "input_tokens": 3008,
+              "output_tokens": 99,
+              "cost": 0.000126336
+            },
+            "id": "gen-dec-1791726211-AsksLp2gKsT9xGNIl9PF",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.87,
+                "unrelated": 0.03,
+                "uncertain": 0.1
+              },
+              "confidence": 0.8
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c2",
+              "probabilities": {
+                "none": 0.01,
+                "c0": 0,
+                "c1": 0,
+                "c2": 0.99,
+                "c3": 0
+              },
+              "confidence": 0.99
+            }
+          },
+          "usage": {
+            "input_tokens": 3008,
+            "output_tokens": 99,
+            "cost": 0.000126336
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+          "relation": "equivalent",
+          "confidence": 0.99
+        },
+        "usage": {
+          "prompt_tokens": 1746,
+          "completion_tokens": 57,
+          "total_tokens": 1803
+        }
+      },
+      "actual_key": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+      "passed": true
+    },
+    {
+      "question": "báo giá Evo Grand",
+      "expected_key": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+      "jev": {
+        "decision": {
+          "selected_key": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+          "relevance": "related",
+          "confidence": 0.99,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.82,
+                  "unrelated": 0.04,
+                  "uncertain": 0.14
+                },
+                "confidence": 0.73
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c2",
+                "probabilities": {
+                  "none": 0.01,
+                  "c0": 0,
+                  "c1": 0,
+                  "c2": 0.99,
+                  "c3": 0
+                },
+                "confidence": 0.99
+              }
+            },
+            "usage": {
+              "input_tokens": 3007,
+              "output_tokens": 99,
+              "cost": 0.000126294
+            },
+            "id": "gen-dec-1791726211-geNL72JV7Lzf2xcQGWkp",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.82,
+                "unrelated": 0.04,
+                "uncertain": 0.14
+              },
+              "confidence": 0.73
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c2",
+              "probabilities": {
+                "none": 0.01,
+                "c0": 0,
+                "c1": 0,
+                "c2": 0.99,
+                "c3": 0
+              },
+              "confidence": 0.99
+            }
+          },
+          "usage": {
+            "input_tokens": 3007,
+            "output_tokens": 99,
+            "cost": 0.000126294
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+          "relation": "equivalent",
+          "confidence": 0.99
+        },
+        "usage": {
+          "prompt_tokens": 1745,
+          "completion_tokens": 57,
+          "total_tokens": 1802
+        }
+      },
+      "actual_key": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+      "passed": true
+    },
+    {
+      "question": "Evo bao nhiêu tiền",
+      "expected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+      "jev": {
+        "decision": {
+          "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+          "relevance": "related",
+          "confidence": 0.92,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.86,
+                  "unrelated": 0.03,
+                  "uncertain": 0.11
+                },
+                "confidence": 0.79
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c0",
+                "probabilities": {
+                  "none": 0.06,
+                  "c0": 0.94,
+                  "c1": 0,
+                  "c2": 0,
+                  "c3": 0
+                },
+                "confidence": 0.92
+              }
+            },
+            "usage": {
+              "input_tokens": 3007,
+              "output_tokens": 99,
+              "cost": 0.000126294
+            },
+            "id": "gen-dec-1791726208-GeyGV1XmkjtEGjtZxRKw",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.86,
+                "unrelated": 0.03,
+                "uncertain": 0.11
+              },
+              "confidence": 0.79
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c0",
+              "probabilities": {
+                "none": 0.06,
+                "c0": 0.94,
+                "c1": 0,
+                "c2": 0,
+                "c3": 0
+              },
+              "confidence": 0.92
+            }
+          },
+          "usage": {
+            "input_tokens": 3007,
+            "output_tokens": 99,
+            "cost": 0.000126294
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+          "relation": "equivalent",
+          "confidence": 0.98
+        },
+        "usage": {
+          "prompt_tokens": 1745,
+          "completion_tokens": 60,
+          "total_tokens": 1805
+        }
+      },
+      "actual_key": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+      "passed": true
+    },
+    {
+      "question": "Amio S2 bao nhieu tien",
+      "expected_key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d",
+      "jev": {
+        "decision": {
+          "selected_key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d",
+          "relevance": "related",
+          "confidence": 0.99,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.85,
+                  "unrelated": 0.05,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.77
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c3",
+                "probabilities": {
+                  "none": 0.01,
+                  "c0": 0,
+                  "c1": 0,
+                  "c2": 0,
+                  "c3": 0.99
+                },
+                "confidence": 0.99
+              }
+            },
+            "usage": {
+              "input_tokens": 3009,
+              "output_tokens": 99,
+              "cost": 0.000126378
+            },
+            "id": "gen-dec-1791726213-8kdsend5BCsBL37fMjLo",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.85,
+                "unrelated": 0.05,
+                "uncertain": 0.1
+              },
+              "confidence": 0.77
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c3",
+              "probabilities": {
+                "none": 0.01,
+                "c0": 0,
+                "c1": 0,
+                "c2": 0,
+                "c3": 0.99
+              },
+              "confidence": 0.99
+            }
+          },
+          "usage": {
+            "input_tokens": 3009,
+            "output_tokens": 99,
+            "cost": 0.000126378
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d",
+          "relation": "equivalent",
+          "confidence": 0.99
+        },
+        "usage": {
+          "prompt_tokens": 1747,
+          "completion_tokens": 54,
+          "total_tokens": 1801
+        }
+      },
+      "actual_key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d",
+      "passed": true
+    },
+    {
+      "question": "Evo sạc bao lâu",
+      "expected_key": null,
+      "jev": {
+        "decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 0.69,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.79,
+                  "unrelated": 0.06,
+                  "uncertain": 0.15
+                },
+                "confidence": 0.69
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "none",
+                "probabilities": {
+                  "none": 0.98,
+                  "c0": 0.01,
+                  "c1": 0.01,
+                  "c2": 0,
+                  "c3": 0
+                },
+                "confidence": 0.97
+              }
+            },
+            "usage": {
+              "input_tokens": 3008,
+              "output_tokens": 98,
+              "cost": 0.000126336
+            },
+            "id": "gen-dec-1791726214-hHMfYMDU3TmiM54jmBYH",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.79,
+                "unrelated": 0.06,
+                "uncertain": 0.15
+              },
+              "confidence": 0.69
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "none",
+              "probabilities": {
+                "none": 0.98,
+                "c0": 0.01,
+                "c1": 0.01,
+                "c2": 0,
+                "c3": 0
+              },
+              "confidence": 0.97
+            }
+          },
+          "usage": {
+            "input_tokens": 3008,
+            "output_tokens": 98,
+            "cost": 0.000126336
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": null,
+          "relation": "different",
+          "confidence": 1
+        },
+        "usage": {
+          "prompt_tokens": 1745,
+          "completion_tokens": 18,
+          "total_tokens": 1763
+        }
+      },
+      "actual_key": null,
+      "passed": true
+    },
+    {
+      "question": "giá Evo và Evo Grand",
+      "expected_key": null,
+      "jev": {
+        "decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 0.77,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.85,
+                  "unrelated": 0.05,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.77
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "none",
+                "probabilities": {
+                  "none": 0.6,
+                  "c0": 0.3,
+                  "c1": 0,
+                  "c2": 0.1,
+                  "c3": 0
+                },
+                "confidence": 0.5
+              }
+            },
+            "usage": {
+              "input_tokens": 3007,
+              "output_tokens": 98,
+              "cost": 0.000126294
+            },
+            "id": "gen-dec-1791726214-5d7CUv0CkCXlfhbUqOq3",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.85,
+                "unrelated": 0.05,
+                "uncertain": 0.1
+              },
+              "confidence": 0.77
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "none",
+              "probabilities": {
+                "none": 0.6,
+                "c0": 0.3,
+                "c1": 0,
+                "c2": 0.1,
+                "c3": 0
+              },
+              "confidence": 0.5
+            }
+          },
+          "usage": {
+            "input_tokens": 3007,
+            "output_tokens": 98,
+            "cost": 0.000126294
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": null,
+          "relation": "uncertain",
+          "confidence": 0.99
+        },
+        "usage": {
+          "prompt_tokens": 1745,
+          "completion_tokens": 21,
+          "total_tokens": 1766
+        }
+      },
+      "actual_key": null,
+      "passed": true
+    },
+    {
+      "question": "báo giá Amio S2",
+      "expected_key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d",
+      "jev": {
+        "decision": {
+          "selected_key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d",
+          "relevance": "related",
+          "confidence": 0.99,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.85,
+                  "unrelated": 0.05,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.77
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "c3",
+                "probabilities": {
+                  "none": 0.01,
+                  "c0": 0,
+                  "c1": 0,
+                  "c2": 0,
+                  "c3": 0.99
+                },
+                "confidence": 0.99
+              }
+            },
+            "usage": {
+              "input_tokens": 3009,
+              "output_tokens": 99,
+              "cost": 0.000126378
+            },
+            "id": "gen-dec-1791726214-XFkgGNqWamICSCZWkAUZ",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.85,
+                "unrelated": 0.05,
+                "uncertain": 0.1
+              },
+              "confidence": 0.77
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "c3",
+              "probabilities": {
+                "none": 0.01,
+                "c0": 0,
+                "c1": 0,
+                "c2": 0,
+                "c3": 0.99
+              },
+              "confidence": 0.99
+            }
+          },
+          "usage": {
+            "input_tokens": 3009,
+            "output_tokens": 99,
+            "cost": 0.000126378
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d",
+          "relation": "equivalent",
+          "confidence": 0.99
+        },
+        "usage": {
+          "prompt_tokens": 1747,
+          "completion_tokens": 54,
+          "total_tokens": 1801
+        }
+      },
+      "actual_key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d",
+      "passed": true
+    },
+    {
+      "question": "Evo đi 2 pin được bao xa",
+      "expected_key": null,
+      "jev": {
+        "decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 0.77,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.85,
+                  "unrelated": 0.05,
+                  "uncertain": 0.1
+                },
+                "confidence": 0.77
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "none",
+                "probabilities": {
+                  "none": 0.65,
+                  "c0": 0,
+                  "c1": 0.35,
+                  "c2": 0,
+                  "c3": 0
+                },
+                "confidence": 0.56
+              }
+            },
+            "usage": {
+              "input_tokens": 3010,
+              "output_tokens": 98,
+              "cost": 0.00012642
+            },
+            "id": "gen-dec-1791726217-HrGvsYbbl1wSdGv0Cw8f",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.85,
+                "unrelated": 0.05,
+                "uncertain": 0.1
+              },
+              "confidence": 0.77
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "none",
+              "probabilities": {
+                "none": 0.65,
+                "c0": 0,
+                "c1": 0.35,
+                "c2": 0,
+                "c3": 0
+              },
+              "confidence": 0.56
+            }
+          },
+          "usage": {
+            "input_tokens": 3010,
+            "output_tokens": 98,
+            "cost": 0.00012642
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": null,
+          "relation": "different",
+          "confidence": 1
+        },
+        "usage": {
+          "prompt_tokens": 1748,
+          "completion_tokens": 18,
+          "total_tokens": 1766
+        }
+      },
+      "actual_key": null,
+      "passed": true
+    },
+    {
+      "question": "Evo lăn bánh bao nhiêu",
+      "expected_key": null,
+      "jev": {
+        "decision": {
+          "selected_key": null,
+          "relevance": "related",
+          "confidence": 0.59,
+          "reason": "jev_choice:related"
+        },
+        "trace": {
+          "raw_response": {
+            "model": "typesafe/jev-1.13-20260917",
+            "answers": {
+              "relevance": {
+                "type": "choice",
+                "choice": "related",
+                "probabilities": {
+                  "related": 0.73,
+                  "unrelated": 0.08,
+                  "uncertain": 0.19
+                },
+                "confidence": 0.59
+              },
+              "selected_key": {
+                "type": "choice",
+                "choice": "none",
+                "probabilities": {
+                  "none": 0.5,
+                  "c0": 0.15,
+                  "c1": 0.34,
+                  "c2": 0,
+                  "c3": 0.01
+                },
+                "confidence": 0.37
+              }
+            },
+            "usage": {
+              "input_tokens": 3009,
+              "output_tokens": 98,
+              "cost": 0.000126378
+            },
+            "id": "gen-dec-1791726216-I4JkKPqrVlNgnVVQprBz",
+            "provider": "TypeSafe"
+          },
+          "answers": {
+            "relevance": {
+              "type": "choice",
+              "choice": "related",
+              "probabilities": {
+                "related": 0.73,
+                "unrelated": 0.08,
+                "uncertain": 0.19
+              },
+              "confidence": 0.59
+            },
+            "selected_key": {
+              "type": "choice",
+              "choice": "none",
+              "probabilities": {
+                "none": 0.5,
+                "c0": 0.15,
+                "c1": 0.34,
+                "c2": 0,
+                "c3": 0.01
+              },
+              "confidence": 0.37
+            }
+          },
+          "usage": {
+            "input_tokens": 3009,
+            "output_tokens": 98,
+            "cost": 0.000126378
+          },
+          "candidate_options": {
+            "c0": "8af427b8fcdf4d69ac5a758fb1c8a94ba2f3f01700f051e142176d3e5be70a62",
+            "c1": "7ffcfacc0686c5b41379ec8243c8b29c74673bf6f637463f4babd821564dbe8b",
+            "c2": "1686a54b897d68d5ffd38a8a9588fe82229c2a66da144def0cfb2583a1cad38f",
+            "c3": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+          }
+        }
+      },
+      "ai": {
+        "assessment": {
+          "selected_key": null,
+          "relation": "uncertain",
+          "confidence": 0.98
+        },
+        "usage": {
+          "prompt_tokens": 1747,
+          "completion_tokens": 21,
+          "total_tokens": 1768
+        }
+      },
+      "actual_key": null,
+      "passed": true
+    }
+  ]
+}

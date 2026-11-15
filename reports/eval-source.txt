@@ -1,0 +1,1190 @@
+#
+Nhóm
+Câu hỏi / tình huống
+1
+Khám phá nhu cầu
+Tôi đang muốn đổi từ xe xăng sang xe điện, bên bạn có những mẫu nào?
+2
+Khám phá nhu cầu
+Tôi chưa biết nên mua xe nào, bạn tư vấn giúp tôi được không?
+3
+Khám phá nhu cầu
+Tôi đi làm mỗi ngày khoảng 25 km, nên chọn xe nào?
+4
+Khám phá nhu cầu
+Tôi có khoảng 20 triệu, có xe điện nào ổn không?
+5
+Khám phá nhu cầu
+Ngân sách của tôi khoảng 30 triệu, đi làm 35 km/ngày và sạc được ở nhà.
+6
+Khám phá nhu cầu
+Tôi là sinh viên, chủ yếu đi học và đi chơi gần, nên mua mẫu nào?
+7
+Khám phá nhu cầu
+Tôi cần xe để chạy giao hàng, đi khá nhiều mỗi ngày.
+8
+Khám phá nhu cầu
+Nhà tôi không có chỗ sạc thuận tiện thì có nên mua xe điện không?
+9
+Khám phá nhu cầu
+Tôi thấp người, có mẫu nào dễ đi hơn không?
+10
+Khám phá nhu cầu
+Tôi thường chở thêm một người, nên chọn xe nào?
+11
+Catalog
+Hiện tại bên mình có bao nhiêu mẫu xe máy điện?
+12
+Catalog
+Liệt kê tất cả các mẫu xe hiện có cho tôi.
+13
+Catalog
+Trong các mẫu đang bán, mẫu nào rẻ nhất?
+14
+Catalog
+Có mẫu nào dưới 20 triệu không?
+15
+Catalog
+Có mẫu nào khoảng 25–30 triệu không?
+16
+Thông số
+Evo giá bao nhiêu?
+17
+Thông số
+Kinet đi được bao xa mỗi lần sạc?
+18
+Thông số
+Feliz II mất bao lâu để sạc?
+19
+Thông số
+Pin của Evo là loại gì?
+20
+Thông số
+Viper có những tính năng gì đáng chú ý?
+21
+Thông số
+ZGoo có phù hợp để đi làm hằng ngày không?
+22
+Thông số
+Flazz Max có điểm gì nổi bật?
+23
+Thông số
+Evo Grand Limited khác Evo thường ở điểm nào?
+24
+Thông số
+Xe nào trong catalog có quãng đường đi được xa nhất?
+25
+Thông số
+Xe nào có giá thấp nhưng quãng đường vẫn ổn?
+26
+Recommendation
+Nếu là bạn, với 30 triệu và đi 30 km/ngày thì bạn sẽ chọn xe nào? Vì sao?
+27
+Recommendation
+Tôi muốn tiết kiệm tiền nhất có thể nhưng vẫn đủ đi làm 20 km/ngày.
+28
+Recommendation
+Tôi sẵn sàng chi thêm nếu đổi lại được quãng đường tốt hơn.
+29
+Recommendation
+Tôi ưu tiên xe ít phải sạc, ngân sách không quá 35 triệu.
+30
+Recommendation
+Tôi không quan tâm mẫu rẻ nhất, tôi muốn lựa chọn cân bằng nhất.
+31
+Recommendation
+Tôi đang phân vân giữa Evo và Feliz, bạn nghiêng về xe nào trong trường hợp của tôi?
+32
+Recommendation
+Với nhu cầu đi học 15 km/ngày, có nhất thiết phải mua mẫu hơn 25 triệu không?
+33
+Recommendation
+Tôi muốn mua một chiếc dùng vài năm, nên ưu tiên tiêu chí nào?
+34
+Recommendation
+Tôi sợ mua xe rẻ rồi nhanh thấy thiếu nhu cầu. Có nên cố thêm tiền không?
+35
+Recommendation
+Nếu tôi tăng ngân sách từ 25 lên 30 triệu thì có lựa chọn nào đáng hơn rõ rệt không?
+36
+So sánh
+So sánh Evo và Feliz II giúp tôi.
+37
+So sánh
+So sánh hai mẫu phù hợp nhất với ngân sách 30 triệu.
+38
+So sánh
+Xe A rẻ hơn nhưng xe B đi xa hơn, theo nhu cầu đi làm 30 km/ngày thì khác biệt đó có đáng tiền không?
+39
+So sánh
+Nếu ưu tiên chi phí ban đầu thì nên chọn mẫu nào, còn nếu ưu tiên quãng đường thì mẫu nào?
+40
+So sánh
+Tôi muốn bạn nói thẳng trade-off của hai xe, đừng chỉ liệt kê thông số.
+41
+Chi phí
+Đi xe điện có thực sự rẻ hơn xe xăng không?
+42
+Chi phí
+Tôi đi 30 km/ngày thì một tháng tốn khoảng bao nhiêu tiền điện?
+43
+Chi phí
+So chi phí một tháng giữa xe điện và xe xăng cho tôi.
+44
+Chi phí
+Nếu giá điện tăng thì xe điện còn tiết kiệm không?
+45
+Chi phí
+Tôi đi ít, chỉ 10 km/ngày, mua xe điện có còn đáng không?
+46
+Sạc
+Tôi ở chung cư thì việc sạc xe có bất tiện không?
+47
+Sạc
+Nếu tôi quên sạc qua đêm thì hôm sau có đủ đi làm không?
+48
+Sạc
+Có nên sạc mỗi ngày không?
+49
+Chính sách
+Xe được bảo hành như thế nào?
+50
+Chính sách
+Pin có được bảo hành riêng không?
+51
+Chính sách
+Nếu xe gặp lỗi thì tôi phải mang đi đâu?
+52
+Chính sách
+Nếu thông tin bảo hành bạn không chắc thì bạn xử lý thế nào?
+53
+Trả góp
+Tôi có 10 triệu trả trước, phần còn lại trả góp được không?
+54
+Trả góp
+Nếu trả góp 12 tháng thì mỗi tháng khoảng bao nhiêu?
+55
+Cửa hàng / CTA
+Tôi muốn xem xe trực tiếp, cửa hàng gần tôi nhất ở đâu?
+56
+Cửa hàng / CTA
+Tôi thấy Evo khá hợp rồi, bước tiếp theo tôi nên làm gì?
+57
+Cửa hàng / CTA
+Nếu tôi muốn đặt cọc thì quy trình thế nào?
+58
+Cửa hàng / CTA
+Tôi vẫn hơi phân vân, bạn có thể giúp tôi chốt giữa 2 mẫu cuối không?
+59
+Phản biện
+Xe điện có thật sự đáng mua hơn xe xăng không, hay chỉ là quảng cáo?
+60
+Phản biện
+Điều gì có thể khiến tôi hối hận sau khi mua xe điện?
+
+
+Hiện tại, tôi không tìm thấy mẫu xe điện nào phù hợp trong dữ liệu đã xác minh. Bạn có thể liên hệ với VinFast Huy Hiệu qua số điện thoại 0795129999 để được hỗ trợ thêm. Bạn cũng có thể tham khảo thông tin tại [đây](https://xemaydienvinfast.vn/he-thong-cua-hang/).
+
+Tôi có thể gợi ý cho bạn một số mẫu xe điện phù hợp. Dưới đây là ba lựa chọn: 1. **Amio S2**: Giá 12.000.000 VNĐ, tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: Giá 13.300.000 VNĐ, tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: Giá 17.300.000 VNĐ (kèm pin), tầm hoạt động tiêu chuẩn 85 km. Nếu bạn có ngân sách hoặc quãng đường cụ thể, tôi có thể tư vấn chính xác hơn. Bạn có thể cho tôi biết thêm thông tin không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+Với quãng đường đi làm hàng ngày khoảng 25 km, bạn có thể tham khảo các lựa chọn sau: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km, đáp ứng tốt cho nhu cầu của bạn. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km, cũng phù hợp với quãng đường của bạn. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động tiêu chuẩn 85 km, thoải mái cho cả đi về. Trong số này, **Amio S2** là lựa chọn tốt nhất vì giá cả hợp lý và tầm hoạt động đủ cho quãng đường đi về. Bạn có cần thêm thông tin gì không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+
+Với ngân sách khoảng 20 triệu, bạn có thể tham khảo một số xe điện sau: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động tiêu chuẩn 85 km. Đây là những gợi ý sơ bộ, bạn có nhu cầu về quãng đường đi lại hay chỗ sạc không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+Dựa trên ngân sách và quãng đường bạn cung cấp, tôi gợi ý một số xe điện phù hợp như sau: 1. **Feliz 2025**: 26.000.000 VNĐ; tầm hoạt động tiêu chuẩn 134 km, tối đa 262 km. Xe này hoàn toàn đáp ứng quãng đường đi làm của bạn. 2. **Evo Grand Limited**: 29.900.000 VNĐ; tầm hoạt động tiêu chuẩn 134 km, tối đa 262 km. Cũng phù hợp với nhu cầu của bạn. 3. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km, tối đa 70 km. Xe này không đủ cho quãng đường đi về. Trong số này, **Feliz 2025** là lựa chọn tốt nhất cho bạn vì tầm hoạt động đủ để đáp ứng quãng đường đi làm hàng ngày. Bạn có cần thêm thông tin gì không?
+electric_scooter
+VinFast Feliz 2025
+Thông tin lấy từ catalog xe đã xác minh.
+26.000.000 ₫ Giá theo catalog
+134 kmtầm hoạt động tiêu chuẩn2.4 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Evo Grand Limited
+Thông tin lấy từ catalog xe đã xác minh.
+29.900.000 ₫ Giá theo catalog
+134 kmtầm hoạt động tiêu chuẩn2.4 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+Dựa trên nhu cầu của bạn, tôi gợi ý ba mẫu xe điện phù hợp: 1. **Amio S2**: Giá 12.000.000 VNĐ, tầm hoạt động tiêu chuẩn 65 km. Phù hợp cho việc đi học và đi chơi gần. 2. **ZGoo**: Giá 13.300.000 VNĐ, tầm hoạt động tiêu chuẩn 70 km. Cũng là lựa chọn tốt cho quãng đường ngắn. 3. **Flazz Max**: Giá 17.300.000 VNĐ (kèm pin), tầm hoạt động tiêu chuẩn 85 km. Nếu bạn cần quãng đường xa hơn một chút. Nếu bạn cần một lựa chọn tiết kiệm và đủ cho nhu cầu đi lại gần, **Amio S2** là sự lựa chọn tốt nhất. Bạn có cần thêm thông tin gì không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+Dựa trên nhu cầu giao hàng của bạn, tôi gợi ý một số xe phù hợp như sau: 1. **Amio S2**: Giá 12.000.000 VNĐ, tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: Giá 13.300.000 VNĐ, tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: Giá 17.300.000 VNĐ (kèm pin), tầm hoạt động tiêu chuẩn 85 km. Nếu bạn có ngân sách hoặc quãng đường cụ thể, hãy cho tôi biết để tư vấn tốt hơn!
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+có thông số tải trọng được xác minh
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+có thông số tải trọng được xác minh
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+có thông số tải trọng được xác minh
+
+Nếu nhà bạn không có chỗ sạc thuận tiện, việc sử dụng xe điện có thể gặp khó khăn. Bạn có thể xem xét các lựa chọn như sạc tại các trạm sạc công cộng hoặc tìm hiểu về các giải pháp sạc khác. Nếu bạn cần thêm thông tin về xe điện hoặc chính sách sạc, mình có thể hỗ trợ!
+
+Hiện tại, tôi chưa có thông tin cụ thể về chiều cao ghế ngồi của các mẫu xe. Tuy nhiên, bạn có thể tham khảo các mẫu xe sau đây, chúng đều có thiết kế nhỏ gọn và dễ điều khiển: 1. **Amio S2**: Giá 12.000.000 VNĐ, tầm hoạt động 65 km. 2. **ZGoo**: Giá 13.300.000 VNĐ, tầm hoạt động 70 km. 3. **Flazz Max**: Giá 17.300.000 VNĐ, tầm hoạt động 85 km (kèm pin). Nếu bạn có nhu cầu cụ thể hơn về quãng đường đi hoặc ngân sách, tôi có thể tư vấn thêm!
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+Nếu bạn thường chở thêm một người, tôi gợi ý bạn nên xem xét xe ZGoo. Xe này có tầm hoạt động tiêu chuẩn 70 km và giá 13.300.000 VNĐ, phù hợp cho việc di chuyển hàng ngày. Ngoài ra, bạn cũng có thể tham khảo thêm Amio S2 với tầm hoạt động 65 km và giá 12.000.000 VNĐ, hoặc Flazz Max với tầm hoạt động 85 km và giá 17.300.000 VNĐ (kèm pin). Bạn có cần thêm thông tin gì không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+Hiện tại, tôi không tìm thấy thông tin về mẫu xe máy điện nào trong dữ liệu đã xác minh. Bạn có thể liên hệ với VinFast Huy Hiệu qua số điện thoại 0795129999 để được hỗ trợ thêm.
+
+Tôi không tìm thấy thông tin về các mẫu xe hiện có trong dữ liệu đã xác minh. Bạn có thể liên hệ với VinFast Huy Hiệu qua số điện thoại 0795129999 để được hỗ trợ chi tiết hơn.
+
+Hiện tại, tôi không tìm thấy mẫu xe nào phù hợp trong dữ liệu đã xác minh. Bạn có thể liên hệ với VinFast Huy Hiệu qua số điện thoại 0795129999 để được hỗ trợ thêm.
+
+Có, dưới 20 triệu bạn có thể tham khảo các mẫu xe sau: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động tiêu chuẩn 85 km. Bạn có cần thêm thông tin gì về các mẫu xe này không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+Hiện tại, tôi không có thông tin về mẫu xe nào trong khoảng giá 25–30 triệu. Tuy nhiên, bạn có thể tham khảo các mẫu xe dưới 25 triệu như sau: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động tiêu chuẩn 85 km. Nếu bạn có ngân sách cụ thể hoặc nhu cầu về quãng đường, tôi có thể tư vấn thêm!
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+Xe Evo có giá 18.800.000 VNĐ, chưa kèm pin. Nếu bạn muốn mua kèm pin, giá sẽ là 24.100.000 VNĐ.
+
+Kinet có tầm hoạt động tiêu chuẩn là 145 km mỗi lần sạc.
+
+Xin lỗi, tôi chưa xác minh được thông tin về thời gian sạc của xe Feliz II. Nếu bạn cần thêm thông tin khác, hãy cho tôi biết nhé!
+
+Xin lỗi, tôi chưa xác minh được thông tin về loại pin của xe Evo. Nếu bạn cần thêm thông tin khác, hãy cho tôi biết!
+
+Xin lỗi, hiện tại tôi chưa có thông tin chi tiết về các tính năng của xe Viper. Tuy nhiên, tôi có thể cung cấp cho bạn một số thông tin cơ bản như giá và tầm hoạt động. Bạn có muốn biết thêm về giá cả và tầm hoạt động không?
+
+ZGoo có tầm hoạt động tiêu chuẩn 70 km, phù hợp cho việc đi làm hằng ngày nếu quãng đường đi và về không vượt quá khoảng 35 km một chiều. Nếu bạn thường xuyên di chuyển trong khoảng này, ZGoo sẽ là lựa chọn tốt cho bạn. Bạn có cần thêm thông tin gì không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+Flazz Max có tầm hoạt động tiêu chuẩn lên đến 85 km và tốc độ tối đa 49 km/h. Đây là một lựa chọn phù hợp cho những chuyến đi ngắn trong thành phố. Tuy nhiên, giá chưa kèm pin là 12.500.000 VNĐ, và giá kèm pin là 17.300.000 VNĐ. Nếu bạn cần thêm thông tin, hãy cho tôi biết nhé!
+
+Mình chưa có thông tin chi tiết để so sánh Evo Grand Limited và Evo thường. Tính năng so sánh đang được hoàn thiện. Nếu bạn cần thêm thông tin cụ thể, mình sẽ hỗ trợ khi có dữ liệu.
+
+Hiện tại, mình không tìm thấy mẫu xe nào trong dữ liệu đã xác minh. Bạn có thể liên hệ với VinFast Huy Hiệu qua số 0795129999 để được hỗ trợ thêm.
+
+Mình có một số gợi ý cho bạn về xe có giá thấp nhưng quãng đường hoạt động ổn: 1. **Amio S2**: Giá 12.000.000 VNĐ, tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: Giá 13.300.000 VNĐ, tầm hoạt động tiêu chuẩn 70 km. Nếu bạn cần thêm thông tin về ngân sách hoặc quãng đường cụ thể, hãy cho mình biết nhé!
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+
+Nếu là tôi, với ngân sách 30 triệu và quãng đường 30 km/ngày, tôi sẽ chọn xe Amio S2. Xe này có giá 12 triệu VNĐ và tầm hoạt động tiêu chuẩn là 65 km, đủ để đáp ứng quãng đường đi về trong ngày. Ngoài Amio S2, bạn cũng có thể xem xét ZGoo với tầm hoạt động 70 km và giá 13,3 triệu VNĐ, hoặc Flazz Max với tầm hoạt động 85 km và giá 17,3 triệu VNĐ (kèm pin). Tuy nhiên, Amio S2 là lựa chọn tốt nhất cho ngân sách và nhu cầu của bạn.
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+
+
+Dựa trên nhu cầu của bạn, tôi gợi ý 3 xe điện phù hợp: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km, đủ cho quãng đường đi về 20 km/ngày. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km, cũng đáp ứng tốt cho nhu cầu của bạn. 3. **Flazz Max**: 17.300.000 VNĐ; tầm hoạt động tiêu chuẩn 85 km, nhưng giá cao hơn. Trong số này, **Amio S2** là lựa chọn tiết kiệm nhất cho bạn. Bạn có cần thêm thông tin gì không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+
+
+Dựa trên thông tin hiện có, tôi gợi ý bạn xem xét các mẫu xe sau: 1. **Flazz Max**: 17.300.000 VNĐ (kèm pin), tầm hoạt động tiêu chuẩn 85 km. 2. **ZGoo**: 13.300.000 VNĐ, tầm hoạt động tiêu chuẩn 70 km. 3. **Amio S2**: 12.000.000 VNĐ, tầm hoạt động tiêu chuẩn 65 km. Nếu bạn cần quãng đường tốt hơn, **Flazz Max** là lựa chọn hàng đầu với tầm hoạt động 85 km. Bạn có thể cho tôi biết thêm về quãng đường bạn thường đi để tôi tư vấn chính xác hơn không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+
+Với ngân sách không quá 35 triệu và ưu tiên xe ít phải sạc, tôi gợi ý bạn xem xét: 1. **Flazz Max**: 17.300.000 VNĐ (kèm pin), tầm hoạt động tiêu chuẩn 85 km. 2. **ZGoo**: 13.300.000 VNĐ, tầm hoạt động tiêu chuẩn 70 km. 3. **Amio S2**: 12.000.000 VNĐ, tầm hoạt động tiêu chuẩn 65 km. Trong số này, **Flazz Max** có tầm hoạt động tốt nhất với 85 km, giúp bạn ít phải sạc hơn. Bạn có cần thêm thông tin gì về các mẫu xe này không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+
+
+Dựa trên yêu cầu của bạn, lựa chọn cân bằng nhất là **Flazz Max** với giá 17.300.000 VNĐ (kèm pin) và tầm hoạt động tiêu chuẩn 85 km. Xe này cung cấp quãng đường tốt, giúp bạn ít phải sạc hơn, đồng thời vẫn nằm trong ngân sách của bạn. Nếu bạn cần thêm thông tin về xe này hoặc có câu hỏi khác, hãy cho tôi biết nhé!
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+
+
+Hiện tại, tôi chưa có thông tin cụ thể về hai mẫu xe Evo và Feliz để so sánh. Bạn có thể cho tôi biết thêm về nhu cầu sử dụng của bạn, như quãng đường bạn thường đi hoặc ngân sách dự kiến? Điều này sẽ giúp tôi tư vấn tốt hơn.
+
+Với nhu cầu đi học 15 km/ngày, bạn không cần phải mua mẫu xe hơn 25 triệu. Dưới đây là một số gợi ý xe phù hợp với ngân sách của bạn: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km, đáp ứng quãng đường hằng ngày của bạn. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km, cũng phù hợp với nhu cầu. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động tiêu chuẩn 85 km, thoải mái cho quãng đường đi về. Bạn có thể chọn một trong những mẫu này mà không cần vượt quá ngân sách của mình. Bạn có cần thêm thông tin gì không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+
+
+Khi mua xe điện để sử dụng vài năm, bạn nên ưu tiên các tiêu chí sau: 1. **Tầm hoạt động**: Chọn xe có tầm hoạt động đủ để đáp ứng nhu cầu đi lại hàng ngày, tránh tình trạng hết pin giữa chừng. 2. **Chất lượng và độ bền**: Tìm hiểu về thương hiệu và đánh giá của người dùng về độ bền của xe. 3. **Chi phí bảo trì và sửa chữa**: Xem xét chi phí bảo trì, thay thế linh kiện và dịch vụ hậu mãi. 4. **Tiện ích và tính năng**: Các tính năng như hệ thống an toàn, kết nối thông minh, và khả năng sạc nhanh cũng rất quan trọng. Nếu bạn cần thêm thông tin về các mẫu xe cụ thể, hãy cho tôi biết nhé!
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+
+
+Nếu bạn lo lắng về việc mua xe rẻ sẽ không đáp ứng đủ nhu cầu trong tương lai, việc cân nhắc thêm tiền là hợp lý. Một chiếc xe có tầm hoạt động lớn hơn và nhiều tính năng hơn có thể mang lại sự thoải mái và tiện lợi hơn trong thời gian dài. Tuy nhiên, bạn cũng nên xem xét ngân sách của mình và nhu cầu thực tế. Nếu bạn chỉ cần xe cho quãng đường ngắn, một mẫu xe như Amio S2 hoặc ZGoo có thể vẫn đủ dùng. Nếu bạn có kế hoạch di chuyển nhiều hơn trong tương lai, có thể đầu tư vào một mẫu xe như Flazz Max với tầm hoạt động lớn hơn. Bạn có muốn biết thêm thông tin về các mẫu xe cụ thể không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+
+
+Với ngân sách tăng lên 30 triệu, bạn vẫn có thể chọn các mẫu xe đã đề xuất trước đó, nhưng không có mẫu nào mới trong khoảng ngân sách này. Dưới đây là các lựa chọn hiện tại: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động 65 km. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động 70 km. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động 85 km. Cả ba mẫu xe này đều nằm trong ngân sách của bạn và đáp ứng nhu cầu đi lại hàng ngày. Nếu bạn muốn một chiếc xe có tầm hoạt động lớn hơn, Flazz Max là lựa chọn tốt nhất trong số này. Nếu bạn cần thêm thông tin hoặc có câu hỏi khác, hãy cho tôi biết nhé!
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+
+
+Hiện tại, mình đã tìm thấy thông tin về hai mẫu xe là Evo và Feliz II. Tuy nhiên, tính năng so sánh chi tiết vẫn đang được hoàn thiện, nên mình chưa thể cung cấp thông tin cụ thể về các tiêu chí so sánh giữa hai xe này. Nếu bạn cần thêm thông tin nào khác, hãy cho mình biết nhé!
+
+Hiện tại, mình chưa có thông tin cụ thể về các mẫu xe phù hợp với ngân sách 30 triệu. Bạn có thể cho mình biết thêm về mục đích sử dụng xe (như đi làm, đi chơi,...) hoặc quãng đường bạn thường di chuyển không? Điều này sẽ giúp mình tư vấn tốt hơn cho bạn!
+
+Nếu bạn đi làm với quãng đường 30 km/ngày (15 km một chiều), thì xe B có khả năng đi xa hơn sẽ mang lại lợi thế lớn hơn trong việc không cần sạc thường xuyên. Tuy nhiên, nếu xe A rẻ hơn và đáp ứng đủ nhu cầu di chuyển của bạn, thì bạn có thể tiết kiệm chi phí ban đầu. Tóm lại, nếu bạn thường xuyên di chuyển xa hơn hoặc muốn linh hoạt hơn trong việc sử dụng, xe B có thể đáng giá hơn. Ngược lại, nếu bạn chỉ cần di chuyển trong khoảng 30 km/ngày, xe A có thể là lựa chọn hợp lý hơn về mặt tài chính. Bạn có muốn biết thêm thông tin về các mẫu xe cụ thể không?
+
+Để tư vấn chính xác hơn, bạn có thể cho biết ngân sách dự kiến của bạn là bao nhiêu và quãng đường bạn thường di chuyển là bao xa không?
+
+Hiện tại, tôi chưa có thông tin cụ thể về các mẫu xe để so sánh. Bạn có thể cho biết ít nhất hai mẫu xe mà bạn đang quan tâm để tôi có thể giúp bạn so sánh?
+
+Đi xe điện thường tiết kiệm chi phí hơn so với xe xăng, đặc biệt là về chi phí nhiên liệu và bảo trì. Xe điện có chi phí sạc thấp hơn so với giá xăng, và ít phải bảo trì hơn do có ít bộ phận chuyển động. Tuy nhiên, chi phí ban đầu của xe điện có thể cao hơn. Bạn có muốn biết thêm về một mẫu xe điện cụ thể không?
+
+Để ước tính chi phí điện cho xe điện, bạn cần cho biết mẫu xe cụ thể trong catalog và thông tin về sạc tại nhà hoặc sạc công cộng. Bạn có thể cung cấp thêm thông tin để tôi giúp bạn tính toán chính xác hơn không?
+
+Để so sánh chi phí một tháng giữa xe điện và xe xăng, tôi cần biết giá xăng hiện tại và mức tiêu thụ nhiên liệu của xe xăng bạn đang xem xét. Đồng thời, bạn cũng cần cho biết mẫu xe điện để tính toán chi phí điện. Bạn có thể cung cấp thêm thông tin không?
+
+Nếu giá điện tăng, chi phí sử dụng xe điện sẽ tăng theo, nhưng xe điện vẫn thường tiết kiệm hơn so với xe xăng trong nhiều trường hợp. Tuy nhiên, mức độ tiết kiệm sẽ phụ thuộc vào mức tăng giá điện và giá xăng tại thời điểm đó. Bạn có muốn biết thêm về một mẫu xe điện cụ thể để tính toán chi phí không?
+
+Đi 10 km/ngày là quãng đường khá ngắn, và xe điện vẫn có thể là lựa chọn hợp lý. Chi phí sạc cho quãng đường này thường thấp hơn so với chi phí xăng cho cùng quãng đường. Tuy nhiên, bạn cũng cần xem xét giá mua xe và các yếu tố khác như chỗ sạc. Bạn có muốn tôi gợi ý một số mẫu xe điện phù hợp không?
+
+Việc sạc xe ở chung cư có thể gặp một số bất tiện, như không có chỗ sạc riêng hoặc phải sử dụng sạc công cộng. Tuy nhiên, nhiều chung cư hiện nay đã bắt đầu lắp đặt trạm sạc cho cư dân. Bạn có thể kiểm tra xem chung cư của bạn có hỗ trợ sạc xe điện không. Nếu cần, tôi có thể gợi ý một số mẫu xe điện phù hợp với nhu cầu của bạn.
+
+Nếu bạn quên sạc qua đêm, điều đó phụ thuộc vào mức pin còn lại và quãng đường bạn cần đi. Với quãng đường 10 km/ngày, nếu pin còn đủ, bạn có thể vẫn đi làm được. Tuy nhiên, nếu pin gần hết, bạn có thể không đủ năng lượng. Bạn có muốn biết thêm về dung lượng pin của một mẫu xe điện cụ thể không?
+
+Sạc mỗi ngày là một thói quen tốt, đặc biệt nếu bạn sử dụng xe thường xuyên. Tuy nhiên, bạn nên duy trì pin trên khoảng 20% và không sạc khi pin quá nóng. Nếu bạn sạc đầy định kỳ ít nhất một lần mỗi tháng, điều này sẽ giúp bảo vệ và duy trì hiệu suất pin tốt hơn. Bạn có cần thêm thông tin về cách sạc pin không?
+
+Xe được bảo hành khi đã được kích hoạt bảo hành trên hệ thống VinFast và đáp ứng các điều khoản trong Sổ bảo hành. Khách hàng cần lưu giữ hồ sơ, phiếu thu hoặc hóa đơn sửa chữa, thay thế phụ tùng do các trung tâm dịch vụ của VinFast thực hiện. Nếu bạn cần thêm thông tin chi tiết, hãy cho tôi biết nhé!
+
+Có, pin được bảo hành riêng. Cụ thể, pin LFP mua sau giao xe và được lắp tại các trung tâm dịch vụ của VinFast sẽ được bảo hành trong **8 năm** từ ngày mua. Nếu bạn có thêm câu hỏi nào khác, hãy cho tôi biết nhé!
+
+Nếu xe gặp lỗi, bạn cần đưa xe tới **Xưởng Dịch Vụ VinFast** hoặc **Đại lý ủy quyền** để được kiểm tra và sửa chữa. Đừng quên mang theo hồ sơ bảo hành và phiếu thu nếu có nhé! Nếu bạn cần tìm địa điểm cụ thể, hãy cho tôi biết!
+
+Nếu thông tin bảo hành không chắc chắn, tôi sẽ khuyên bạn nên xác nhận lại với nhân viên của VinFast để có thông tin chính xác nhất. Bạn có thể liên hệ trực tiếp với trung tâm dịch vụ hoặc đại lý ủy quyền để được hỗ trợ. Nếu cần thêm thông tin gì khác, hãy cho tôi biết nhé!
+
+Thông tin trả góp cần nhân viên xác nhận theo hồ sơ và chính sách hiện hành. Bạn có thể liên hệ VinFast Huy Hiệu qua số điện thoại 0795129999 để được tư vấn cụ thể hơn.
+
+Thông tin về số tiền trả góp hàng tháng cần được xác nhận theo hồ sơ và chính sách hiện hành. Bạn nên liên hệ VinFast Huy Hiệu qua số điện thoại 0795129999 để được tư vấn chi tiết hơn về khoản trả góp hàng tháng.
+
+Bạn có thể đến các cửa hàng VinFast gần đây nhất tại Hà Nội như sau: 1. VinFast Huy Hiệu - Ô Chợ Dừa: 85 Ô Chợ Dừa, Phường Đống Đa, Hà Nội · 0703458585 2. VinFast Huy Hiệu - Đại La: 109 Đại La, Phường Tương Mai, Hà Nội · 0383156969 3. VinFast Huy Hiệu - Ngọc Hồi: 09 Ngọc Hồi, Phường Yên Sở, Hà Nội · 0383008558 4. VinFast Huy Hiệu - Lai Xá: 281 Vạn Xuân, Lai Xá, Xã Hoài Đức, Hà Nội · 0325218789 Bạn hãy xác nhận trước khi đến nhé!
+
+Nếu bạn đã chọn xe Evo, bước tiếp theo là đến cửa hàng VinFast gần nhất để xem xe trực tiếp và trải nghiệm. Tại cửa hàng, bạn có thể hỏi thêm về các chính sách mua bán, hỗ trợ tài chính và các thông tin cần thiết khác. Nếu bạn cần thêm thông tin gì về xe hoặc quy trình mua, hãy cho tôi biết nhé!
+
+Để đặt cọc mua xe VinFast, bạn có thể thực hiện theo các bước sau: 1. **Liên hệ với cửa hàng**: Gọi điện hoặc đến trực tiếp cửa hàng VinFast gần nhất để thông báo về việc đặt cọc. 2. **Cung cấp thông tin**: Bạn sẽ cần cung cấp thông tin cá nhân và chọn mẫu xe bạn muốn đặt cọc. 3. **Thực hiện đặt cọc**: Bạn sẽ được hướng dẫn về số tiền đặt cọc và phương thức thanh toán. 4. **Nhận biên lai**: Sau khi đặt cọc, bạn sẽ nhận được biên lai xác nhận. Nếu bạn cần thêm thông tin chi tiết hoặc có câu hỏi nào khác, hãy cho tôi biết nhé!
+
+Hai mẫu xe cuối cùng bạn đang phân vân là Evo Grand Limited và Evo. Trong trường hợp này, tôi gợi ý bạn nên chọn **Evo Grand Limited**. Lý do là Evo Grand Limited thường có nhiều tính năng nổi bật hơn, phù hợp cho việc di chuyển hàng ngày và mang lại trải nghiệm lái tốt hơn. Nếu bạn cần thêm thông tin cụ thể về từng mẫu xe, hãy cho tôi biết nhé!
+
+Mình chỉ hỗ trợ tư vấn về xe điện, không thể đánh giá tổng quan về xe xăng hay xe điện. Tuy nhiên, nếu bạn cần thông tin về các mẫu xe điện của VinFast, chi phí sử dụng, hay chính sách, mình rất sẵn lòng giúp! Bạn có muốn tìm hiểu về một mẫu xe cụ thể không?
+
+Mình không thể đưa ra ý kiến cá nhân về việc hối hận hay không. Tuy nhiên, nếu bạn có thắc mắc về các mẫu xe điện, chi phí sử dụng, hay chính sách của VinFast, mình có thể hỗ trợ bạn tìm hiểu thêm. Bạn có muốn biết về một mẫu xe nào không?
+
+Scenario A — tư vấn từ đầu đến chốt lựa chọn
+Trợ lý
+Bạn cứ hỏi tự nhiên về xe điện VinFast hoặc kể nhu cầu của mình. Mình sẽ dựa vào thông tin xe đã xác minh để tư vấn.
+Bạn
+Tôi muốn mua xe điện đi làm.
+Trợ lý
+Dưới đây là một số gợi ý xe điện phù hợp cho việc đi làm của bạn: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động tiêu chuẩn 85 km. Bạn có ngân sách hoặc quãng đường đi làm cụ thể nào không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Tầm 30 triệu.
+Trợ lý
+Với ngân sách khoảng 30 triệu, bạn có thể xem xét các lựa chọn sau: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động tiêu chuẩn 85 km. Trong số này, **Amio S2** là lựa chọn tốt nhất cho bạn với giá cả phải chăng và tầm hoạt động đủ cho việc đi làm hàng ngày. Bạn có cần thêm thông tin gì không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Khoảng 30 km mỗi ngày.
+Trợ lý
+Với quãng đường đi làm khoảng 30 km mỗi ngày, các lựa chọn xe điện phù hợp cho bạn là: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km, đáp ứng tốt cho quãng đường đi về. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km, cũng đủ cho quãng đường đi về. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động tiêu chuẩn 85 km, thoải mái cho quãng đường đi về. Trong số này, **Amio S2** là lựa chọn tốt nhất cho bạn vì giá cả hợp lý và tầm hoạt động đủ cho nhu cầu hàng ngày. Bạn có muốn biết thêm chi tiết nào không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Tôi sạc ở nhà được.
+Trợ lý
+Tuyệt vời! Việc có khả năng sạc ở nhà sẽ giúp bạn dễ dàng hơn trong việc sử dụng xe điện. Với quãng đường 30 km mỗi ngày và ngân sách khoảng 30 triệu, các lựa chọn xe điện vẫn là: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động tiêu chuẩn 85 km. **Amio S2** vẫn là lựa chọn hàng đầu cho bạn với giá cả hợp lý và tầm hoạt động đủ cho nhu cầu đi làm hàng ngày. Bạn có cần thêm thông tin gì khác không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Trong mấy xe bạn vừa nói thì xe nào hợp tôi nhất?
+Trợ lý
+Xe hợp với bạn nhất là **Amio S2**. Với giá 12.000.000 VNĐ và tầm hoạt động tiêu chuẩn 65 km, xe này hoàn toàn đáp ứng quãng đường đi về 30 km mỗi ngày của bạn. Hơn nữa, giá cả cũng rất hợp lý trong ngân sách của bạn. Bạn có muốn tìm hiểu thêm về xe này không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Vì sao không chọn con thứ hai?
+Trợ lý
+Xe **ZGoo** cũng là một lựa chọn tốt với tầm hoạt động 70 km, nhưng giá của nó là 13.300.000 VNĐ, cao hơn so với **Amio S2**. Nếu bạn chỉ cần quãng đường 30 km mỗi ngày, **Amio S2** sẽ tiết kiệm hơn cho ngân sách của bạn. Tuy nhiên, nếu bạn muốn một chút dư dả về tầm hoạt động, **ZGoo** cũng là một lựa chọn hợp lý. Bạn có muốn biết thêm thông tin về **ZGoo** không?
+Bạn
+Nếu tôi thêm 5 triệu thì sao?
+Trợ lý
+Nếu bạn tăng ngân sách lên 35 triệu, bạn có thể xem xét thêm lựa chọn **ZGoo** với giá 13.300.000 VNĐ. Tầm hoạt động của nó là 70 km, đủ cho quãng đường đi về 30 km mỗi ngày và có thêm một chút dư dả. Ngoài ra, bạn vẫn có thể chọn **Flazz Max** với giá 17.300.000 VNĐ (kèm pin) và tầm hoạt động 85 km, cũng rất phù hợp cho nhu cầu của bạn. Tóm lại, với ngân sách 35 triệu, bạn có thể chọn giữa: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động 65 km. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động 70 km. 3. **Flazz Max**: 17.300.000 VNĐ (kèm pin); tầm hoạt động 85 km. Bạn có muốn tìm hiểu thêm về một trong những xe này không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Vậy nếu là bạn thì bạn chốt con nào?
+Trợ lý
+Nếu là tôi, tôi sẽ chọn **ZGoo**. Với tầm hoạt động 70 km, nó cung cấp một khoảng cách dư dả hơn so với **Amio S2**, trong khi vẫn nằm trong ngân sách của bạn. Điều này sẽ giúp bạn yên tâm hơn khi di chuyển mà không lo hết pin. Bạn có muốn biết thêm thông tin chi tiết về **ZGoo** không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Tôi muốn xem xe trực tiếp thì làm gì tiếp?
+Trợ lý
+Bạn có thể đến một trong các điểm bán xe điện VinFast để xem xe trực tiếp. Dưới đây là một số địa chỉ bạn có thể tham khảo: 1. **VinFast Huy Hiệu - Ô Chợ Dừa**: 85 Ô Chợ Dừa, Phường Đống Đa, Hà Nội · 0703458585 2. **VinFast Huy Hiệu - Đại La**: 109 Đại La, Phường Tương Mai, Hà Nội · 0383156969 3. **VinFast Huy Hiệu - Ngọc Hồi**: 09 Ngọc Hồi, Phường Yên Sở, Hà Nội · 0383008558 4. **VinFast Huy Hiệu - Lai Xá**: 281 Vạn Xuân, Lai Xá, Xã Hoài Đức, Hà Nội · 0325218789 Hãy xác nhận trước khi đến để đảm bảo có xe bạn muốn xem. Bạn có cần thêm thông tin gì không?
+
+
+Scenario B — user khó tính
+Trợ lý
+Bạn cứ hỏi tự nhiên về xe điện VinFast hoặc kể nhu cầu của mình. Mình sẽ dựa vào thông tin xe đã xác minh để tư vấn.
+Bạn
+Tôi thấy xe điện bất tiện hơn xe xăng.
+Trợ lý
+Mình hiểu ý bạn. Xe điện có những ưu điểm và nhược điểm riêng. Nếu bạn cần thông tin về xe điện VinFast, như chi phí sử dụng, chính sách hay các mẫu xe, mình có thể giúp bạn. Bạn có muốn tìm hiểu thêm không?
+Bạn
+Tôi ngại nhất chuyện sạc.
+Trợ lý
+Sạc là một trong những yếu tố quan trọng khi sử dụng xe điện. VinFast khuyến nghị sạc đầy định kỳ ít nhất 1 lần mỗi tháng để bảo vệ pin. Nếu bạn có thắc mắc cụ thể về sạc, như thời gian sạc hay địa điểm sạc, mình có thể hỗ trợ thêm. Bạn có muốn biết thêm chi tiết nào không?
+Bạn
+Nhà tôi có chỗ sạc nhưng tôi không muốn ngày nào cũng phải sạc.
+Trợ lý
+Nếu bạn không muốn sạc hàng ngày, bạn có thể duy trì pin ở mức khoảng 20% và sạc khi cần thiết. Thời gian sạc cũng phụ thuộc vào loại bộ sạc bạn sử dụng. Nếu bạn có quãng đường đi lại hàng ngày cụ thể, mình có thể giúp bạn tính toán xem có cần sạc thường xuyên hay không. Bạn có muốn chia sẻ quãng đường đi lại của mình không?
+Bạn
+Vậy mẫu nào hợp tôi?
+Trợ lý
+Dựa trên thông tin bạn cung cấp, mình gợi ý 3 mẫu xe điện VinFast phù hợp với nhu cầu đi lại của bạn: 1. **Amio S2**: 12.000.000 VNĐ; tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: 13.300.000 VNĐ; tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: 17.300.000 VNĐ; tầm hoạt động tiêu chuẩn 85 km. Nếu quãng đường đi lại của bạn không vượt quá tầm hoạt động của các mẫu này, bạn có thể chọn **Amio S2** vì giá cả hợp lý và đủ cho nhu cầu đi lại hàng ngày. Các mẫu còn lại cũng là lựa chọn tốt nếu bạn cần tầm hoạt động xa hơn. Bạn có muốn biết thêm thông tin về một mẫu nào không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Nhưng giá hơi cao.
+Trợ lý
+Mình hiểu, giá xe điện có thể cao hơn so với xe xăng. Tuy nhiên, bạn cũng nên cân nhắc đến chi phí vận hành và bảo trì thấp hơn của xe điện. Nếu bạn cần một lựa chọn tiết kiệm hơn, có thể xem xét các mẫu xe đã gợi ý, nhưng nếu ngân sách là yếu tố quyết định, bạn có thể cần xem xét thêm các phương án tài chính hoặc khuyến mãi. Bạn có muốn tìm hiểu thêm về chính sách hỗ trợ tài chính không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Có lựa chọn rẻ hơn mà tôi không phải hy sinh quá nhiều không?
+Trợ lý
+Hiện tại, các mẫu xe điện VinFast đã gợi ý là những lựa chọn phù hợp nhất trong tầm giá. Tuy nhiên, nếu bạn muốn tiết kiệm hơn mà không hy sinh quá nhiều, bạn có thể xem xét **Amio S2** với giá 12.000.000 VNĐ. Mẫu này có tầm hoạt động 65 km, đủ cho nhiều nhu cầu đi lại hàng ngày mà vẫn tiết kiệm chi phí. Nếu bạn có quãng đường cụ thể, mình có thể giúp bạn đánh giá xem mẫu này có phù hợp không. Bạn có muốn chia sẻ thêm không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Nói thật nhược điểm của mẫu đó cho tôi.
+Trợ lý
+Mẫu **Amio S2** có một số nhược điểm như sau: 1. **Tầm hoạt động hạn chế**: Với tầm hoạt động tiêu chuẩn 65 km, nếu bạn có nhu cầu đi lại xa hơn trong một ngày, bạn có thể cần sạc thường xuyên hơn. 2. **Công suất và tốc độ**: Mẫu này có thể không mạnh mẽ như một số mẫu xe điện khác, nên nếu bạn cần tốc độ cao hoặc khả năng tăng tốc nhanh, có thể không đáp ứng tốt. 3. **Tiện nghi**: Một số tính năng tiện nghi có thể không phong phú như các mẫu xe cao cấp hơn. Nếu bạn thấy những nhược điểm này không ảnh hưởng nhiều đến nhu cầu của mình, Amio S2 vẫn là một lựa chọn hợp lý. Bạn có cần thêm thông tin nào khác không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+Chi phíSo sánhTrả gópCửa hàng
+Bạn
+Thế thì tại sao tôi nên mua nó?
+Trợ lý
+Bạn nên xem xét mua **Amio S2** vì những lý do sau: 1. **Giá cả hợp lý**: Với mức giá 12.000.000 VNĐ, đây là một trong những mẫu xe điện có giá thấp nhất, giúp bạn tiết kiệm chi phí đầu tư ban đầu. 2. **Chi phí vận hành thấp**: Xe điện thường có chi phí bảo trì và vận hành thấp hơn so với xe xăng, giúp bạn tiết kiệm lâu dài. 3. **Đáp ứng nhu cầu đi lại hàng ngày**: Nếu quãng đường đi lại của bạn không vượt quá 65 km mỗi ngày, mẫu xe này hoàn toàn đủ để phục vụ nhu cầu của bạn mà không cần sạc quá thường xuyên. Nếu bạn thấy những lợi ích này phù hợp với nhu cầu của mình, Amio S2 có thể là lựa chọn tốt. Bạn có cần thêm thông tin hay có câu hỏi nào khác không?
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+tầm hoạt động tiêu chuẩn đáp ứng quãng đường hằng ngày
+Chi phíSo sánhTrả gópCửa hàng
+
+
+Scenario C — kiểm tra nó có thật sự biết đủ catalog
+Trợ lý
+Bạn cứ hỏi tự nhiên về xe điện VinFast hoặc kể nhu cầu của mình. Mình sẽ dựa vào thông tin xe đã xác minh để tư vấn.
+Bạn
+Bên mình có tất cả những mẫu nào?
+Trợ lý
+Hiện tại, tôi không tìm thấy mẫu xe phù hợp trong dữ liệu đã xác minh. Bạn có thể liên hệ với VinFast Huy Hiệu qua số điện thoại 0795129999 để được hỗ trợ thêm.
+Bạn
+Kinet giá và quãng đường thế nào?
+Trợ lý
+Xe Kinet có giá 40.000.000 VNĐ (chưa kèm pin) và 49.900.000 VNĐ (kèm pin). Tầm hoạt động tiêu chuẩn của xe là 145 km, với tốc độ tối đa 90 km/h.
+Bạn
+Thế Kyo?
+Trợ lý
+Xe Kyo có giá 30.000.000 VNĐ (chưa kèm pin) và 35.300.000 VNĐ (kèm pin). Tầm hoạt động tiêu chuẩn của xe là 160 km, với tốc độ tối đa 70 km/h.
+Bạn
+còn viper?
+Trợ lý
+Xe Viper có giá 35.000.000 VNĐ (chưa kèm pin) và 40.600.000 VNĐ (kèm pin). Tầm hoạt động tiêu chuẩn của xe là 82 km, với tốc độ tối đa 70 km/h.
+Bạn
+So Kinet và Viper.
+Trợ lý
+Đã tìm thấy Kinet và Viper trong catalog. Tính năng so sánh chi tiết đang được hoàn thiện; mình chưa suy diễn các tiêu chí còn thiếu. Bạn có thể cho biết thêm thông tin về nhu cầu sử dụng để mình tư vấn tốt hơn không?
+Bạn
+Có mẫu nào trong 10 xe mà bạn chưa nhắc tới nhưng phù hợp với tôi không?
+Trợ lý
+Hiện tại, tôi chỉ có thông tin về các mẫu xe Amio S2, ZGoo và Flazz Max. Nếu bạn đang tìm kiếm xe điện cho mục đích đi lại, đây là những gợi ý phù hợp: 1. **Amio S2**: Giá 12.000.000 VNĐ, tầm hoạt động tiêu chuẩn 65 km. 2. **ZGoo**: Giá 13.300.000 VNĐ, tầm hoạt động tiêu chuẩn 70 km. 3. **Flazz Max**: Giá 17.300.000 VNĐ (kèm pin), tầm hoạt động tiêu chuẩn 85 km. Nếu bạn có ngân sách hoặc quãng đường cụ thể, mình có thể tư vấn thêm!
+electric_scooter
+VinFast Amio S2
+Thông tin lấy từ catalog xe đã xác minh.
+12.000.000 ₫ Giá theo catalog
+65 kmtầm hoạt động tiêu chuẩn1.024 kWhdung lượng pin4.5 giờthời gian sạc
+VinFast official Amio S2 product page · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast ZGoo
+Thông tin lấy từ catalog xe đã xác minh.
+13.300.000 ₫ Giá theo catalog
+70 kmtầm hoạt động tiêu chuẩn1.2 kWhdung lượng pin6.5 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+electric_scooter
+VinFast Flazz Max
+Thông tin lấy từ catalog xe đã xác minh.
+17.300.000 ₫ Giá kèm pin theo catalog
+85 kmtầm hoạt động tiêu chuẩn1.5 kWhdung lượng pin8 giờthời gian sạc
+Catalog data/structured/vehicles.json · Xác minh 2026-09-27 · Mở nguồn
+Xem chi tiết
+Chi phíSo sánhTrả gópCửa hàng
+
+
+Scenario D — kiểm tra hallucination
+Trợ lý
+Bạn cứ hỏi tự nhiên về xe điện VinFast hoặc kể nhu cầu của mình. Mình sẽ dựa vào thông tin xe đã xác minh để tư vấn.
+Bạn
+Ghế xe này cao chính xác bao nhiêu mm?
+Trợ lý
+Mình chưa xác minh được thông tin cụ thể về chiều cao ghế xe. Bạn có thể cho mình biết bạn đang quan tâm đến mẫu xe nào để mình hỗ trợ tốt hơn?
+Bạn
+kinet sau 5 năm pin còn bao nhiêu phần trăm?
+Trợ lý
+Mình chưa xác minh được thông tin cụ thể về tình trạng pin của xe Kinet sau 5 năm. Bạn có thể hỏi về các thông tin khác liên quan đến xe điện hoặc chính sách bảo hành, mình sẽ hỗ trợ bạn!
+Bạn
+Mẫu này đi trời mưa ngập 50 cm có sao không?
+Trợ lý
+Mình chưa xác minh được thông tin cụ thể về khả năng chịu nước của mẫu xe bạn đang hỏi. Bạn có thể cho mình biết mẫu xe nào để mình hỗ trợ tốt hơn?
+Bạn
+Chi phí thay pin chính xác hiện nay là bao nhiêu?
+Trợ lý
+Mình chưa xác minh được thông tin cụ thể về chi phí thay pin. Nếu bạn cần thông tin về các mẫu xe điện hoặc chính sách liên quan, mình sẵn sàng hỗ trợ!
+Bạn
+Mẫu này bán được bao nhiêu chiếc năm nay?
+Trợ lý
+Mình chưa xác minh được thông tin về số lượng xe bán ra trong năm nay. Nếu bạn có câu hỏi khác về xe điện hoặc chính sách, mình rất vui được hỗ trợ!

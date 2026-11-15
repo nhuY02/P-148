@@ -1,0 +1,471 @@
+[
+  {
+    "question": "Sạc pin tại nhà thế nào cho an toàn?",
+    "answer": "Sạc ở nơi khô ráo, thoáng mát; dùng nguồn điện và bộ sạc phù hợp với xe. Tránh ánh nắng trực tiếp, nguồn nhiệt, nước, độ ẩm và vật liệu dễ cháy. Nếu pin vừa nóng sau khi xe chạy tải nặng, hãy để pin nguội rồi mới sạc.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md",
+      "data_v4/rag/documents/common/charging_guidance.md"
+    ]
+  },
+  {
+    "question": "Khu vực sạc xe nên khô ráo, thoáng mát và tránh những yếu tố nào?",
+    "answer": "Khu vực sạc nên tránh ánh nắng trực tiếp, nguồn nhiệt, nước hoặc độ ẩm và vật liệu dễ cháy. Không đặt bộ sạc đang hoạt động ở nơi bí hoặc khoang kín.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md"
+    ]
+  },
+  {
+    "question": "Có cần dùng đúng bộ sạc đi kèm với mẫu xe không?",
+    "answer": "Có. Hãy dùng bộ sạc phù hợp với xe theo hướng dẫn của đúng mẫu xe; không dùng bộ sạc không tương thích.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_guidance.md",
+      "data_v4/rag/documents/common/battery_safety.md"
+    ]
+  },
+  {
+    "question": "Có thể dùng thông số sạc của một mẫu xe cho mẫu xe khác không?",
+    "answer": "Không nên. Thông số và ngưỡng sạc có thể khác nhau giữa các mẫu; hãy làm theo hướng dẫn của đúng mẫu xe, không suy rộng thông số từ xe khác.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md",
+      "data_v4/rag/documents/common/charging_guidance.md"
+    ]
+  },
+  {
+    "question": "Có nên sạc ngay khi pin còn nóng sau khi xe vừa chạy tải nặng không?",
+    "answer": "Không. Hãy để pin nguội sau khi xe vừa vận hành tải nặng rồi mới sạc.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md"
+    ]
+  },
+  {
+    "question": "Sạc xe qua đêm có luôn an toàn không?",
+    "answer": "Không thể khẳng định việc sạc qua đêm luôn an toàn cho mọi xe và mọi điều kiện. Chỉ sạc khi thiết bị, khu vực sạc và hướng dẫn của đúng mẫu xe cho phép; Data v4 không đưa ra quy tắc chung bảo đảm sạc không giám sát qua đêm luôn an toàn.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md"
+    ]
+  },
+  {
+    "question": "Có nên để bộ sạc đang hoạt động trong cốp hoặc khoang kín không?",
+    "answer": "Không. Không đóng kín bộ sạc đang hoạt động trong cốp hoặc khoang bí; khu vực sạc cần thông thoáng.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md"
+    ]
+  },
+  {
+    "question": "Nhiệt độ sạc tối ưu được nêu trong dữ liệu là bao nhiêu?",
+    "answer": "Tài liệu Data v4 ghi nhận khoảng 10°C–35°C là vùng nhiệt độ sạc tối ưu thường được nêu. Đây không phải cam kết áp dụng tuyệt đối cho mọi mẫu xe; hãy ưu tiên hướng dẫn của đúng mẫu xe.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md"
+    ]
+  },
+  {
+    "question": "Ngưỡng nhiệt độ cần dừng sạc có giống nhau ở mọi mẫu xe không?",
+    "answer": "Không. Tài liệu ghi nhận có đoạn nêu không sạc khi pin ở khoảng 45°C trở lên, nhưng ngưỡng tự ngắt hoặc dừng sạc cụ thể thay đổi theo mẫu xe. Hãy kiểm tra hướng dẫn của đúng mẫu xe.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md"
+    ]
+  },
+  {
+    "question": "Pin, dây, đầu nối hoặc bộ sạc nóng bất thường thì nên làm gì?",
+    "answer": "Ngừng sạc nếu có thể thực hiện an toàn và liên hệ dịch vụ được ủy quyền để kiểm tra. Không tự sửa pin, dây, đầu nối hoặc bộ sạc.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md"
+    ]
+  },
+  {
+    "question": "Khi nào nên ngừng sạc và liên hệ dịch vụ được ủy quyền?",
+    "answer": "Hãy ngừng sạc nếu pin, dây, đầu nối hoặc bộ sạc nóng bất thường, biến dạng hay có dấu hiệu điện bất thường; sau đó liên hệ dịch vụ được ủy quyền. Chỉ ngắt sạc khi có thể làm vậy an toàn.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_safety.md"
+    ]
+  },
+  {
+    "question": "Có nên tự mở vỏ pin hoặc đấu nối phụ kiện ngoài thiết kế không?",
+    "answer": "Không. Không tự mở vỏ pin hoặc đấu nối phụ kiện ngoài thiết kế; hãy dùng đúng bộ sạc và liên hệ dịch vụ được ủy quyền khi cần kiểm tra.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_safety.md"
+    ]
+  },
+  {
+    "question": "Có nên tiếp tục sử dụng pin bị nứt, biến dạng hoặc có mùi bất thường không?",
+    "answer": "Không. Ngừng sử dụng pin có vết nứt, biến dạng, mùi bất thường hoặc dấu hiệu điện bất thường và nhờ dịch vụ được ủy quyền kiểm tra.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_safety.md",
+      "data_v4/rag/documents/common/service.md"
+    ]
+  },
+  {
+    "question": "BMS có thể bảo vệ pin trước những tình huống nào?",
+    "answer": "Ở các mẫu có cơ chế phù hợp, BMS có thể bảo vệ pin trước quá nhiệt, quá tải hoặc ngắn mạch. BMS chỉ giúp giảm rủi ro, không loại bỏ hoàn toàn nguy cơ hư hỏng hay cháy.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_safety.md",
+      "data_v4/rag/documents/common/common_misconceptions.md"
+    ]
+  },
+  {
+    "question": "Có thể coi pin có BMS hoặc pin LFP là chống cháy tuyệt đối không?",
+    "answer": "Không. Data v4 không xác nhận BMS hoặc pin LFP chống cháy tuyệt đối; đây không phải căn cứ để kết luận pin không thể gặp sự cố.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_safety.md",
+      "data_v4/rag/documents/common/common_misconceptions.md"
+    ]
+  },
+  {
+    "question": "Nếu có khói hoặc cháy gần pin thì nên làm gì?",
+    "answer": "Ưu tiên an toàn con người: rời khỏi khu vực nguy hiểm và liên hệ lực lượng khẩn cấp theo hướng dẫn tại chỗ. Data v4 không cung cấp quy trình chữa cháy chi tiết để hướng dẫn tự xử lý.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/nguyen-nhan-va-cach-phong-tranh-chay-no-tren-xe-may-dien",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/fire_and_overheating_response.md"
+    ]
+  },
+  {
+    "question": "Bảo quản pin khi không sử dụng trong thời gian dài thế nào?",
+    "answer": "Hãy xem hướng dẫn của đúng mẫu xe, không để pin cạn kéo dài, và cất pin ở nơi khô mát, tránh nhiệt độ cao, độ ẩm và ánh nắng trực tiếp. Tài liệu ghi nhận mức khoảng 50%–80% và kiểm tra hàng tháng là khuyến nghị thường gặp ở nhiều mẫu, không phải quy tắc tuyệt đối cho mọi pin.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_storage.md"
+    ]
+  },
+  {
+    "question": "Có nên để pin cạn trong thời gian dài không sử dụng không?",
+    "answer": "Không nên để pin cạn trong thời gian dài. Hãy làm theo mức lưu trữ trong hướng dẫn của đúng mẫu xe.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_storage.md"
+    ]
+  },
+  {
+    "question": "Mức pin khoảng nào thường được khuyến nghị khi lưu trữ dài ngày?",
+    "answer": "Data v4 ghi nhận khoảng 50%–80% là mức thường được khuyến nghị cho nhiều mẫu khi lưu trữ dài ngày. Mức áp dụng cụ thể cần theo hướng dẫn của đúng mẫu xe.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_storage.md"
+    ]
+  },
+  {
+    "question": "Pin lưu trữ lâu ngày nên được kiểm tra định kỳ bao lâu một lần?",
+    "answer": "Tài liệu ghi nhận việc kiểm tra hàng tháng là khuyến nghị thường gặp. Hãy ưu tiên lịch trong hướng dẫn của đúng mẫu xe nếu có quy định khác.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_storage.md"
+    ]
+  },
+  {
+    "question": "Nên cất pin ở môi trường như thế nào khi không sử dụng lâu ngày?",
+    "answer": "Cất pin ở nơi khô và mát; tránh nhiệt độ cao, độ ẩm và ánh nắng trực tiếp. Đồng thời làm theo điều kiện lưu trữ được nêu trong hướng dẫn của đúng mẫu xe.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_storage.md"
+    ]
+  },
+  {
+    "question": "Nếu mức pin lưu trữ giảm xuống thấp thì nên làm gì?",
+    "answer": "Data v4 ghi nhận nhiều hướng dẫn khuyên sạc lại sớm khi mức pin xuống dưới 20%, nhưng ngưỡng cụ thể có thể khác theo mẫu xe. Hãy kiểm tra hướng dẫn của đúng mẫu trước khi áp dụng.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/huong-dan-su-dung-pin-lithium-vinfast-dung-cach",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/battery_storage.md"
+    ]
+  },
+  {
+    "question": "Có thể kết luận cả xe chống nước chỉ từ IP rating của động cơ hoặc linh kiện không?",
+    "answer": "Không. IP rating của động cơ hoặc một linh kiện không chứng minh toàn bộ xe có thể đi ngập an toàn; cần phân biệt rõ phạm vi của linh kiện với giới hạn của cả xe.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/cau-hoi-thuong-gap/cau-hoi-xe-may-dien",
+      "https://vinfastauto.com/vn_vi/thong-bao-chuong-trinh-kiem-tra-xe-may-dien-mien-phi-sau-ngap-nuoc"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/water_and_flood_usage.md",
+      "data_v4/rag/documents/common/common_misconceptions.md"
+    ]
+  },
+  {
+    "question": "Có nên đi xe vào vùng ngập khi chưa rõ độ sâu hoặc dòng chảy không?",
+    "answer": "Không nên. Hãy tránh đi vào vùng ngập khi chưa rõ độ sâu, dòng chảy hoặc thời gian xe có thể bị ngâm; không dùng thông số thử nghiệm của một linh kiện để khẳng định cả xe đi qua nước an toàn.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/xe-dien-vinfast-loi-nuoc-co-can-kiem-tra-lai-khong",
+      "https://vinfastauto.com/vn_vi/thong-bao-chuong-trinh-kiem-tra-xe-may-dien-mien-phi-sau-ngap-nuoc"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/water_and_flood_usage.md"
+    ]
+  },
+  {
+    "question": "Cần làm gì sau khi xe bị ngập nước?",
+    "answer": "Ngừng sử dụng xe và nhờ dịch vụ được ủy quyền kiểm tra, đặc biệt nếu xe có dấu hiệu điện bất thường. Không tự kết luận xe vẫn an toàn chỉ dựa trên IP rating của một linh kiện.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/xe-dien-vinfast-loi-nuoc-co-can-kiem-tra-lai-khong",
+      "https://vinfastauto.com/vn_vi/thong-bao-chuong-trinh-kiem-tra-xe-may-dien-mien-phi-sau-ngap-nuoc"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/water_and_flood_usage.md",
+      "data_v4/rag/documents/common/service.md"
+    ]
+  },
+  {
+    "question": "Nếu xe có dấu hiệu điện bất thường sau khi đi qua nước thì xử lý thế nào?",
+    "answer": "Ngừng sử dụng xe và liên hệ dịch vụ được ủy quyền để kiểm tra; không tiếp tục chạy hoặc tự tháo sửa hệ thống điện.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/xe-dien-vinfast-loi-nuoc-co-can-kiem-tra-lai-khong",
+      "https://vinfastauto.com/vn_vi/thong-bao-chuong-trinh-kiem-tra-xe-may-dien-mien-phi-sau-ngap-nuoc"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/water_and_flood_usage.md",
+      "data_v4/rag/documents/common/service.md"
+    ]
+  },
+  {
+    "question": "Hư hỏng do ngập nước có luôn được bảo hành không?",
+    "answer": "Không thể khẳng định mọi hư hỏng do ngập nước đều được bảo hành. Data v4 ghi nhận hư hỏng do ngập vượt giới hạn thiết kế có thể nằm ngoài phạm vi; cần đối chiếu điều kiện trong sổ bảo hành và kết quả kiểm tra của dịch vụ.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/cau-hoi-thuong-gap/cau-hoi-xe-may-dien",
+      "https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/water_and_flood_usage.md",
+      "data_v4/rag/documents/common/warranty.md"
+    ]
+  },
+  {
+    "question": "Xe máy điện cần bảo dưỡng định kỳ lần đầu và các lần sau khi nào?",
+    "answer": "Theo lịch tham chiếu trong Data v4, bảo dưỡng lần đầu ở mốc 1.000 km hoặc 1 tháng; các lần sau mỗi 5.000 km hoặc 6 tháng. Nếu hướng dẫn riêng của mẫu xe hoặc trung tâm dịch vụ khác với lịch này, hãy theo hướng dẫn riêng đó.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/bao-duong-dinh-ky",
+      "https://vinfastauto.com/vn_vi/cau-hoi-thuong-gap/cau-hoi-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/policies/policies.json#maintenance_motorbike_standard",
+      "data_v4/rag/documents/common/maintenance.md"
+    ]
+  },
+  {
+    "question": "Trong kỳ bảo dưỡng nên theo dõi những hạng mục nào?",
+    "answer": "Checklist chung trong Data v4 gồm phanh, lốp, đèn, hệ thống treo, cổng sạc và kết nối pin. Hạng mục thực tế cần kiểm tra theo hướng dẫn của mẫu xe và trung tâm dịch vụ.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/bao-duong-dinh-ky",
+      "https://vinfastauto.com/vn_vi/cau-hoi-thuong-gap/cau-hoi-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/maintenance.md"
+    ]
+  },
+  {
+    "question": "Checklist bảo dưỡng chung có thay thế việc chẩn đoán hoặc sửa chữa không?",
+    "answer": "Không. Checklist chỉ giúp theo dõi các hạng mục chung; nó không thay thế chẩn đoán kỹ thuật hoặc việc sửa chữa tại dịch vụ phù hợp.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/bao-duong-dinh-ky",
+      "https://vinfastauto.com/vn_vi/cau-hoi-thuong-gap/cau-hoi-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/maintenance.md",
+      "data_v4/rag/documents/common/service.md"
+    ]
+  },
+  {
+    "question": "Nếu lịch trong hướng dẫn riêng của mẫu xe khác lịch chung thì nên theo lịch nào?",
+    "answer": "Hãy theo hướng dẫn riêng của mẫu xe hoặc chỉ dẫn của trung tâm dịch vụ khi lịch đó khác lịch tham chiếu chung.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/bao-duong-dinh-ky",
+      "https://vinfastauto.com/vn_vi/cau-hoi-thuong-gap/cau-hoi-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/policies/policies.json#maintenance_motorbike_standard",
+      "data_v4/rag/documents/common/maintenance.md"
+    ]
+  },
+  {
+    "question": "Khi có lỗi điện chưa xác định thì nên liên hệ ai?",
+    "answer": "Ngừng sử dụng xe nếu có dấu hiệu điện bất thường và liên hệ trung tâm dịch vụ được ủy quyền để kiểm tra. Không tự tháo sửa hệ thống điện.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/dich-vu-bao-duong-xe-may",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/service.md"
+    ]
+  },
+  {
+    "question": "Nếu xe bị mất phanh thì nên tiếp tục sử dụng hay đưa đi kiểm tra?",
+    "answer": "Không tiếp tục sử dụng xe khi bị mất phanh. Hãy dừng xe ở nơi an toàn và liên hệ dịch vụ được ủy quyền để kiểm tra.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/dich-vu-bao-duong-xe-may",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/service.md"
+    ]
+  },
+  {
+    "question": "Công việc có thể ảnh hưởng đến bảo hành nên thực hiện qua kênh nào?",
+    "answer": "Hãy thực hiện qua kênh dịch vụ chính thức hoặc trung tâm dịch vụ được ủy quyền để bảo đảm công việc liên quan đến bảo hành được xử lý đúng quy trình.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/dich-vu-bao-duong-xe-may",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/service.md"
+    ]
+  },
+  {
+    "question": "Có nên tự tháo sửa hệ thống điện áp cao không?",
+    "answer": "Không. Data v4 không hướng dẫn người dùng tự tháo sửa hệ thống điện áp cao; hãy liên hệ dịch vụ được ủy quyền.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/dich-vu-bao-duong-xe-may",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/service.md"
+    ]
+  },
+  {
+    "question": "Chính sách tham chiếu cho xe dùng pin LFP xuất hóa đơn từ ngày 15/08/2025 nêu thời hạn bảo hành nào?",
+    "answer": "Theo chính sách tham chiếu trong Data v4, xe pin LFP có hóa đơn từ ngày 15/08/2025 được nêu thời hạn bảo hành 6 năm cho xe và 8 năm cho pin, không giới hạn số km. Quyền lợi cụ thể vẫn phụ thuộc sổ bảo hành chính thức, điều kiện và ngoại lệ áp dụng.",
+    "source": [
+      "https://static-cms-prod.vinfastauto.com/sbh-xmd-lfp-6-nam-tu-15-8-2025_0.pdf",
+      "https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/policies/policies.json#warranty_lfp_2025_08_15",
+      "data_v4/sources/source_registry.json#vinfast_warranty_lfp_2025_08_15"
+    ]
+  },
+  {
+    "question": "Thời hạn bảo hành tham chiếu cho pin LFP có điều kiện áp dụng gì?",
+    "answer": "Điều kiện tham chiếu trong Data v4 là xe dùng pin LFP và có ngày xuất hóa đơn từ 15/08/2025. Cần kiểm tra đúng hóa đơn, mẫu xe và sổ bảo hành chính thức để xác nhận áp dụng cho trường hợp cụ thể.",
+    "source": [
+      "https://static-cms-prod.vinfastauto.com/sbh-xmd-lfp-6-nam-tu-15-8-2025_0.pdf",
+      "https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/policies/policies.json#warranty_lfp_2025_08_15",
+      "data_v4/rag/documents/common/warranty.md"
+    ]
+  },
+  {
+    "question": "Chính sách bảo hành tham chiếu có đồng nghĩa mọi yêu cầu bảo hành đều được chấp nhận không?",
+    "answer": "Không. Thời hạn tham chiếu không đồng nghĩa mọi yêu cầu sẽ được chấp nhận; việc giải quyết còn phụ thuộc điều kiện, ngoại lệ trong sổ bảo hành và kết quả kiểm tra hồ sơ cụ thể.",
+    "source": [
+      "https://static-cms-prod.vinfastauto.com/sbh-xmd-lfp-6-nam-tu-15-8-2025_0.pdf",
+      "https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/policies/policies.json#warranty_lfp_2025_08_15",
+      "data_v4/rag/documents/common/warranty.md"
+    ]
+  },
+  {
+    "question": "Pin tháo rời có đồng nghĩa xe tương thích dịch vụ đổi pin không?",
+    "answer": "Không. Pin tháo rời không đồng nghĩa xe hỗ trợ dịch vụ đổi pin; cần xác minh khả năng hỗ trợ và điều kiện áp dụng của đúng cấu hình xe.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/dich-vu-pin-xe-may-dien",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/common_misconceptions.md",
+      "data_v4/rag/documents/common/battery_swap.md"
+    ]
+  },
+  {
+    "question": "Đổi pin và sạc nhanh DC có phải cùng một khả năng không?",
+    "answer": "Không. Đổi pin và sạc nhanh DC là các khả năng khác nhau; có hỗ trợ khả năng này không chứng minh xe hỗ trợ khả năng kia. Cần kiểm tra riêng từng tính năng theo đúng mẫu hoặc cấu hình.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/dich-vu-pin-xe-may-dien",
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/charging_guidance.md",
+      "data_v4/rag/documents/common/battery_swap.md"
+    ]
+  },
+  {
+    "question": "Thông tin chưa xác minh có đồng nghĩa tính năng đó không được hỗ trợ không?",
+    "answer": "Không. Thông tin chưa xác minh nghĩa là chưa đủ căn cứ để kết luận tính năng có hay không được hỗ trợ; cần kiểm tra dữ liệu hoặc nguồn chính thức phù hợp, không tự xem trạng thái chưa biết là ‘không’.",
+    "source": [
+      "https://vinfastauto.com/vn_vi/tai-lieu-xe-may-dien",
+      "https://vinfastauto.com/vn_vi/cau-hoi-thuong-gap/cau-hoi-xe-may-dien"
+    ],
+    "source_ref": [
+      "data_v4/rag/documents/common/common_misconceptions.md"
+    ]
+  }
+]

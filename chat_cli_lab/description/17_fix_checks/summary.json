@@ -1,0 +1,52 @@
+{
+  "purpose": "fix_remaining_part17_errors",
+  "targeted": {
+    "tests": 23,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "tests": {
+    "tests": 326,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "acceptance": {
+    "tests": 62,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "live": {
+    "cases": 5,
+    "passed": 5,
+    "api_attempts": 22,
+    "api_successes": 22,
+    "writer_called": 3,
+    "writer_applied": 3,
+    "failures": {
+      "faq_same_condition": [],
+      "faq_changed_condition": [],
+      "out_of_scope": [],
+      "missing_fast_charge": [],
+      "multi_question": []
+    }
+  },
+  "offline": {
+    "frozen_baseline": "14/15",
+    "controlled_prospective": "8/8",
+    "holdout02": "4/4"
+  },
+  "billed_cost": null,
+  "limits": [
+    "live only 5 approved public baseline cases",
+    "prompt guidance does not guarantee general model accuracy",
+    "tool18 not measured live",
+    "offline FAQ admission intentionally not equivalent to live"
+  ],
+  "doc_links_checked": 10,
+  "broken_links": [],
+  "python_syntax_files": 63,
+  "data_fingerprint": "1d0c4a1b7f220d94085ce689654858aae48a24da614c42f9daa61e6c88ca75f2"
+}

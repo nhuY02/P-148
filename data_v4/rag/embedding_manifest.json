@@ -1,0 +1,7 @@
+{
+  "namespace": "vinfast-motorbike-v4",
+  "input": "processed/rag_chunks.jsonl",
+  "status": "not_ingested",
+  "old_namespace_preserved": true,
+  "note": "Run scripts/ingest_rag_v4.py explicitly after providing an embedding provider key and opt-in flag."
+}

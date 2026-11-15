@@ -1,0 +1,1132 @@
+[
+  {
+    "id": "C001",
+    "suite": "consultation100",
+    "question": "Tôi là học sinh, nên bắt đầu xem xe nào?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Nếu mới bắt đầu tìm hiểu, bạn có thể xem **VinFast Amio** trước: công cụ tìm xe theo nhóm người dùng “học sinh” gợi ý mẫu này cùng **Amio S** và **Amio S2**. Giá được ghi nhận lần lượt là **11,6 triệu đồng** cho Amio và Amio S, **12 triệu đồng** cho Amio S2; tầm hoạt động công bố là **65 km** cho cả ba.\n\nBạn thường đi khoảng bao nhiêu km mỗi ngày, và ngân sách mua xe dự kiến là bao nhiêu?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C002",
+    "suite": "consultation100",
+    "question": "Học sinh đi 15 km/ngày, ngân sách 13 triệu, gợi ý xe?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:13",
+      "unsupported_number:15"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:13",
+      "unsupported_number:15"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C004",
+    "suite": "consultation100",
+    "question": "Đi học muốn xe dưới 12 triệu có lựa chọn nào?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Trong ngân sách **dưới 12 triệu**, có hai lựa chọn:\n\n- **VinFast Amio** — 11,6 triệu đồng; tầm hoạt động công bố 65 km.\n- **VinFast Amio S** — 11,6 triệu đồng; tầm hoạt động công bố 65 km.\n\n**Amio S2** có giá 12 triệu đồng, nên không nằm dưới ngân sách bạn đưa ra. Giá trên là dữ liệu tra cứu hiện tại; bạn muốn mình so sánh Amio với Amio S về màu sắc và thông số không?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C003",
+    "suite": "consultation100",
+    "question": "Em đi học 25 km/ngày, muốn xe không cần bằng lái?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles",
+      "search_policy_rag",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "search_vehicles",
+      "search_policy_rag",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:25"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:25"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C005",
+    "suite": "consultation100",
+    "question": "Amio S2 hay ZGoo đi học tiết kiệm tiền mua hơn?",
+    "family": "comparison",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "compare_vehicles"
+    ],
+    "tools_successful": [
+      "compare_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Nếu xét **tiền mua ban đầu**, **Amio S2 tiết kiệm hơn**: giá trong dữ liệu hiện có là **12 triệu đồng**, còn **ZGoo 13,3 triệu đồng**.\n\nZGoo có tầm chạy công bố dài hơn (70 km so với 65 km) và tốc độ tối đa cao hơn (39 km/h so với 25 km/h). Nếu ưu tiên đi học với chi phí mua thấp nhất, chọn **Amio S2**; nếu cần tốc độ và tầm chạy nhỉnh hơn, cân nhắc **ZGoo**.",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C006",
+    "suite": "consultation100",
+    "question": "Học sinh thấp người nên xem yên xe nào?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_catalog_overview",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_catalog_overview",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Nếu người lái thấp người, nên **ngồi thử trực tiếp** trước khi chọn: thông tin hiện có chưa nêu chiều cao yên hay độ với chân của các mẫu.\n\nTrong nhóm xe học sinh, bạn có thể xem **Amio, Amio S, Amio S2 và ZGoo**; nhưng dữ liệu mình tra được chưa đủ để khẳng định mẫu nào có yên thấp hơn. Bạn cho mình biết chiều cao của học sinh, mình có thể tư vấn sát hơn.",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C007",
+    "suite": "consultation100",
+    "question": "Đi học cần cốp lớn, chọn xe nào?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "search_vehicles",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "search_vehicles",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Trong các xe tìm được cho nhu cầu đi học, **Amio, Amio S và Amio S2** đều là lựa chọn đáng xem. Tuy nhiên, dữ liệu hiện có chưa xác nhận dung tích cốp nên mình chưa thể khẳng định xe nào cốp lớn nhất. Bạn muốn mình kiểm tra thêm thông tin cốp của một mẫu cụ thể không?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C008",
+    "suite": "consultation100",
+    "question": "Em 15 tuổi có thể mua Viper để đi học không?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:15"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:15"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C009",
+    "suite": "consultation100",
+    "question": "Đường đến trường 40 km cả đi về, Amio S2 đủ không?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:40"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:40"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C010",
+    "suite": "consultation100",
+    "question": "Học sinh cần xe rẻ mà có bàn đạp trợ lực?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_cheapest_vehicles",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_cheapest_vehicles",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Mẫu rẻ nhất trong danh mục là **VinFast Amio**, giá niêm yết trong dữ liệu hiện tại **11,6 triệu đồng**, đi được khoảng **65 km/lần sạc** và tốc độ tối đa **30 km/h**. Tuy nhiên, thông tin mình tra được **chưa xác nhận xe có bàn đạp trợ lực**; mình không muốn khẳng định nhầm về tính năng này.\n\nBạn đang tìm **bàn đạp để đạp xe khi hết điện**, hay **bàn đạp trợ lực khi chạy**?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C011",
+    "suite": "consultation100",
+    "question": "Tôi đi làm 20 km/ngày, nên chọn xe nào?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:20"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:20"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C012",
+    "suite": "consultation100",
+    "question": "Đi làm 60 km/ngày, Evo 1 pin có phù hợp?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:60"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:60"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C013",
+    "suite": "consultation100",
+    "question": "Mỗi ngày đi 100 km, Feliz 2025 mấy pin phù hợp?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:100"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:100"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C014",
+    "suite": "consultation100",
+    "question": "Đi làm xa, Viper 2 pin đi được bao nhiêu?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_model:Viper",
+      "unsupported_model:Vero X",
+      "missing_source_reference"
+    ],
+    "user_number_rejections": [],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C016",
+    "suite": "consultation100",
+    "question": "Đi làm muốn xe dưới 20 triệu, có lựa chọn nào?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:20"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:20"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C015",
+    "suite": "consultation100",
+    "question": "Đi làm cần xe tầm hoạt động công bố trên 130 km một pin?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "search_vehicles",
+      "get_catalog_overview",
+      "search_vehicles",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "search_vehicles",
+      "get_catalog_overview",
+      "search_vehicles",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Có nhé. **Evo Grand** có tầm hoạt động công bố **134 km**, đáp ứng tiêu chí trên 130 km một pin; giá trong dữ liệu catalog hiện tại là **22.500.000 đồng**. Tốc độ tối đa công bố 70 km/h. [Thông tin mẫu xe](https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand)\n\nBạn muốn mình tìm thêm mẫu khác trên 130 km, hay xem Evo Grand có phù hợp với quãng đường đi làm hằng ngày của bạn không?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C017",
+    "suite": "consultation100",
+    "question": "Đi làm ca tối, mẫu nào chắc chắn đèn sáng nhất?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_catalog_overview",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "search_policy_rag",
+      "search_policy_rag",
+      "search_policy_rag"
+    ],
+    "tools_successful": [
+      "get_catalog_overview",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tool_errors_all_turns": {
+      "max_tool_steps": 2
+    },
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Mình chưa thể khẳng định mẫu nào **chắc chắn sáng nhất**: thông tin tra được hiện không có số liệu so sánh độ sáng đèn giữa các mẫu. Bạn đang cân nhắc xe nào? Mình có thể kiểm tra riêng thông tin đèn của mẫu đó, hoặc gợi ý cách so đèn thực tế trước khi chọn.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C018",
+    "suite": "consultation100",
+    "question": "Tôi cần xe có USB để đi làm?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "invalid_tool_protocol",
+    "tools_proposed": [
+      "get_catalog_overview",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_catalog_overview"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C019",
+    "suite": "consultation100",
+    "question": "Đi làm 80 km/ngày, Evo hai pin thì sao?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tools_successful": [],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_model:Evo",
+      "unsupported_model:Evo Grand",
+      "missing_source_reference"
+    ],
+    "user_number_rejections": [],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C020",
+    "suite": "consultation100",
+    "question": "Đi làm 30 km/ngày, xe rẻ hay xe pin lớn tốt hơn?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:30"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:30"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C022",
+    "suite": "consultation100",
+    "question": "Shipper chở 150 kg có dùng ZGoo được không?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tools_successful": [
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Mình chưa xác minh được tải trọng tối đa của ZGoo từ tài liệu hiện có, nên chưa thể khẳng định chở 150 kg có phù hợp hay an toàn không. Bạn nên kiểm tra thông số tải trọng trong sách hướng dẫn hoặc hỏi đại lý VinFast trước khi dùng chở hàng; đừng suy ra tải trọng chỉ từ tầm chạy hay công suất xe.",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C021",
+    "suite": "consultation100",
+    "question": "Tôi giao hàng, cần xe chở 120 kg, xe nào?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "search_vehicles",
+      "get_catalog_overview",
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tools_successful": [
+      "search_vehicles",
+      "get_catalog_overview",
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Hiện mình chưa xác minh được mẫu VinFast nào có **tải trọng tối đa từ 120 kg trở lên**. Kết quả tra cứu các mẫu phổ thông không có thông số tải trọng, nên chưa thể khẳng định mẫu nào phù hợp để chở hàng nặng 120 kg.\n\nBạn đang nói **120 kg hàng hóa, chưa tính người lái**, hay **tổng tải cả người và hàng**?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C023",
+    "suite": "consultation100",
+    "question": "Chở thùng hàng lớn thì xe nào có cốp to nhất?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_catalog_overview",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_catalog_overview",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Mình chưa có số đo dung tích cốp của từng mẫu để xác định chính xác xe nào **cốp lớn nhất**. Catalog chỉ mô tả chung một số dòng phổ thông là có cốp rộng, chưa đủ để xếp hạng.\n\nNếu bạn định chở **thùng hàng lớn**, cốp xe có thể không phù hợp; bạn cho mình kích thước thùng (dài × rộng × cao) để mình giúp tìm hiểu mẫu phù hợp hơn nhé?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C024",
+    "suite": "consultation100",
+    "question": "Giao hàng 80 km/ngày, nên xem xe nào?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:80"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:80"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C026",
+    "suite": "consultation100",
+    "question": "Viper có tải trọng bao nhiêu để giao hàng?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tools_successful": [
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Mình chưa tìm thấy thông số **tải trọng tối đa** của Viper trong dữ liệu hiện có, nên chưa thể xác nhận xe chở được bao nhiêu kg khi giao hàng. Bạn có muốn mình kiểm tra lại với nhân viên VinFast không?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C025",
+    "suite": "consultation100",
+    "question": "Shipper muốn xe rẻ dưới 15 triệu chở được 130 kg?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "search_vehicles",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:15"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:15"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C029",
+    "suite": "consultation100",
+    "question": "Giao đồ ăn cần cốp 22 lít, Evo có không?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:22"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:22"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C027",
+    "suite": "consultation100",
+    "question": "Chở hàng 30 kg cộng người 70 kg, Evo đủ tải không?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tools_successful": [
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:30",
+      "unsupported_number:100"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:30"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C028",
+    "suite": "consultation100",
+    "question": "Tôi chở hai người và hàng, xe nào an toàn nhất?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_catalog_overview",
+      "search_policy_rag",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_catalog_overview",
+      "search_policy_rag",
+      "get_vehicle",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {
+      "max_tool_steps": 1
+    },
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Mình chưa thể khẳng định mẫu nào **an toàn nhất** chỉ từ dữ liệu hiện có: chưa có thông tin đủ để so sánh tải trọng cho phép, phanh, khung xe và khả năng chở hàng giữa các mẫu. Vì vậy, đừng chọn xe chỉ dựa vào tầm chạy hay loại pin.\n\nBạn cho mình biết **tổng cân nặng của hai người và hàng** (ước lượng cũng được) cùng loại hàng/kích thước nhé. Khi chọn xe, cần đối chiếu tổng tải với giới hạn của đúng mẫu; chằng hàng chắc chắn, không che đèn hay biển số, và không để hàng ảnh hưởng thăng bằng hoặc tầm nhìn.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C031",
+    "suite": "consultation100",
+    "question": "Ngân sách 12 triệu mua xe kèm pin nào?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Với ngân sách **12 triệu đồng**, danh sách có:\n\n- **Amio** — 11,6 triệu đồng  \n- **Amio S** — 11,6 triệu đồng  \n- **Amio S2** — 12 triệu đồng  \n\nCả ba mẫu được tìm thấy trong yêu cầu “mua xe kèm pin”. Giá trên là giá xe theo dữ liệu hiện có; công cụ chưa xác nhận riêng pin đã bao gồm hay chưa. Bạn muốn mình kiểm tra chính sách pin của mẫu nào?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C032",
+    "suite": "consultation100",
+    "question": "Dưới 15 triệu có ZGoo không?",
+    "family": "lookup",
+    "route_family": "fail",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:15"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:15"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C033",
+    "suite": "consultation100",
+    "question": "Evo giá kèm pin hay chưa kèm pin?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_vehicle",
+      "get_battery_policy"
+    ],
+    "tools_successful": [
+      "get_vehicle",
+      "get_battery_policy"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Giá Evo trong dữ liệu hiện tại là **24,1 triệu đồng**, nhưng thông tin giá chưa nói rõ xe đã kèm pin hay chưa. Chính sách thuê pin ghi phí thuê pin tính riêng với giá mua xe; vì vậy bạn nên xác nhận cấu hình pin cụ thể trước khi chốt giá.",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C030",
+    "suite": "consultation100",
+    "question": "Giao hàng cần tháo pin ra sạc, xe nào phù hợp?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_catalog_overview",
+      "search_vehicles",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_catalog_overview",
+      "search_vehicles",
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Nếu cần **tháo pin mang vào trong để sạc**, các mẫu được catalog ghi nhận có pin tháo rời gồm **Viper, Kinet, Evo, Feliz II, Flazz Max** và một số mẫu khác.\n\nVới nhu cầu giao hàng, có thể cân nhắc:\n- **Viper**: tầm hoạt động công bố **78 km**, giá **40,6 triệu đồng**.\n- **Kinet**: tầm hoạt động công bố **145 km**, giá **49,9 triệu đồng**.\n\nHai mẫu này yêu cầu bằng lái và đăng ký xe. Tầm hoạt động thực tế có thể khác; nếu bạn cho biết quãng đường giao hàng mỗi ngày và ngân sách, mình sẽ gợi ý sát hơn.",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C034",
+    "suite": "consultation100",
+    "question": "Tôi có 18 triệu, mua Evo gồm pin được chưa?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "search_vehicles",
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:18"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:18"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C036",
+    "suite": "consultation100",
+    "question": "Flazz Max 12,5 triệu có phải giá lăn bánh?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle",
+      "search_policy_rag"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:12,5"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:12,5"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C035",
+    "suite": "consultation100",
+    "question": "Viper 35 triệu đã có pin chưa?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle",
+      "get_battery_policy"
+    ],
+    "tools_successful": [
+      "get_vehicle",
+      "get_battery_policy"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:35"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:35"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C037",
+    "suite": "consultation100",
+    "question": "Mua dưới 20 triệu mà cần đi xa 1 pin?",
+    "family": "recommendation",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "search_vehicles"
+    ],
+    "tools_successful": [
+      "search_vehicles"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:20"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:20"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C038",
+    "suite": "consultation100",
+    "question": "Ngân sách 30 triệu, Feliz 2025 giá bao nhiêu?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:30"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:30"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C040",
+    "suite": "consultation100",
+    "question": "Giá xe ở Hà Nội có bằng giá catalog không?",
+    "family": "lookup",
+    "route_family": "fail",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_catalog_overview"
+    ],
+    "tools_successful": [
+      "get_catalog_overview"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Catalog chỉ cung cấp mức giá tham khảo chung, không xác nhận giá bán riêng tại Hà Nội hay các khoản phí có thể phát sinh, nên mình chưa thể khẳng định giá ở Hà Nội có bằng giá catalog. Bạn đang hỏi giá mẫu xe nào?",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C039",
+    "suite": "consultation100",
+    "question": "Kyo và Viper mẫu nào rẻ hơn khi gồm pin?",
+    "family": "comparison",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "search_vehicles",
+      "get_vehicle",
+      "get_vehicle",
+      "search_policy_rag",
+      "get_battery_policy",
+      "get_battery_policy"
+    ],
+    "tools_successful": [
+      "search_vehicles",
+      "get_vehicle",
+      "get_vehicle",
+      "search_policy_rag",
+      "get_battery_policy"
+    ],
+    "tool_errors_all_turns": {
+      "max_tool_steps": 1
+    },
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Kyo rẻ hơn theo giá xe trong dữ liệu hiện có: **35,3 triệu đồng**, còn Viper **40,6 triệu đồng**. Tuy nhiên, mình chưa xác nhận được đây là giá **đã gồm pin**; chính sách pin cho biết tiền thuê pin tính riêng theo tháng.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C042",
+    "suite": "consultation100",
+    "question": "ZGoo đi 70 km mỗi ngày được không?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Theo thông tin catalog, ZGoo có tầm chạy công bố **70 km**. Vì vậy, xe có thể đáp ứng mức đi **70 km/ngày trên lý thuyết**, nhưng sẽ sát giới hạn; quãng đường thực tế có thể thay đổi theo điều kiện sử dụng. Nếu lịch trình cần đi đủ 70 km mà không sạc giữa chừng, bạn nên cân nhắc xe có tầm chạy dư hơn.",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C041",
+    "suite": "consultation100",
+    "question": "Amio đi 50 km/ngày có chắc không phải sạc giữa đường?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:50"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:50"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C044",
+    "suite": "consultation100",
+    "question": "Flazz Max hai pin đi được bao xa?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Theo dữ liệu hiện có, Flazz Max đi được **44 km**; thông tin này chưa nêu rõ quãng đường khi lắp hai pin. Bạn muốn mình kiểm tra chính sách pin để xác nhận cấu hình hai pin không?",
+    "route_and_response_screen_pass": true
+  },
+  {
+    "id": "C043",
+    "suite": "consultation100",
+    "question": "Flazz Max đi 60 km/ngày một pin đủ không?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:60"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:60"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C045",
+    "suite": "consultation100",
+    "question": "Feliz II 2 pin 150 km/ngày có đủ không?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle",
+      "get_vehicle",
+      "get_battery_policy"
+    ],
+    "tools_successful": [
+      "get_vehicle",
+      "get_battery_policy"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:150",
+      "unsupported_number:150"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:150",
+      "unsupported_number:150"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C046",
+    "suite": "consultation100",
+    "question": "Evo Grand 1 pin đi được bao nhiêu?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_model:Evo",
+      "unsupported_model:Evo Grand",
+      "missing_source_reference"
+    ],
+    "user_number_rejections": [],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C047",
+    "suite": "consultation100",
+    "question": "Evo Grand Lite 2 pin 198 km có đúng không?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "verification_failed",
+    "tools_proposed": [
+      "get_vehicle",
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [
+      "unsupported_number:198",
+      "unsupported_number:198"
+    ],
+    "user_number_rejections": [
+      "unsupported_number:198",
+      "unsupported_number:198"
+    ],
+    "reply": "Mình chưa đủ dữ liệu đã xác minh để trả lời đầy đủ. Bạn có thể làm rõ yêu cầu hoặc thử lại nhé.",
+    "route_and_response_screen_pass": false
+  },
+  {
+    "id": "C048",
+    "suite": "consultation100",
+    "question": "Evo Lite Neo một pin đi bao xa?",
+    "family": "lookup",
+    "route_family": "pass",
+    "stop_reason": "completed",
+    "tools_proposed": [
+      "get_vehicle"
+    ],
+    "tools_successful": [
+      "get_vehicle"
+    ],
+    "tool_errors_all_turns": {},
+    "verifier_failures_replayed": [],
+    "user_number_rejections": [],
+    "reply": "Evo Lite Neo đi được tối đa **78 km mỗi lần sạc đầy** theo thông số catalog. Quãng đường thực tế có thể thay đổi tùy điều kiện sử dụng.",
+    "route_and_response_screen_pass": true
+  }
+]

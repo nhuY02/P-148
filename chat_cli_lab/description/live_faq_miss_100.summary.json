@@ -1,0 +1,103 @@
+{
+  "date_utc": "2026-10-11T17:56:55.769673+00:00",
+  "kind": "100 live synthetic questions absent from FAQ canonical/aliases",
+  "question_count": 100,
+  "completed": 100,
+  "cohort": {
+    "paraphrase": 35,
+    "changed_condition": 25,
+    "tool_or_calculation": 25,
+    "out_of_scope": 15
+  },
+  "faq_rows_at_start": 302,
+  "route_counts": {
+    "faq_hit": 27,
+    "source_lookup": 7,
+    "none": 36,
+    "related_only": 14,
+    "out_of_scope": 16
+  },
+  "group_path_counts": [
+    {
+      "group": "changed_condition",
+      "path": "Jev chọn FAQ",
+      "count": 1
+    },
+    {
+      "group": "changed_condition",
+      "path": "Jev không chọn → AI",
+      "count": 24
+    },
+    {
+      "group": "out_of_scope",
+      "path": "Jev xác nhận ngoài phạm vi",
+      "count": 15
+    },
+    {
+      "group": "paraphrase",
+      "path": "Jev chọn FAQ",
+      "count": 32
+    },
+    {
+      "group": "paraphrase",
+      "path": "Jev không chọn → AI",
+      "count": 3
+    },
+    {
+      "group": "tool_or_calculation",
+      "path": "AI trả out_of_scope sau khi Jev chuyển tiếp",
+      "count": 1
+    },
+    {
+      "group": "tool_or_calculation",
+      "path": "Jev không chọn → AI",
+      "count": 24
+    }
+  ],
+  "jev_api_calls": 100,
+  "vilao_api_calls": 154,
+  "jev_api_successes": 100,
+  "vilao_api_successes": 154,
+  "provider_failures": 0,
+  "errors": [],
+  "tokens": {
+    "jev_input_tokens": 304829,
+    "jev_output_tokens": 9819,
+    "ai_prompt_tokens": 4362847,
+    "ai_completion_tokens": 16543,
+    "ai_total_tokens": 4379390
+  },
+  "reported_cost_usd": 0.01280282,
+  "elapsed_seconds": 634.58,
+  "is_live": true,
+  "endpoints": {
+    "jev": "https://openrouter.ai/api/alpha/decisions",
+    "vilao": "https://api.vilao.ai/v1/chat/completions"
+  },
+  "faq_exact_check": "normalized canonical question and alias miss before every call",
+  "persistent_faq_modified": false,
+  "session_history_loaded": false,
+  "raw_provider_responses_saved": false,
+  "api_call_method_counts": {
+    "decide": 100,
+    "assess_faq_equivalence": 10,
+    "plan_sources": 58,
+    "compose_grounded": 58,
+    "verify_rewrite": 28
+  },
+  "tool_cases": {
+    "count": 25,
+    "with_executed_tool_result": 0,
+    "routes": {
+      "none": 21,
+      "related_only": 3,
+      "out_of_scope": 1
+    }
+  },
+  "out_of_scope_calls": {
+    "final_route_count": 16,
+    "direct_jev_short_circuit": 15,
+    "vilao_called_before_final_refusal": 1
+  },
+  "faq_rows_after_live": 302
+}

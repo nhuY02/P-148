@@ -1,0 +1,26 @@
+[
+  {
+    "message": "Giá VinFast Amio là bao nhiêu?",
+    "expected_model": "Amio",
+    "passed": true,
+    "stop_reason": "vehicle_facts"
+  },
+  {
+    "message": "Giá Amio bao nhiêu?",
+    "expected_model": "Amio",
+    "passed": true,
+    "stop_reason": "vehicle_facts"
+  },
+  {
+    "message": "Giá VINFAST   Amio   S2 bao nhiêu?",
+    "expected_model": "Amio S2",
+    "passed": true,
+    "stop_reason": "vehicle_facts"
+  },
+  {
+    "message": "VinFast Kyo giá bao nhiêu?",
+    "expected_model": "Kyo",
+    "passed": true,
+    "stop_reason": "vehicle_facts"
+  }
+]

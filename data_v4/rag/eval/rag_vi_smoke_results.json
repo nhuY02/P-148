@@ -1,0 +1,465 @@
+{
+  "status": "PASS",
+  "evaluated_at": "2026-10-04",
+  "method": "offline Vietnamese lexical + metadata/capability filtering; no external embeddings",
+  "total": 26,
+  "passed": 26,
+  "failed": 0,
+  "results": [
+    {
+      "id": "structured-price",
+      "status": "PASS",
+      "route": "structured",
+      "top_chunks": []
+    },
+    {
+      "id": "structured-range",
+      "status": "PASS",
+      "route": "structured",
+      "top_chunks": []
+    },
+    {
+      "id": "battery-fireproof",
+      "status": "PASS",
+      "expected_topic": "battery_safety",
+      "top_topics": [
+        "battery_safety",
+        "battery_safety",
+        "battery_safety",
+        "fire_and_overheating_response",
+        "fire_and_overheating_response"
+      ],
+      "top_chunks": [
+        "v4-common-battery_safety-03-gioi-han-ket-luan",
+        "v4-common-battery_safety-01-thong-tin-nguon",
+        "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+        "v4-common-fire_and_overheating_response-01-thong-tin-nguon",
+        "v4-common-fire_and_overheating_response-03-gioi-han-ket-luan"
+      ]
+    },
+    {
+      "id": "battery-explosion",
+      "status": "PASS",
+      "expected_topic": "battery_safety",
+      "top_topics": [
+        "battery_safety",
+        "battery_safety",
+        "battery_safety",
+        "fire_and_overheating_response",
+        "battery_charging_swap"
+      ],
+      "top_chunks": [
+        "v4-common-battery_safety-01-thong-tin-nguon",
+        "v4-common-battery_safety-03-gioi-han-ket-luan",
+        "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+        "v4-common-fire_and_overheating_response-01-thong-tin-nguon",
+        "v4-vinfast-amio-03_battery_charging_swap-01"
+      ]
+    },
+    {
+      "id": "overheat",
+      "status": "PASS",
+      "expected_topic": "fire_and_overheating_response",
+      "top_topics": [
+        "fire_and_overheating_response",
+        "fire_and_overheating_response",
+        "fire_and_overheating_response",
+        "battery_safety",
+        "battery_safety"
+      ],
+      "top_chunks": [
+        "v4-common-fire_and_overheating_response-02-huong-dan-luu-y-su-dung",
+        "v4-common-fire_and_overheating_response-01-thong-tin-nguon",
+        "v4-common-fire_and_overheating_response-03-gioi-han-ket-luan",
+        "v4-common-battery_safety-01-thong-tin-nguon",
+        "v4-common-battery_safety-02-huong-dan-luu-y-su-dung"
+      ]
+    },
+    {
+      "id": "fire-response",
+      "status": "PASS",
+      "expected_topic": "fire_and_overheating_response",
+      "top_topics": [
+        "fire_and_overheating_response",
+        "fire_and_overheating_response",
+        "fire_and_overheating_response",
+        "battery_safety",
+        "battery_safety"
+      ],
+      "top_chunks": [
+        "v4-common-fire_and_overheating_response-02-huong-dan-luu-y-su-dung",
+        "v4-common-fire_and_overheating_response-01-thong-tin-nguon",
+        "v4-common-fire_and_overheating_response-03-gioi-han-ket-luan",
+        "v4-common-battery_safety-01-thong-tin-nguon",
+        "v4-common-battery_safety-03-gioi-han-ket-luan"
+      ]
+    },
+    {
+      "id": "flood",
+      "status": "PASS",
+      "expected_topic": "water_and_flood_usage",
+      "top_topics": [
+        "water_and_flood_usage",
+        "water_and_flood_usage",
+        "water_and_flood_usage",
+        "common_misconceptions",
+        "battery_safety"
+      ],
+      "top_chunks": [
+        "v4-common-water_and_flood_usage-02-huong-dan-luu-y-su-dung",
+        "v4-common-water_and_flood_usage-03-gioi-han-ket-luan",
+        "v4-common-water_and_flood_usage-01-thong-tin-nguon",
+        "v4-common-common_misconceptions-01-thong-tin-nguon",
+        "v4-common-battery_safety-01-thong-tin-nguon"
+      ]
+    },
+    {
+      "id": "ip-misconception",
+      "status": "PASS",
+      "expected_topic": "water_and_flood_usage",
+      "top_topics": [
+        "water_and_flood_usage",
+        "water_and_flood_usage",
+        "water_and_flood_usage",
+        "common_misconceptions",
+        "battery_safety"
+      ],
+      "top_chunks": [
+        "v4-common-water_and_flood_usage-01-thong-tin-nguon",
+        "v4-common-water_and_flood_usage-02-huong-dan-luu-y-su-dung",
+        "v4-common-water_and_flood_usage-03-gioi-han-ket-luan",
+        "v4-common-common_misconceptions-01-thong-tin-nguon",
+        "v4-common-battery_safety-01-thong-tin-nguon"
+      ]
+    },
+    {
+      "id": "overnight",
+      "status": "PASS",
+      "expected_topic": "charging_safety",
+      "top_topics": [
+        "charging_safety",
+        "charging_safety",
+        "charging_safety",
+        "battery_charging_swap",
+        "battery_charging_swap"
+      ],
+      "top_chunks": [
+        "v4-common-charging_safety-02-huong-dan-luu-y-su-dung",
+        "v4-common-charging_safety-01-thong-tin-nguon",
+        "v4-common-charging_safety-03-dau-hieu-can-dung",
+        "v4-vinfast-amio-03_battery_charging_swap-01",
+        "v4-vinfast-amio-s-03_battery_charging_swap-01"
+      ]
+    },
+    {
+      "id": "hot-charge",
+      "status": "PASS",
+      "expected_topic": "charging_safety",
+      "top_topics": [
+        "charging_safety",
+        "charging_safety",
+        "charging_safety",
+        "battery_charging_swap",
+        "battery_charging_swap"
+      ],
+      "top_chunks": [
+        "v4-common-charging_safety-02-huong-dan-luu-y-su-dung",
+        "v4-common-charging_safety-01-thong-tin-nguon",
+        "v4-common-charging_safety-03-dau-hieu-can-dung",
+        "v4-vinfast-amio-03_battery_charging_swap-01",
+        "v4-vinfast-amio-s-03_battery_charging_swap-01"
+      ]
+    },
+    {
+      "id": "storage",
+      "status": "PASS",
+      "expected_topic": "battery_storage",
+      "top_topics": [
+        "battery_storage",
+        "battery_storage",
+        "battery_storage",
+        "battery_safety",
+        "battery_safety"
+      ],
+      "top_chunks": [
+        "v4-common-battery_storage-01-thong-tin-nguon",
+        "v4-common-battery_storage-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_storage-03-gioi-han-ket-luan",
+        "v4-common-battery_safety-01-thong-tin-nguon",
+        "v4-common-battery_safety-03-gioi-han-ket-luan"
+      ]
+    },
+    {
+      "id": "low-battery-storage",
+      "status": "PASS",
+      "expected_topic": "battery_storage",
+      "top_topics": [
+        "battery_storage",
+        "battery_storage",
+        "battery_storage",
+        "battery_safety",
+        "battery_safety"
+      ],
+      "top_chunks": [
+        "v4-common-battery_storage-01-thong-tin-nguon",
+        "v4-common-battery_storage-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_storage-03-gioi-han-ket-luan",
+        "v4-common-battery_safety-01-thong-tin-nguon",
+        "v4-common-battery_safety-02-huong-dan-luu-y-su-dung"
+      ]
+    },
+    {
+      "id": "maintenance",
+      "status": "PASS",
+      "expected_topic": "maintenance",
+      "top_topics": [
+        "maintenance",
+        "maintenance",
+        "maintenance_storage",
+        "maintenance_storage",
+        "maintenance_storage"
+      ],
+      "top_chunks": [
+        "v4-common-maintenance-01-thong-tin-nguon",
+        "v4-common-maintenance-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-amio-05_maintenance_storage-01",
+        "v4-vinfast-amio-s-05_maintenance_storage-01",
+        "v4-vinfast-evo-grand-05_maintenance_storage-01"
+      ]
+    },
+    {
+      "id": "warranty",
+      "status": "PASS",
+      "expected_topic": "warranty",
+      "top_topics": [
+        "warranty",
+        "warranty",
+        "battery_charging_swap",
+        "battery_charging_swap",
+        "battery_charging_swap"
+      ],
+      "top_chunks": [
+        "v4-common-warranty-01-thong-tin-nguon",
+        "v4-common-warranty-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-amio-03_battery_charging_swap-01",
+        "v4-vinfast-amio-s-03_battery_charging_swap-01",
+        "v4-vinfast-evo-grand-03_battery_charging_swap-01"
+      ]
+    },
+    {
+      "id": "rental-fee",
+      "status": "PASS",
+      "route": "policy",
+      "top_chunks": []
+    },
+    {
+      "id": "swap-meaning",
+      "status": "PASS",
+      "expected_topic": "common_misconceptions",
+      "top_topics": [
+        "common_misconceptions",
+        "common_misconceptions",
+        "battery_charging_swap",
+        "battery_charging_swap",
+        "battery_charging_swap"
+      ],
+      "top_chunks": [
+        "v4-common-common_misconceptions-01-thong-tin-nguon",
+        "v4-common-common_misconceptions-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-amio-03_battery_charging_swap-01",
+        "v4-vinfast-amio-s-03_battery_charging_swap-01",
+        "v4-vinfast-evo-grand-03_battery_charging_swap-01"
+      ]
+    },
+    {
+      "id": "kinet-count",
+      "status": "PASS",
+      "expected_topic": "battery_charging_swap",
+      "top_topics": [
+        "battery_charging_swap",
+        "battery_charging_swap",
+        "battery_safety",
+        "battery_safety",
+        "battery_safety"
+      ],
+      "top_chunks": [
+        "v4-vinfast-kinet-03_battery_charging_swap-01-thong-tin-nguon",
+        "v4-vinfast-kinet-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_safety-01-thong-tin-nguon",
+        "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_safety-03-gioi-han-ket-luan"
+      ]
+    },
+    {
+      "id": "kinet-swap",
+      "status": "PASS",
+      "expected_topic": "battery_charging_swap",
+      "top_topics": [
+        "battery_charging_swap",
+        "battery_charging_swap",
+        "charging_guidance",
+        "common_misconceptions",
+        "controls_hmi_keys"
+      ],
+      "top_chunks": [
+        "v4-vinfast-kinet-03_battery_charging_swap-01-thong-tin-nguon",
+        "v4-vinfast-kinet-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+        "v4-common-charging_guidance-01-thong-tin-nguon",
+        "v4-common-common_misconceptions-01-thong-tin-nguon",
+        "v4-vinfast-kinet-01_controls_hmi_keys-01-thong-tin-nguon"
+      ]
+    },
+    {
+      "id": "evo-grand-no-swap",
+      "status": "PASS",
+      "expected_topic": "battery_charging_swap",
+      "top_topics": [
+        "battery_charging_swap",
+        "battery_charging_swap",
+        "troubleshooting",
+        "controls_hmi_keys",
+        "app_connectivity"
+      ],
+      "top_chunks": [
+        "v4-vinfast-evo-grand-limited-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-evo-grand-limited-03_battery_charging_swap-01-thong-tin-nguon",
+        "v4-vinfast-evo-grand-limited-06_troubleshooting-01-huong-dan-luu-y-su-dung",
+        "v4-vinfast-evo-grand-limited-01_controls_hmi_keys-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-evo-grand-limited-04_app_connectivity-01-thong-tin-nguon"
+      ]
+    },
+    {
+      "id": "unknown-usb",
+      "status": "PASS",
+      "expected_topic": "controls_hmi_keys",
+      "top_topics": [
+        "controls_hmi_keys",
+        "controls_hmi_keys",
+        "operation_modes_features",
+        "app_connectivity",
+        "app_connectivity"
+      ],
+      "top_chunks": [
+        "v4-vinfast-amio-s2-01_controls_hmi_keys-01-thong-tin-nguon",
+        "v4-vinfast-amio-s2-01_controls_hmi_keys-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-amio-s2-02_operation_modes_features-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-amio-s2-04_app_connectivity-01-thong-tin-nguon",
+        "v4-vinfast-amio-s2-04_app_connectivity-02-huong-dan-luu-y-su-dung"
+      ]
+    },
+    {
+      "id": "app",
+      "status": "PASS",
+      "expected_topic": "app_connectivity",
+      "top_topics": [
+        "app_connectivity",
+        "app_connectivity",
+        "battery_safety",
+        "battery_safety",
+        "battery_safety"
+      ],
+      "top_chunks": [
+        "v4-vinfast-kyo-04_app_connectivity-01-thong-tin-nguon",
+        "v4-vinfast-kyo-04_app_connectivity-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_safety-03-gioi-han-ket-luan",
+        "v4-common-battery_safety-01-thong-tin-nguon"
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "status": "PASS",
+      "expected_topic": "troubleshooting",
+      "top_topics": [
+        "troubleshooting",
+        "troubleshooting",
+        "water_and_flood_usage",
+        "battery_safety",
+        "charging_safety"
+      ],
+      "top_chunks": [
+        "v4-vinfast-kyo-06_troubleshooting-01-huong-dan-luu-y-su-dung",
+        "v4-vinfast-kyo-06_troubleshooting-02-gioi-han-ket-luan",
+        "v4-common-water_and_flood_usage-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+        "v4-common-charging_safety-03-dau-hieu-can-dung"
+      ]
+    },
+    {
+      "id": "configuration-leak",
+      "status": "PASS",
+      "expected_topic": "customer_faq",
+      "top_topics": [
+        "customer_faq",
+        "customer_faq",
+        "battery_charging_swap",
+        "battery_charging_swap",
+        "controls_hmi_keys"
+      ],
+      "top_chunks": [
+        "v4-vinfast-feliz-2025-07_customer_faq-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-feliz-2025-07_customer_faq-01-thong-tin-nguon",
+        "v4-vinfast-feliz-2025-03_battery_charging_swap-01-thong-tin-nguon",
+        "v4-vinfast-feliz-2025-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-feliz-2025-01_controls_hmi_keys-02-huong-dan-luu-y-su-dung"
+      ]
+    },
+    {
+      "id": "unknown-semantics",
+      "status": "PASS",
+      "expected_topic": "common_misconceptions",
+      "top_topics": [
+        "common_misconceptions",
+        "common_misconceptions",
+        "battery_safety",
+        "troubleshooting",
+        "troubleshooting"
+      ],
+      "top_chunks": [
+        "v4-common-common_misconceptions-01-thong-tin-nguon",
+        "v4-common-common_misconceptions-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_safety-03-gioi-han-ket-luan",
+        "v4-vinfast-amio-06_troubleshooting-01",
+        "v4-vinfast-amio-s-06_troubleshooting-01"
+      ]
+    },
+    {
+      "id": "charging-vs-swap",
+      "status": "PASS",
+      "expected_topic": "charging_guidance",
+      "top_topics": [
+        "charging_guidance",
+        "battery_charging_swap",
+        "battery_charging_swap",
+        "battery_charging_swap",
+        "battery_charging_swap"
+      ],
+      "top_chunks": [
+        "v4-common-charging_guidance-01-thong-tin-nguon",
+        "v4-vinfast-amio-s2-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-evo-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-evo-grand-limited-03_battery_charging_swap-02-huong-dan-luu-y-su-dung",
+        "v4-vinfast-feliz-2025-03_battery_charging_swap-02-huong-dan-luu-y-su-dung"
+      ]
+    },
+    {
+      "id": "service",
+      "status": "PASS",
+      "expected_topic": "service",
+      "top_topics": [
+        "service",
+        "service",
+        "battery_safety",
+        "battery_safety",
+        "battery_safety"
+      ],
+      "top_chunks": [
+        "v4-common-service-01-thong-tin-nguon",
+        "v4-common-service-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_safety-02-huong-dan-luu-y-su-dung",
+        "v4-common-battery_safety-01-thong-tin-nguon",
+        "v4-common-battery_safety-03-gioi-han-ket-luan"
+      ]
+    }
+  ]
+}

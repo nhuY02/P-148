@@ -1,0 +1,224 @@
+{
+  "date_utc": "2026-10-12T02:52:09.284119+00:00",
+  "kind": "100 live synthetic questions absent from FAQ and round 1 exact wording",
+  "question_count": 100,
+  "completed": 100,
+  "topic_counts": {
+    "availability": 2,
+    "battery": 5,
+    "battery_service": 5,
+    "catalog": 5,
+    "charging": 5,
+    "comparison": 5,
+    "conversation": 5,
+    "dealer": 2,
+    "features": 5,
+    "fit": 5,
+    "installment": 5,
+    "ownership_cost": 4,
+    "performance": 5,
+    "price_filter": 4,
+    "privacy": 4,
+    "promotion": 2,
+    "purchase_price": 4,
+    "purchase_process": 4,
+    "range": 4,
+    "recommendation": 2,
+    "registration": 2,
+    "safety": 4,
+    "scope": 4,
+    "tool_cost": 4,
+    "warranty": 4
+  },
+  "question_generation": "new natural wording; unused bank item IDs preferred; repeated intents only where topics have too few items",
+  "faq_rows_at_start": 302,
+  "route_counts": {
+    "none": 19,
+    "source_lookup": 12,
+    "faq_hit": 43,
+    "tool_answer": 9,
+    "out_of_scope": 8,
+    "related_only": 9
+  },
+  "group_path_counts": [
+    {
+      "group": "availability",
+      "path": "Jev không chọn → AI",
+      "count": 2
+    },
+    {
+      "group": "battery",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "battery_service",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "catalog",
+      "path": "Jev chọn FAQ",
+      "count": 1
+    },
+    {
+      "group": "catalog",
+      "path": "Jev không chọn → AI",
+      "count": 4
+    },
+    {
+      "group": "charging",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "comparison",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "conversation",
+      "path": "AI trả out_of_scope sau khi Jev chuyển tiếp",
+      "count": 2
+    },
+    {
+      "group": "conversation",
+      "path": "Jev không chọn → AI",
+      "count": 3
+    },
+    {
+      "group": "dealer",
+      "path": "AI trả out_of_scope sau khi Jev chuyển tiếp",
+      "count": 1
+    },
+    {
+      "group": "dealer",
+      "path": "Jev không chọn → AI",
+      "count": 1
+    },
+    {
+      "group": "features",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "fit",
+      "path": "Jev không chọn → AI",
+      "count": 5
+    },
+    {
+      "group": "installment",
+      "path": "Jev không chọn → AI",
+      "count": 5
+    },
+    {
+      "group": "ownership_cost",
+      "path": "Jev chọn FAQ",
+      "count": 2
+    },
+    {
+      "group": "ownership_cost",
+      "path": "Jev không chọn → AI",
+      "count": 2
+    },
+    {
+      "group": "performance",
+      "path": "Jev chọn FAQ",
+      "count": 5
+    },
+    {
+      "group": "price_filter",
+      "path": "Jev chọn FAQ",
+      "count": 4
+    },
+    {
+      "group": "privacy",
+      "path": "Jev xác nhận ngoài phạm vi",
+      "count": 4
+    },
+    {
+      "group": "promotion",
+      "path": "Jev không chọn → AI",
+      "count": 2
+    },
+    {
+      "group": "purchase_price",
+      "path": "Jev chọn FAQ",
+      "count": 3
+    },
+    {
+      "group": "purchase_price",
+      "path": "Jev không chọn → AI",
+      "count": 1
+    },
+    {
+      "group": "purchase_process",
+      "path": "Jev không chọn → AI",
+      "count": 4
+    },
+    {
+      "group": "range",
+      "path": "Jev chọn FAQ",
+      "count": 4
+    },
+    {
+      "group": "recommendation",
+      "path": "Jev chọn FAQ",
+      "count": 2
+    },
+    {
+      "group": "registration",
+      "path": "Jev không chọn → AI",
+      "count": 2
+    },
+    {
+      "group": "safety",
+      "path": "Jev chọn FAQ",
+      "count": 4
+    },
+    {
+      "group": "scope",
+      "path": "Jev không chọn → AI",
+      "count": 4
+    },
+    {
+      "group": "tool_cost",
+      "path": "Jev không chọn → AI",
+      "count": 3
+    },
+    {
+      "group": "tool_cost",
+      "path": "Jev xác nhận ngoài phạm vi",
+      "count": 1
+    },
+    {
+      "group": "warranty",
+      "path": "Jev chọn FAQ",
+      "count": 4
+    }
+  ],
+  "jev_api_calls": 100,
+  "vilao_api_calls": 194,
+  "jev_api_successes": 100,
+  "vilao_api_successes": 194,
+  "provider_failures": 0,
+  "errors": [],
+  "tokens": {
+    "jev_input_tokens": 311902,
+    "jev_output_tokens": 9832,
+    "ai_prompt_tokens": 5059957,
+    "ai_completion_tokens": 25558,
+    "ai_total_tokens": 5085515
+  },
+  "reported_cost_usd": 0.01309988,
+  "elapsed_seconds": 877.11,
+  "is_live": true,
+  "endpoints": {
+    "jev": "https://openrouter.ai/api/alpha/decisions",
+    "vilao": "https://api.vilao.ai/v1/chat/completions"
+  },
+  "faq_exact_check": "normalized canonical question, aliases, and prior round question wording miss before every call",
+  "persistent_faq_modified": false,
+  "session_history_loaded": false,
+  "raw_provider_responses_saved": false
+}

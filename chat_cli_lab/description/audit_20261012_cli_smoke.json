@@ -1,0 +1,42 @@
+[
+  {
+    "case": "offline_price",
+    "exit_code": 0,
+    "route": "source_lookup",
+    "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+    "session_events": [
+      "start",
+      "turn",
+      "close"
+    ],
+    "session_close": {
+      "saved": false,
+      "reason": "no_verified_candidate"
+    }
+  },
+  {
+    "case": "live_social_exact",
+    "exit_code": 0,
+    "route": "social_faq_hit",
+    "answer": "Chào bạn! Mình sẵn sàng hỗ trợ bạn tìm hiểu thông tin xe trong dữ liệu hiện có.",
+    "session_events": [
+      "start",
+      "turn",
+      "close"
+    ],
+    "session_close": {
+      "saved": false,
+      "reason": "no_verified_candidate"
+    }
+  },
+  {
+    "case": "offline_reset_quit",
+    "exit_code": 0,
+    "session_events": [
+      "start",
+      "turn",
+      "reset",
+      "close"
+    ]
+  }
+]

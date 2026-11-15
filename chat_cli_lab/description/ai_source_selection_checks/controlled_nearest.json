@@ -1,0 +1,475 @@
+{
+  "answer": "Các mẫu có giá gần mức bạn nêu nhất, xếp theo độ chênh lệch giá; không hiểu mức này là trần ngân sách.\nEvo Grand Limited: giá mua gồm pin 29,900,000 VNĐ [1]\nFeliz II: giá mua gồm pin 28,700,000 VNĐ [2]\nEvo Grand Premia: giá mua gồm pin 27,900,000 VNĐ [3]\nFeliz 2025: giá mua gồm pin 26,000,000 VNĐ [4]\nVero X: giá mua gồm pin 34,900,000 VNĐ [5]",
+  "citations": [
+    {
+      "number": 1,
+      "source_id": "vinfast_product_evo_grand_limited",
+      "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+      "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+      "evidence_level": "official_primary"
+    },
+    {
+      "number": 2,
+      "source_id": "vinfast_product_feliz_ii",
+      "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+      "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+      "evidence_level": "official_primary"
+    },
+    {
+      "number": 3,
+      "source_id": "vinfast_product_evo_grand_premia",
+      "title": "VinFast Evo Grand Premia official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+      "evidence_level": "official_primary"
+    },
+    {
+      "number": 4,
+      "source_id": "vinfast_product_feliz_2025",
+      "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+      "url": "https://vinfastauto.com/xe-may-dien-feliz",
+      "evidence_level": "official_primary"
+    },
+    {
+      "number": 5,
+      "source_id": "vinfast_product_vero_x",
+      "title": "VinFast Vero X official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+      "evidence_level": "official_primary"
+    }
+  ],
+  "decision": {
+    "source": "ai_sources",
+    "source_selection": {
+      "status": "direct",
+      "selected_ids": [],
+      "price_query": {
+        "mode": "nearest",
+        "value": 30000000,
+        "raw_span": "30tr",
+        "entity_ids": []
+      },
+      "tool_requests": []
+    },
+    "selected_evidence": [
+      {
+        "id": "catalog:vinfast-evo-grand-limited:price_vnd",
+        "text": "Evo Grand Limited: giá mua gồm pin 29,900,000 VNĐ",
+        "sources": [
+          {
+            "source_id": "vinfast_product_evo_grand_limited",
+            "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+            "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+            "evidence_level": "official_primary"
+          }
+        ],
+        "entity_id": "vinfast-evo-grand-limited",
+        "field": "price_vnd",
+        "conditions": [
+          {
+            "field": "price_type",
+            "operator": "=",
+            "value": "purchase_with_battery",
+            "unit": null
+          },
+          {
+            "field": "location",
+            "operator": "=",
+            "value": "national",
+            "unit": null
+          },
+          {
+            "field": "price_context",
+            "operator": "=",
+            "value": "catalog_purchase",
+            "unit": null
+          },
+          {
+            "field": "battery_count",
+            "operator": "=",
+            "value": 1,
+            "unit": "count"
+          }
+        ],
+        "number": 29900000
+      },
+      {
+        "id": "catalog:vinfast-feliz-ii:price_vnd",
+        "text": "Feliz II: giá mua gồm pin 28,700,000 VNĐ",
+        "sources": [
+          {
+            "source_id": "vinfast_product_feliz_ii",
+            "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+            "evidence_level": "official_primary"
+          }
+        ],
+        "entity_id": "vinfast-feliz-ii",
+        "field": "price_vnd",
+        "conditions": [
+          {
+            "field": "price_type",
+            "operator": "=",
+            "value": "purchase_with_battery",
+            "unit": null
+          },
+          {
+            "field": "location",
+            "operator": "=",
+            "value": "national",
+            "unit": null
+          },
+          {
+            "field": "price_context",
+            "operator": "=",
+            "value": "catalog_purchase",
+            "unit": null
+          },
+          {
+            "field": "battery_count",
+            "operator": "=",
+            "value": 1,
+            "unit": "count"
+          }
+        ],
+        "number": 28700000
+      },
+      {
+        "id": "catalog:vinfast-evo-grand-premia:price_vnd",
+        "text": "Evo Grand Premia: giá mua gồm pin 27,900,000 VNĐ",
+        "sources": [
+          {
+            "source_id": "vinfast_product_evo_grand_premia",
+            "title": "VinFast Evo Grand Premia official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+            "evidence_level": "official_primary"
+          }
+        ],
+        "entity_id": "vinfast-evo-grand-premia",
+        "field": "price_vnd",
+        "conditions": [
+          {
+            "field": "price_type",
+            "operator": "=",
+            "value": "purchase_with_battery",
+            "unit": null
+          },
+          {
+            "field": "location",
+            "operator": "=",
+            "value": "national",
+            "unit": null
+          },
+          {
+            "field": "price_context",
+            "operator": "=",
+            "value": "catalog_purchase",
+            "unit": null
+          },
+          {
+            "field": "battery_count",
+            "operator": "=",
+            "value": 1,
+            "unit": "count"
+          }
+        ],
+        "number": 27900000
+      },
+      {
+        "id": "catalog:vinfast-feliz-2025:price_vnd",
+        "text": "Feliz 2025: giá mua gồm pin 26,000,000 VNĐ",
+        "sources": [
+          {
+            "source_id": "vinfast_product_feliz_2025",
+            "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+            "url": "https://vinfastauto.com/xe-may-dien-feliz",
+            "evidence_level": "official_primary"
+          }
+        ],
+        "entity_id": "vinfast-feliz-2025",
+        "field": "price_vnd",
+        "conditions": [
+          {
+            "field": "price_type",
+            "operator": "=",
+            "value": "purchase_with_battery",
+            "unit": null
+          },
+          {
+            "field": "location",
+            "operator": "=",
+            "value": "national",
+            "unit": null
+          },
+          {
+            "field": "price_context",
+            "operator": "=",
+            "value": "catalog_purchase",
+            "unit": null
+          },
+          {
+            "field": "battery_count",
+            "operator": "=",
+            "value": 1,
+            "unit": "count"
+          }
+        ],
+        "number": 26000000
+      },
+      {
+        "id": "catalog:vinfast-vero-x:price_vnd",
+        "text": "Vero X: giá mua gồm pin 34,900,000 VNĐ",
+        "sources": [
+          {
+            "source_id": "vinfast_product_vero_x",
+            "title": "VinFast Vero X official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+            "evidence_level": "official_primary"
+          }
+        ],
+        "entity_id": "vinfast-vero-x",
+        "field": "price_vnd",
+        "conditions": [
+          {
+            "field": "price_type",
+            "operator": "=",
+            "value": "purchase_with_battery",
+            "unit": null
+          },
+          {
+            "field": "location",
+            "operator": "=",
+            "value": "national",
+            "unit": null
+          },
+          {
+            "field": "price_context",
+            "operator": "=",
+            "value": "catalog_purchase",
+            "unit": null
+          },
+          {
+            "field": "battery_count",
+            "operator": "=",
+            "value": 1,
+            "unit": "count"
+          }
+        ],
+        "number": 34900000
+      }
+    ],
+    "tool_requests": [],
+    "tool_input_refs": {
+      "entities": {
+        "field": "vehicle_ids",
+        "value": [],
+        "origin": "catalog_mentions"
+      }
+    },
+    "query_frame": null,
+    "planner_usage": {},
+    "faq_decision": {
+      "selected_key": null,
+      "relevance": "related",
+      "confidence": 1,
+      "reason": "controlled"
+    },
+    "jev_trace": {},
+    "faq_validation": {
+      "valid": false,
+      "reason": "no_selection"
+    },
+    "candidate_search": {
+      "reason": "no_candidate",
+      "detail": "no_eligible_faq",
+      "eligible_rows": 0,
+      "excluded_private_or_blank": 0,
+      "scored_rows": 0,
+      "selected_keys": [],
+      "limit": 4
+    },
+    "routing": {
+      "branch": "ai",
+      "reason": "ai_source_selection",
+      "relevance": "related",
+      "confidence": 1,
+      "unrelated_min_confidence": 0.8
+    }
+  },
+  "writer": {
+    "called": true,
+    "applied": true,
+    "acceptance": "validated",
+    "canonical_question": null,
+    "usage": {}
+  },
+  "route": "source_lookup",
+  "units": [
+    {
+      "status": "direct",
+      "route": "ai_source_selection"
+    }
+  ],
+  "faq_save": {
+    "saved": false,
+    "reason": "session_or_pending"
+  },
+  "mode": "live",
+  "source_fingerprint": "1d0c4a1b7f22",
+  "clarification": {
+    "reason": "ai_session_context",
+    "resumed": false
+  },
+  "session": {
+    "current_vehicle": null,
+    "current_vehicles": [
+      "vinfast-evo-grand-limited",
+      "vinfast-feliz-ii",
+      "vinfast-evo-grand-premia",
+      "vinfast-feliz-2025",
+      "vinfast-vero-x"
+    ],
+    "tool_inputs": {},
+    "profile": {},
+    "recommendation_active": false,
+    "purchase_method": null,
+    "price_sensitive": false,
+    "pending": null,
+    "last_outcome": {
+      "operation": "ai_sources",
+      "question": "có những xe nào loanh quanh 30tr",
+      "answer": "Các mẫu có giá gần mức bạn nêu nhất, xếp theo độ chênh lệch giá; không hiểu mức này là trần ngân sách.\nEvo Grand Limited: giá mua gồm pin 29,900,000 VNĐ [1]\nFeliz II: giá mua gồm pin 28,700,000 VNĐ [2]\nEvo Grand Premia: giá mua gồm pin 27,900,000 VNĐ [3]\nFeliz 2025: giá mua gồm pin 26,000,000 VNĐ [4]\nVero X: giá mua gồm pin 34,900,000 VNĐ [5]",
+      "citations": [
+        {
+          "number": 1,
+          "source_id": "vinfast_product_evo_grand_limited",
+          "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+          "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 2,
+          "source_id": "vinfast_product_feliz_ii",
+          "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+          "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 3,
+          "source_id": "vinfast_product_evo_grand_premia",
+          "title": "VinFast Evo Grand Premia official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 4,
+          "source_id": "vinfast_product_feliz_2025",
+          "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+          "url": "https://vinfastauto.com/xe-may-dien-feliz",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 5,
+          "source_id": "vinfast_product_vero_x",
+          "title": "VinFast Vero X official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+          "evidence_level": "official_primary"
+        }
+      ],
+      "source_selection": {
+        "status": "direct",
+        "selected_ids": [],
+        "price_query": {
+          "mode": "nearest",
+          "value": 30000000,
+          "raw_span": "30tr",
+          "entity_ids": []
+        },
+        "tool_requests": []
+      }
+    },
+    "faq_candidate": null,
+    "feedback_target": {
+      "question": "có những xe nào loanh quanh 30tr",
+      "answer": "Các mẫu có giá gần mức bạn nêu nhất, xếp theo độ chênh lệch giá; không hiểu mức này là trần ngân sách.\nEvo Grand Limited: giá mua gồm pin 29,900,000 VNĐ [1]\nFeliz II: giá mua gồm pin 28,700,000 VNĐ [2]\nEvo Grand Premia: giá mua gồm pin 27,900,000 VNĐ [3]\nFeliz 2025: giá mua gồm pin 26,000,000 VNĐ [4]\nVero X: giá mua gồm pin 34,900,000 VNĐ [5]",
+      "faq_key": null
+    },
+    "revision_context": null,
+    "recommendation_constraints": {}
+  },
+  "session_changes": {
+    "current_vehicles": {
+      "before": [],
+      "after": [
+        "vinfast-evo-grand-limited",
+        "vinfast-feliz-ii",
+        "vinfast-evo-grand-premia",
+        "vinfast-feliz-2025",
+        "vinfast-vero-x"
+      ]
+    },
+    "last_outcome": {
+      "before": null,
+      "after": {
+        "operation": "ai_sources",
+        "question": "có những xe nào loanh quanh 30tr",
+        "answer": "Các mẫu có giá gần mức bạn nêu nhất, xếp theo độ chênh lệch giá; không hiểu mức này là trần ngân sách.\nEvo Grand Limited: giá mua gồm pin 29,900,000 VNĐ [1]\nFeliz II: giá mua gồm pin 28,700,000 VNĐ [2]\nEvo Grand Premia: giá mua gồm pin 27,900,000 VNĐ [3]\nFeliz 2025: giá mua gồm pin 26,000,000 VNĐ [4]\nVero X: giá mua gồm pin 34,900,000 VNĐ [5]",
+        "citations": [
+          {
+            "number": 1,
+            "source_id": "vinfast_product_evo_grand_limited",
+            "title": "Trang sản phẩm chính thức vinfast-evo-grand-limited",
+            "url": "https://vinfastauto.com/xe-may-dien-evo-grand-limited",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 2,
+            "source_id": "vinfast_product_feliz_ii",
+            "title": "Trang sản phẩm chính thức vinfast-feliz-ii",
+            "url": "https://vinfastauto.com/xe-may-dien-vinfast-feliz-II",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 3,
+            "source_id": "vinfast_product_evo_grand_premia",
+            "title": "VinFast Evo Grand Premia official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 4,
+            "source_id": "vinfast_product_feliz_2025",
+            "title": "Trang sản phẩm chính thức vinfast-feliz-2025",
+            "url": "https://vinfastauto.com/xe-may-dien-feliz",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 5,
+            "source_id": "vinfast_product_vero_x",
+            "title": "VinFast Vero X official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-verox",
+            "evidence_level": "official_primary"
+          }
+        ],
+        "source_selection": {
+          "status": "direct",
+          "selected_ids": [],
+          "price_query": {
+            "mode": "nearest",
+            "value": 30000000,
+            "raw_span": "30tr",
+            "entity_ids": []
+          },
+          "tool_requests": []
+        }
+      }
+    },
+    "feedback_target": {
+      "before": null,
+      "after": {
+        "question": "có những xe nào loanh quanh 30tr",
+        "answer": "Các mẫu có giá gần mức bạn nêu nhất, xếp theo độ chênh lệch giá; không hiểu mức này là trần ngân sách.\nEvo Grand Limited: giá mua gồm pin 29,900,000 VNĐ [1]\nFeliz II: giá mua gồm pin 28,700,000 VNĐ [2]\nEvo Grand Premia: giá mua gồm pin 27,900,000 VNĐ [3]\nFeliz 2025: giá mua gồm pin 26,000,000 VNĐ [4]\nVero X: giá mua gồm pin 34,900,000 VNĐ [5]",
+        "faq_key": null
+      }
+    }
+  }
+}

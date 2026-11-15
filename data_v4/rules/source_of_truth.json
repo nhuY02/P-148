@@ -1,0 +1,9 @@
+{
+  "version": 4,
+  "raw_evidence_archive": "sources/super_data_vinfast_motorbike.docx",
+  "runtime_structured": "structured/vehicles.json",
+  "runtime_energy_profiles": "structured/energy_profiles.json",
+  "runtime_policies": "policies/policies.json",
+  "runtime_rag_chunks": "rag/processed/rag_chunks.jsonl",
+  "unknown_semantics": "null means unknown/unverified; never coerce to false or zero"
+}

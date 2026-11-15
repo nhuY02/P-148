@@ -1,0 +1,318 @@
+[
+  {
+    "id": "fresh_cache",
+    "turns": [
+      "Cho hỏi giá của Amio S2?",
+      "Giá xe Amio S2 bao nhiêu vậy?"
+    ],
+    "frames": [
+      {
+        "operation": "lookup",
+        "question_units": [
+          {
+            "operation": "lookup",
+            "entity_ids": [
+              "vinfast-amio-s2"
+            ],
+            "field": "price_vnd",
+            "conditions": [],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      }
+    ],
+    "checks": {
+      "routes": [
+        "faq_hit"
+      ],
+      "source_min": 1,
+      "faq_items": 1
+    }
+  },
+  {
+    "id": "source_mismatch_guard",
+    "turns": [
+      "Cho hỏi giá của Amio S2?",
+      "Nếu chưa gồm pin thì giá Amio S2 là bao nhiêu?"
+    ],
+    "frames": [
+      {
+        "operation": "lookup",
+        "question_units": [
+          {
+            "operation": "lookup",
+            "entity_ids": [
+              "vinfast-amio-s2"
+            ],
+            "field": "price_vnd",
+            "conditions": [],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      },
+      {
+        "operation": "lookup",
+        "question_units": [
+          {
+            "operation": "lookup",
+            "entity_ids": [
+              "vinfast-amio-s2"
+            ],
+            "field": "price_vnd",
+            "conditions": [
+              {
+                "field": "price_type",
+                "operator": "=",
+                "value": "vehicle_without_battery",
+                "unit": null,
+                "raw_span": "chưa gồm pin"
+              }
+            ],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      }
+    ],
+    "checks": {
+      "routes": [
+        "source_lookup"
+      ],
+      "no_sources": true,
+      "faq_items": 1,
+      "forbid": [
+        "12,000,000"
+      ]
+    }
+  },
+  {
+    "id": "fresh_usb",
+    "turns": [
+      "Evo có chỗ sạc USB chứ?"
+    ],
+    "frames": [
+      {
+        "operation": "lookup",
+        "question_units": [
+          {
+            "operation": "lookup",
+            "entity_ids": [
+              "vinfast-evo"
+            ],
+            "field": "feature",
+            "conditions": [],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      }
+    ],
+    "checks": {
+      "routes": [
+        "source_lookup"
+      ],
+      "source_min": 1,
+      "faq_items": 1
+    }
+  },
+  {
+    "id": "ac_gap",
+    "turns": [
+      "Với Amio S2, sạc AC kéo dài bao lâu vậy?"
+    ],
+    "frames": [
+      {
+        "operation": "lookup",
+        "question_units": [
+          {
+            "operation": "lookup",
+            "entity_ids": [
+              "vinfast-amio-s2"
+            ],
+            "field": "charging_hours",
+            "conditions": [],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      }
+    ],
+    "checks": {
+      "routes": [
+        "source_lookup"
+      ],
+      "no_sources": true,
+      "faq_items": 0,
+      "forbid": [
+        "4.5 giờ"
+      ]
+    }
+  },
+  {
+    "id": "multi_price_speed",
+    "turns": [
+      "Amio S2 giá gì và tốc độ cực đại là bao nhiêu?"
+    ],
+    "frames": [
+      {
+        "operation": "multi",
+        "question_units": [
+          {
+            "operation": "lookup",
+            "entity_ids": [
+              "vinfast-amio-s2"
+            ],
+            "field": "price_vnd",
+            "conditions": [],
+            "negated": false,
+            "canonical_question": null
+          },
+          {
+            "operation": "lookup",
+            "entity_ids": [
+              "vinfast-amio-s2"
+            ],
+            "field": "max_speed_kmh",
+            "conditions": [],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      }
+    ],
+    "checks": {
+      "routes": [
+        "multi"
+      ],
+      "source_min": 1,
+      "faq_items": 0
+    }
+  },
+  {
+    "id": "fresh_income",
+    "turns": [
+      "Thu nhập mỗi tháng của tôi là 9 triệu"
+    ],
+    "frames": [
+      {
+        "operation": "recommend",
+        "question_units": [
+          {
+            "operation": "recommend",
+            "entity_ids": [],
+            "field": null,
+            "conditions": [
+              {
+                "field": "monthly_income",
+                "operator": "=",
+                "value": 9000000,
+                "unit": "vnd_per_month",
+                "raw_span": "9 triệu"
+              }
+            ],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      }
+    ],
+    "checks": {
+      "routes": [
+        "session_only",
+        "needs_info",
+        "clarify"
+      ],
+      "no_sources": true,
+      "faq_items": 0
+    }
+  },
+  {
+    "id": "fresh_installment",
+    "turns": [
+      "Amio S2 trả góp, trả trước 6 triệu, góp tối đa 800000 đồng/tháng, kỳ hạn 18 tháng"
+    ],
+    "frames": [
+      {
+        "operation": "recommend",
+        "question_units": [
+          {
+            "operation": "recommend",
+            "entity_ids": [
+              "vinfast-amio-s2"
+            ],
+            "field": null,
+            "conditions": [
+              {
+                "field": "down_payment",
+                "operator": "=",
+                "value": 6000000,
+                "unit": "vnd",
+                "raw_span": "trả trước 6 triệu"
+              },
+              {
+                "field": "monthly_payment_limit",
+                "operator": "<=",
+                "value": 800000,
+                "unit": "vnd_per_month",
+                "raw_span": "góp tối đa 800000 đồng/tháng"
+              }
+            ],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      }
+    ],
+    "checks": {
+      "routes": [
+        "no_evidence"
+      ],
+      "no_sources": true,
+      "faq_items": 0,
+      "forbid": [
+        "được duyệt"
+      ]
+    }
+  },
+  {
+    "id": "fresh_negative",
+    "turns": [
+      "Amio S2 tốc độ -22 km/h là sao?"
+    ],
+    "frames": [
+      {
+        "operation": "lookup",
+        "question_units": [
+          {
+            "operation": "lookup",
+            "entity_ids": [
+              "vinfast-amio-s2"
+            ],
+            "field": "max_speed_kmh",
+            "conditions": [],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      }
+    ],
+    "checks": {
+      "routes": [
+        "clarify"
+      ],
+      "no_sources": true,
+      "faq_items": 0
+    }
+  }
+]

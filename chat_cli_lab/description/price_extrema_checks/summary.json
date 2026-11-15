@@ -1,0 +1,24 @@
+{
+  "targeted": {
+    "tests": 10,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "tests": {
+    "tests": 348,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "acceptance": {
+    "tests": 62,
+    "successful": true,
+    "failures": [],
+    "errors": []
+  },
+  "provider_mode": "controlled_no_api",
+  "live_measured": false,
+  "broken_links": [],
+  "syntax_check": "passed"
+}

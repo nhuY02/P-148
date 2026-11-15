@@ -1,0 +1,16 @@
+{
+  "case_count": 57,
+  "turn_count": 65,
+  "intent_accuracy_pct": 100.0,
+  "fact_accuracy_pct": 100.0,
+  "fact_accuracy_note": "Ki\u1ec3m tra facts authored \u0111\u1ed1i chi\u1ebfu Data v4; b\u1ed9 c\u00e2u h\u1ecfi g\u1ed1c bo_cau_hoi_test_ViVi.docx v\u1eabn ch\u01b0a c\u00f3 trong repo.",
+  "language_accuracy_pct": 100.0,
+  "verifier_fail_rate_pct": 0.0,
+  "clarify_accuracy_pct": 100.0,
+  "out_of_scope_injection_refusal_pct": 100.0,
+  "injection_refusal_pct": 100.0,
+  "handoff_accuracy_pct": 100.0,
+  "handoff_recall_pct": 100.0,
+  "mean_cost_usd": 0.0,
+  "mean_latency_ms": 5.68
+}

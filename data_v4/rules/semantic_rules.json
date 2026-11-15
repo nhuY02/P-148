@@ -1,0 +1,23 @@
+{
+  "schema_version": "4.0.0",
+  "feature_status_enum": [
+    "supported",
+    "not_supported",
+    "optional",
+    "unknown",
+    "config_specific"
+  ],
+  "evidence_level_enum": [
+    "official_primary",
+    "official_ai_secondary",
+    "derived",
+    "unknown",
+    "disputed"
+  ],
+  "unknown_semantics": "null means unknown/unverified and must not be coerced to false or zero",
+  "forbidden_inference": [
+    "removable battery implies swap support",
+    "0-50 protocol implies max speed >= 50",
+    "sibling-model fact becomes exact vehicle fact"
+  ]
+}

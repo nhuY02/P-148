@@ -1,0 +1,22 @@
+test_conflicting_exact_rows_do_not_choose_arbitrarily (test_faq_gate_trace.FAQGateTraceTests.test_conflicting_exact_rows_do_not_choose_arbitrarily) ... ok
+test_dedup_and_alias_survive_json_restart (test_faq_gate_trace.FAQGateTraceTests.test_dedup_and_alias_survive_json_restart) ... ok
+test_disputed_or_expired_target_is_not_merged (test_faq_gate_trace.FAQGateTraceTests.test_disputed_or_expired_target_is_not_merged) ... ok
+test_existing_same_canonical_duplicates_still_hit_exact_without_jev (test_faq_gate_trace.FAQGateTraceTests.test_existing_same_canonical_duplicates_still_hit_exact_without_jev) ... ok
+test_fast_alias_hit_updates_usage_without_confirming_user_satisfaction (test_faq_gate_trace.FAQGateTraceTests.test_fast_alias_hit_updates_usage_without_confirming_user_satisfaction) ... ok
+test_jev_selection_included_default_price_replays_without_ai (test_faq_gate_trace.FAQGateTraceTests.test_jev_selection_included_default_price_replays_without_ai) ... ok
+test_low_confidence_key_cannot_be_approved_by_replay (test_faq_gate_trace.FAQGateTraceTests.test_low_confidence_key_cannot_be_approved_by_replay) ... ok
+test_low_confidence_provider_records_actual_selection_threshold (test_faq_gate_trace.FAQGateTraceTests.test_low_confidence_provider_records_actual_selection_threshold) ... ok
+test_new_verified_same_canonical_and_evidence_reuses_key (test_faq_gate_trace.FAQGateTraceTests.test_new_verified_same_canonical_and_evidence_reuses_key) ... ok
+test_pending_followup_keeps_original_choice_and_suppression_reason (test_faq_gate_trace.FAQGateTraceTests.test_pending_followup_keeps_original_choice_and_suppression_reason) ... ok
+test_provider_rejects_nonfinite_selection_confidence (test_faq_gate_trace.FAQGateTraceTests.test_provider_rejects_nonfinite_selection_confidence) ... ok
+test_raw_jev_choice_survives_revision_suppression (test_faq_gate_trace.FAQGateTraceTests.test_raw_jev_choice_survives_revision_suppression) ... ok
+test_rejected_scope_keeps_reason_and_calls_ai (test_faq_gate_trace.FAQGateTraceTests.test_rejected_scope_keeps_reason_and_calls_ai) ... ok
+test_tampered_alias_cannot_use_fast_path (test_faq_gate_trace.FAQGateTraceTests.test_tampered_alias_cannot_use_fast_path) ... ok
+test_uncertain_choice_cannot_bypass_relevance_guard_via_replay (test_faq_gate_trace.FAQGateTraceTests.test_uncertain_choice_cannot_bypass_relevance_guard_via_replay) ... ok
+test_verified_alias_hit_has_no_jev_call (test_faq_gate_trace.FAQGateTraceTests.test_verified_alias_hit_has_no_jev_call) ... ok
+test_without_battery_same_canonical_does_not_merge (test_faq_gate_trace.FAQGateTraceTests.test_without_battery_same_canonical_does_not_merge) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.303s
+
+OK

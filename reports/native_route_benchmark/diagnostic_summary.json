@@ -1,0 +1,43 @@
+{
+  "consultation100": {
+    "cases": 48,
+    "route_family": {
+      "pass": 46,
+      "fail": 2
+    },
+    "stop_reasons": {
+      "completed": 21,
+      "verification_failed": 26,
+      "invalid_tool_protocol": 1
+    },
+    "route_and_response_screen_pass": 17,
+    "cases_with_user_number_rejections": 23,
+    "cases_with_tool_errors": 3,
+    "note": "Broad tool-family screening; neither pass proves semantic answer correctness. Numeric replay may omit tool output not sent to a subsequent model request."
+  },
+  "pipeline64": {
+    "cases": 0,
+    "route_family": {},
+    "stop_reasons": {},
+    "route_and_response_screen_pass": 0,
+    "cases_with_user_number_rejections": 0,
+    "cases_with_tool_errors": 0,
+    "note": "Broad tool-family screening; neither pass proves semantic answer correctness. Numeric replay may omit tool output not sent to a subsequent model request."
+  },
+  "all": {
+    "cases": 48,
+    "route_family": {
+      "pass": 46,
+      "fail": 2
+    },
+    "stop_reasons": {
+      "completed": 21,
+      "verification_failed": 26,
+      "invalid_tool_protocol": 1
+    },
+    "route_and_response_screen_pass": 17,
+    "cases_with_user_number_rejections": 23,
+    "cases_with_tool_errors": 3,
+    "note": "Broad tool-family screening; neither pass proves semantic answer correctness. Numeric replay may omit tool output not sent to a subsequent model request."
+  }
+}

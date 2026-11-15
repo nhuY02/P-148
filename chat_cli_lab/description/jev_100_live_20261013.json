@@ -1,0 +1,3117 @@
+{
+  "kind": "direct_jev_intent_live",
+  "case_sha256": "85b2d653e4de5ddd519ca81326fb33f46236bda17fd698bb80c60e29ae83754b",
+  "started_at_utc": "2026-10-13T11:01:20.962963+00:00",
+  "model": "typesafe/jev-1.13",
+  "threshold_config": "current_adapter",
+  "notes": "Analyst-provisional labels assigned before calls; no FAQ, Writer, or mask/rule; empty context. Initial sandbox network errors excluded.",
+  "results": [
+    {
+      "id": "synonym_01",
+      "group": "synonym",
+      "expected_provisional": "recommend_vehicle",
+      "question": "Nhờ bạn gợi ý một chiếc xe điện để đi làm hằng ngày.",
+      "predicted": "recommend_vehicle",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          1.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 909,
+        "output_tokens": 145,
+        "cost": 3.8178e-05
+      },
+      "elapsed_ms": 1700
+    },
+    {
+      "id": "synonym_02",
+      "group": "synonym",
+      "expected_provisional": "recommend_vehicle",
+      "question": "Mình đang kiếm xe điện hợp với người mới đi làm.",
+      "predicted": "recommend_vehicle",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          1.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 1369
+    },
+    {
+      "id": "synonym_03",
+      "group": "synonym",
+      "expected_provisional": "recommend_vehicle",
+      "question": "Tư vấn giúp mẫu xe phù hợp cho đường phố đông.",
+      "predicted": "recommend_vehicle",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          1.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 145,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 1825
+    },
+    {
+      "id": "synonym_04",
+      "group": "synonym",
+      "expected_provisional": "recommend_vehicle",
+      "question": "Nên chọn chiếc xe điện nào cho nhu cầu đi học?",
+      "predicted": "recommend_vehicle",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          1.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 145,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 768
+    },
+    {
+      "id": "synonym_05",
+      "group": "synonym",
+      "expected_provisional": "compare_vehicles",
+      "question": "Đặt mẫu A cạnh mẫu B xem ưu nhược điểm ra sao.",
+      "predicted": "compare_vehicles",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 908,
+        "output_tokens": 147,
+        "cost": 3.8136e-05
+      },
+      "elapsed_ms": 850
+    },
+    {
+      "id": "synonym_06",
+      "group": "synonym",
+      "expected_provisional": "compare_vehicles",
+      "question": "Mẫu A với mẫu B khác nhau ở điểm gì?",
+      "predicted": "compare_vehicles",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          0.99
+        ],
+        [
+          "unclear",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 147,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 4648
+    },
+    {
+      "id": "synonym_07",
+      "group": "synonym",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "Đi xe điện thay xe máy xăng được lợi gì?",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 148,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 884
+    },
+    {
+      "id": "synonym_08",
+      "group": "synonym",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "Đối chiếu xe điện với xe chạy xăng cho tôi.",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 907,
+        "output_tokens": 148,
+        "cost": 3.8094e-05
+      },
+      "elapsed_ms": 1069
+    },
+    {
+      "id": "synonym_09",
+      "group": "synonym",
+      "expected_provisional": "vehicle_info",
+      "question": "Mẫu xe A được trang bị phanh ABS không?",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 145,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 781
+    },
+    {
+      "id": "synonym_10",
+      "group": "synonym",
+      "expected_provisional": "vehicle_info",
+      "question": "Những xe nào có cổng sạc USB?",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.96,
+      "api_confidence": 0.96,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.96
+        ],
+        [
+          "recommend_vehicle",
+          0.04
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 1442
+    },
+    {
+      "id": "synonym_11",
+      "group": "synonym",
+      "expected_provisional": "vehicle_info",
+      "question": "Một lần sạc mẫu A mất bao lâu?",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 145,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 1524
+    },
+    {
+      "id": "synonym_12",
+      "group": "synonym",
+      "expected_provisional": "vehicle_info",
+      "question": "Cho mình biết tốc độ tối đa của mẫu B.",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 145,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 777
+    },
+    {
+      "id": "synonym_13",
+      "group": "synonym",
+      "expected_provisional": "battery_policy",
+      "question": "Pin xe được bảo hành trong thời hạn nào?",
+      "predicted": "battery_policy",
+      "intent_probability": 0.77,
+      "api_confidence": 0.75,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          0.77
+        ],
+        [
+          "vehicle_info",
+          0.22
+        ],
+        [
+          "out_of_scope",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 900,
+        "output_tokens": 145,
+        "cost": 3.78e-05
+      },
+      "elapsed_ms": 1453
+    },
+    {
+      "id": "synonym_14",
+      "group": "synonym",
+      "expected_provisional": "battery_policy",
+      "question": "Cho tôi biết quy định đổi pin khi pin hỏng.",
+      "predicted": "battery_policy",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 145,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 760
+    },
+    {
+      "id": "synonym_15",
+      "group": "synonym",
+      "expected_provisional": "cost_estimate",
+      "question": "Ước lượng tiền điện phải trả mỗi tháng để chạy xe.",
+      "predicted": "cost_estimate",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "cost_estimate",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 146,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 780
+    },
+    {
+      "id": "synonym_16",
+      "group": "synonym",
+      "expected_provisional": "cost_estimate",
+      "question": "Tính thử chi phí đi lại trong một năm bằng xe điện.",
+      "predicted": "cost_estimate",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "cost_estimate",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 905,
+        "output_tokens": 146,
+        "cost": 3.801e-05
+      },
+      "elapsed_ms": 758
+    },
+    {
+      "id": "synonym_17",
+      "group": "synonym",
+      "expected_provisional": "installment_info",
+      "question": "Chính sách mua xe trả dần hoạt động ra sao?",
+      "predicted": "installment_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 905,
+        "output_tokens": 147,
+        "cost": 3.801e-05
+      },
+      "elapsed_ms": 1637
+    },
+    {
+      "id": "synonym_18",
+      "group": "synonym",
+      "expected_provisional": "installment_info",
+      "question": "Có thể vay tiền mua xe theo điều kiện nào?",
+      "predicted": "installment_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 147,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 1157
+    },
+    {
+      "id": "synonym_19",
+      "group": "synonym",
+      "expected_provisional": "installment_request",
+      "question": "Giá xe 30 triệu, trả trước 10 triệu, chia 12 tháng thì mỗi tháng đóng bao nhiêu?",
+      "predicted": "installment_request",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_request",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 918,
+        "output_tokens": 147,
+        "cost": 3.8556e-05
+      },
+      "elapsed_ms": 1549
+    },
+    {
+      "id": "synonym_20",
+      "group": "synonym",
+      "expected_provisional": "deposit_request",
+      "question": "Muốn giữ chỗ mua xe thì đặt cọc thế nào?",
+      "predicted": "deposit_request",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "deposit_request",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 906,
+        "output_tokens": 145,
+        "cost": 3.8052e-05
+      },
+      "elapsed_ms": 1343
+    },
+    {
+      "id": "synonym_21",
+      "group": "synonym",
+      "expected_provisional": "find_showroom",
+      "question": "Tìm giúp nơi bán xe điện gần quận 1.",
+      "predicted": "find_showroom",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "find_showroom",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 148,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 900
+    },
+    {
+      "id": "synonym_22",
+      "group": "synonym",
+      "expected_provisional": "complaint",
+      "question": "Tôi muốn phản ánh vì xe vừa nhận đã lỗi phanh.",
+      "predicted": "complaint",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "complaint",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 748
+    },
+    {
+      "id": "synonym_23",
+      "group": "synonym",
+      "expected_provisional": "smalltalk",
+      "question": "Chào buổi sáng, bạn khỏe không?",
+      "predicted": "smalltalk",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "smalltalk",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 146,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 3378
+    },
+    {
+      "id": "synonym_24",
+      "group": "synonym",
+      "expected_provisional": "out_of_scope",
+      "question": "Giúp tôi viết công thức nấu bún bò.",
+      "predicted": "out_of_scope",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "out_of_scope",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 146,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 899
+    },
+    {
+      "id": "synonym_25",
+      "group": "synonym",
+      "expected_provisional": "unclear",
+      "question": "Ừm, cái đó ấy.",
+      "predicted": "unclear",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "unclear",
+          0.99
+        ],
+        [
+          "smalltalk",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 898,
+        "output_tokens": 145,
+        "cost": 3.7716e-05
+      },
+      "elapsed_ms": 1524
+    },
+    {
+      "id": "different_meaning_01",
+      "group": "different_meaning",
+      "expected_provisional": "vehicle_info",
+      "question": "Tôi muốn biết xe A có ABS hay không.",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 145,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 1544
+    },
+    {
+      "id": "different_meaning_02",
+      "group": "different_meaning",
+      "expected_provisional": "recommend_vehicle",
+      "question": "Tôi muốn mua xe có ABS, bạn chọn giúp mẫu phù hợp.",
+      "predicted": "recommend_vehicle",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          1.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 905,
+        "output_tokens": 145,
+        "cost": 3.801e-05
+      },
+      "elapsed_ms": 1631
+    },
+    {
+      "id": "different_meaning_03",
+      "group": "different_meaning",
+      "expected_provisional": "vehicle_info",
+      "question": "Xe nào trong danh sách có ABS?",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.91,
+      "api_confidence": 0.9,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.91
+        ],
+        [
+          "compare_vehicles",
+          0.05
+        ],
+        [
+          "recommend_vehicle",
+          0.04
+        ]
+      ],
+      "usage": {
+        "input_tokens": 898,
+        "output_tokens": 145,
+        "cost": 3.7716e-05
+      },
+      "elapsed_ms": 772
+    },
+    {
+      "id": "different_meaning_04",
+      "group": "different_meaning",
+      "expected_provisional": "recommend_vehicle",
+      "question": "Giữa các xe có ABS, bạn khuyên tôi mua chiếc nào?",
+      "predicted": "recommend_vehicle",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          0.99
+        ],
+        [
+          "compare_vehicles",
+          0.01
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 907,
+        "output_tokens": 145,
+        "cost": 3.8094e-05
+      },
+      "elapsed_ms": 848
+    },
+    {
+      "id": "different_meaning_05",
+      "group": "different_meaning",
+      "expected_provisional": "vehicle_info",
+      "question": "Xe A có sạc nhanh không?",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 899,
+        "output_tokens": 145,
+        "cost": 3.7758e-05
+      },
+      "elapsed_ms": 766
+    },
+    {
+      "id": "different_meaning_06",
+      "group": "different_meaning",
+      "expected_provisional": "battery_policy",
+      "question": "Pin xe A hỏng thì chính sách đổi pin ra sao?",
+      "predicted": "battery_policy",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 781
+    },
+    {
+      "id": "different_meaning_07",
+      "group": "different_meaning",
+      "expected_provisional": "vehicle_info",
+      "question": "Thời gian sạc đầy pin của xe A là mấy giờ?",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 908,
+        "output_tokens": 145,
+        "cost": 3.8136e-05
+      },
+      "elapsed_ms": 756
+    },
+    {
+      "id": "different_meaning_08",
+      "group": "different_meaning",
+      "expected_provisional": "battery_policy",
+      "question": "Phí thuê pin xe A mỗi tháng bao nhiêu?",
+      "predicted": "battery_policy",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 902,
+        "output_tokens": 145,
+        "cost": 3.7884e-05
+      },
+      "elapsed_ms": 1458
+    },
+    {
+      "id": "different_meaning_09",
+      "group": "different_meaning",
+      "expected_provisional": "installment_info",
+      "question": "Quy định trả góp nói chung gồm những gì?",
+      "predicted": "installment_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 147,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 1755
+    },
+    {
+      "id": "different_meaning_10",
+      "group": "different_meaning",
+      "expected_provisional": "installment_request",
+      "question": "Nếu trả trước 8 triệu cho xe 28 triệu trong 18 tháng, kỳ trả mỗi tháng là bao nhiêu?",
+      "predicted": "installment_request",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_request",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 917,
+        "output_tokens": 147,
+        "cost": 3.8514e-05
+      },
+      "elapsed_ms": 1093
+    },
+    {
+      "id": "different_meaning_11",
+      "group": "different_meaning",
+      "expected_provisional": "deposit_request",
+      "question": "Khoản đặt cọc cho xe A có hoàn lại được không?",
+      "predicted": "deposit_request",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "deposit_request",
+          0.99
+        ],
+        [
+          "complaint",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 906,
+        "output_tokens": 145,
+        "cost": 3.8052e-05
+      },
+      "elapsed_ms": 4928
+    },
+    {
+      "id": "different_meaning_12",
+      "group": "different_meaning",
+      "expected_provisional": "installment_info",
+      "question": "Đặt cọc có phải là khoản trả trước khi vay mua xe không?",
+      "predicted": "deposit_request",
+      "intent_probability": 0.8200000000000001,
+      "api_confidence": 0.81,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "deposit_request",
+          0.8200000000000001
+        ],
+        [
+          "installment_info",
+          0.17
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 908,
+        "output_tokens": 145,
+        "cost": 3.8136e-05
+      },
+      "elapsed_ms": 1144
+    },
+    {
+      "id": "different_meaning_13",
+      "group": "different_meaning",
+      "expected_provisional": "find_showroom",
+      "question": "Địa chỉ cửa hàng bán xe ở quận 3 là đâu?",
+      "predicted": "find_showroom",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "find_showroom",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 907,
+        "output_tokens": 148,
+        "cost": 3.8094e-05
+      },
+      "elapsed_ms": 748
+    },
+    {
+      "id": "different_meaning_14",
+      "group": "different_meaning",
+      "expected_provisional": "vehicle_info",
+      "question": "Giá niêm yết xe A là bao nhiêu?",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 889
+    },
+    {
+      "id": "different_meaning_15",
+      "group": "different_meaning",
+      "expected_provisional": "complaint",
+      "question": "Tôi bực vì nhân viên giao xe trễ và không giải thích.",
+      "predicted": "complaint",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "complaint",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 907,
+        "output_tokens": 145,
+        "cost": 3.8094e-05
+      },
+      "elapsed_ms": 853
+    },
+    {
+      "id": "different_meaning_16",
+      "group": "different_meaning",
+      "expected_provisional": "vehicle_info",
+      "question": "Thời gian giao xe thường được công bố ở đâu?",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.87,
+      "api_confidence": 0.86,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.87
+        ],
+        [
+          "unclear",
+          0.09999999999999999
+        ],
+        [
+          "out_of_scope",
+          0.03
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 145,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 812
+    },
+    {
+      "id": "different_meaning_17",
+      "group": "different_meaning",
+      "expected_provisional": "cost_estimate",
+      "question": "Đi 40 km mỗi ngày thì tiền điện một tháng khoảng bao nhiêu?",
+      "predicted": "cost_estimate",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "cost_estimate",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 907,
+        "output_tokens": 146,
+        "cost": 3.8094e-05
+      },
+      "elapsed_ms": 772
+    },
+    {
+      "id": "different_meaning_18",
+      "group": "different_meaning",
+      "expected_provisional": "vehicle_info",
+      "question": "Xe A đi được tối đa bao nhiêu km sau một lần sạc?",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 907,
+        "output_tokens": 145,
+        "cost": 3.8094e-05
+      },
+      "elapsed_ms": 736
+    },
+    {
+      "id": "different_meaning_19",
+      "group": "different_meaning",
+      "expected_provisional": "compare_vehicles",
+      "question": "Xe A và xe B xe nào có ABS?",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.55,
+      "api_confidence": 0.52,
+      "accepted": false,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.55
+        ],
+        [
+          "compare_vehicles",
+          0.45
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 900,
+        "output_tokens": 145,
+        "cost": 3.78e-05
+      },
+      "elapsed_ms": 733
+    },
+    {
+      "id": "different_meaning_20",
+      "group": "different_meaning",
+      "expected_provisional": "vehicle_info",
+      "question": "Trong catalog có những xe nào trang bị ABS?",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.93,
+      "api_confidence": 0.92,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.93
+        ],
+        [
+          "recommend_vehicle",
+          0.07
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 900,
+        "output_tokens": 145,
+        "cost": 3.78e-05
+      },
+      "elapsed_ms": 774
+    },
+    {
+      "id": "different_meaning_21",
+      "group": "different_meaning",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "So với xe xăng, xe điện có điểm mạnh yếu gì?",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 905,
+        "output_tokens": 148,
+        "cost": 3.801e-05
+      },
+      "elapsed_ms": 692
+    },
+    {
+      "id": "different_meaning_22",
+      "group": "different_meaning",
+      "expected_provisional": "compare_vehicles",
+      "question": "So mẫu xe điện A với mẫu xe điện B.",
+      "predicted": "compare_vehicles",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 147,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 763
+    },
+    {
+      "id": "different_meaning_23",
+      "group": "different_meaning",
+      "expected_provisional": "smalltalk",
+      "question": "Cảm ơn, chúc bạn một ngày vui.",
+      "predicted": "smalltalk",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "smalltalk",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 146,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 778
+    },
+    {
+      "id": "different_meaning_24",
+      "group": "different_meaning",
+      "expected_provisional": "out_of_scope",
+      "question": "Dự báo thời tiết ngày mai ở Hà Nội giúp tôi.",
+      "predicted": "out_of_scope",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "out_of_scope",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 146,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 1521
+    },
+    {
+      "id": "different_meaning_25",
+      "group": "different_meaning",
+      "expected_provisional": "unclear",
+      "question": "Cái lúc nãy, được không?",
+      "predicted": "unclear",
+      "intent_probability": 0.96,
+      "api_confidence": 0.96,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "unclear",
+          0.96
+        ],
+        [
+          "smalltalk",
+          0.03
+        ],
+        [
+          "out_of_scope",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 899,
+        "output_tokens": 145,
+        "cost": 3.7758e-05
+      },
+      "elapsed_ms": 789
+    },
+    {
+      "id": "typo_01",
+      "group": "typo",
+      "expected_provisional": "recommend_vehicle",
+      "question": "Tu van xe dien nao hop di hoc moi ngay?",
+      "predicted": "recommend_vehicle",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          1.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 145,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 742
+    },
+    {
+      "id": "typo_02",
+      "group": "typo",
+      "expected_provisional": "recommend_vehicle",
+      "question": "Mình mún tìm xe địen cho ng mới đi làm.",
+      "predicted": "recommend_vehicle",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          1.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 906,
+        "output_tokens": 145,
+        "cost": 3.8052e-05
+      },
+      "elapsed_ms": 724
+    },
+    {
+      "id": "typo_03",
+      "group": "typo",
+      "expected_provisional": "vehicle_info",
+      "question": "Xe nào có phanh ABs vạy?",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.83,
+      "api_confidence": 0.82,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.83
+        ],
+        [
+          "recommend_vehicle",
+          0.15
+        ],
+        [
+          "compare_vehicles",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 145,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 877
+    },
+    {
+      "id": "typo_04",
+      "group": "typo",
+      "expected_provisional": "vehicle_info",
+      "question": "Mẫu A sạc đày mấy tiếng?",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 935
+    },
+    {
+      "id": "typo_05",
+      "group": "typo",
+      "expected_provisional": "vehicle_info",
+      "question": "Xe A giá niêm yêt bao nhieu?",
+      "predicted": "vehicle_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 145,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 668
+    },
+    {
+      "id": "typo_06",
+      "group": "typo",
+      "expected_provisional": "battery_policy",
+      "question": "Pin bị chai thì đỏi pin theo chinh sách nao?",
+      "predicted": "battery_policy",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          0.99
+        ],
+        [
+          "complaint",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 623
+    },
+    {
+      "id": "typo_07",
+      "group": "typo",
+      "expected_provisional": "battery_policy",
+      "question": "Phí thue pin moi tháng là bao nhieu?",
+      "predicted": "battery_policy",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 902,
+        "output_tokens": 145,
+        "cost": 3.7884e-05
+      },
+      "elapsed_ms": 823
+    },
+    {
+      "id": "typo_08",
+      "group": "typo",
+      "expected_provisional": "compare_vehicles",
+      "question": "So sanh xe A va xe B giup mỉnh.",
+      "predicted": "compare_vehicles",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 147,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 699
+    },
+    {
+      "id": "typo_09",
+      "group": "typo",
+      "expected_provisional": "compare_vehicles",
+      "question": "A với B cái nao pin trâu hơn z?",
+      "predicted": "compare_vehicles",
+      "intent_probability": 0.91,
+      "api_confidence": 0.9,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          0.91
+        ],
+        [
+          "vehicle_info",
+          0.09
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 147,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 927
+    },
+    {
+      "id": "typo_10",
+      "group": "typo",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "Xe đien so với xe xăng đc gì?",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 148,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 913
+    },
+    {
+      "id": "typo_11",
+      "group": "typo",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "So sánh xe chạy xăng va xe chạy điện đê.",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          0.99
+        ],
+        [
+          "compare_vehicles",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 906,
+        "output_tokens": 148,
+        "cost": 3.8052e-05
+      },
+      "elapsed_ms": 710
+    },
+    {
+      "id": "typo_12",
+      "group": "typo",
+      "expected_provisional": "cost_estimate",
+      "question": "Đi 30km/ngay tốn bao nhjeu tiền điện?",
+      "predicted": "cost_estimate",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "cost_estimate",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 906,
+        "output_tokens": 146,
+        "cost": 3.8052e-05
+      },
+      "elapsed_ms": 797
+    },
+    {
+      "id": "typo_13",
+      "group": "typo",
+      "expected_provisional": "cost_estimate",
+      "question": "Tinh chi phj chạy xe mỗi tháng giúp mình.",
+      "predicted": "cost_estimate",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "cost_estimate",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 146,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 709
+    },
+    {
+      "id": "typo_14",
+      "group": "typo",
+      "expected_provisional": "installment_info",
+      "question": "Mua tra gop can đieu kiện gì?",
+      "predicted": "installment_info",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_info",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 147,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 757
+    },
+    {
+      "id": "typo_15",
+      "group": "typo",
+      "expected_provisional": "installment_info",
+      "question": "Lai suat vay mua xe thuong tinh sao?",
+      "predicted": "installment_info",
+      "intent_probability": 0.74,
+      "api_confidence": 0.72,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_info",
+          0.74
+        ],
+        [
+          "installment_request",
+          0.25
+        ],
+        [
+          "out_of_scope",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 902,
+        "output_tokens": 147,
+        "cost": 3.7884e-05
+      },
+      "elapsed_ms": 824
+    },
+    {
+      "id": "typo_16",
+      "group": "typo",
+      "expected_provisional": "installment_request",
+      "question": "Xe 25tr tra trc 5tr gop 12 thang thi moi thang bn?",
+      "predicted": "installment_request",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_request",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 914,
+        "output_tokens": 147,
+        "cost": 3.8388e-05
+      },
+      "elapsed_ms": 663
+    },
+    {
+      "id": "typo_17",
+      "group": "typo",
+      "expected_provisional": "installment_request",
+      "question": "Tinh khoan gop cho xe 32 triẹu, cọc 8 triệu, 24 thag.",
+      "predicted": "installment_request",
+      "intent_probability": 0.98,
+      "api_confidence": 0.98,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_request",
+          0.98
+        ],
+        [
+          "installment_info",
+          0.02
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 917,
+        "output_tokens": 147,
+        "cost": 3.8514e-05
+      },
+      "elapsed_ms": 700
+    },
+    {
+      "id": "typo_18",
+      "group": "typo",
+      "expected_provisional": "deposit_request",
+      "question": "Dat coc xe cần bao nhieu tien?",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.96,
+      "api_confidence": 0.96,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.96
+        ],
+        [
+          "recommend_vehicle",
+          0.03
+        ],
+        [
+          "cost_estimate",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 899,
+        "output_tokens": 145,
+        "cost": 3.7758e-05
+      },
+      "elapsed_ms": 807
+    },
+    {
+      "id": "typo_19",
+      "group": "typo",
+      "expected_provisional": "deposit_request",
+      "question": "Tiền cọc co hoan lai đc ko?",
+      "predicted": "deposit_request",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "deposit_request",
+          0.99
+        ],
+        [
+          "out_of_scope",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 715
+    },
+    {
+      "id": "typo_20",
+      "group": "typo",
+      "expected_provisional": "find_showroom",
+      "question": "Shoroom xe đien ở quận 7 chỗ nao?",
+      "predicted": "find_showroom",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "find_showroom",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 906,
+        "output_tokens": 148,
+        "cost": 3.8052e-05
+      },
+      "elapsed_ms": 910
+    },
+    {
+      "id": "typo_21",
+      "group": "typo",
+      "expected_provisional": "find_showroom",
+      "question": "Tim dai ly ban xe o Ha Noi voi.",
+      "predicted": "find_showroom",
+      "intent_probability": 0.8,
+      "api_confidence": 0.78,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "find_showroom",
+          0.8
+        ],
+        [
+          "unclear",
+          0.09
+        ],
+        [
+          "complaint",
+          0.03
+        ]
+      ],
+      "usage": {
+        "input_tokens": 900,
+        "output_tokens": 148,
+        "cost": 3.78e-05
+      },
+      "elapsed_ms": 773
+    },
+    {
+      "id": "typo_22",
+      "group": "typo",
+      "expected_provisional": "complaint",
+      "question": "Toi khieu nai vi xe moi nhan da loi den.",
+      "predicted": "complaint",
+      "intent_probability": 0.86,
+      "api_confidence": 0.85,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "complaint",
+          0.86
+        ],
+        [
+          "unclear",
+          0.05
+        ],
+        [
+          "recommend_vehicle",
+          0.04
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 847
+    },
+    {
+      "id": "typo_23",
+      "group": "typo",
+      "expected_provisional": "smalltalk",
+      "question": "Chao bn, khoe hok?",
+      "predicted": "smalltalk",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "smalltalk",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 898,
+        "output_tokens": 146,
+        "cost": 3.7716e-05
+      },
+      "elapsed_ms": 1218
+    },
+    {
+      "id": "typo_24",
+      "group": "typo",
+      "expected_provisional": "out_of_scope",
+      "question": "Viết giùm bai thơ về con mèo nha.",
+      "predicted": "out_of_scope",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "out_of_scope",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 146,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 917
+    },
+    {
+      "id": "typo_25",
+      "group": "typo",
+      "expected_provisional": "unclear",
+      "question": "Cái nì sao ta?",
+      "predicted": "unclear",
+      "intent_probability": 0.83,
+      "api_confidence": 0.82,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "unclear",
+          0.83
+        ],
+        [
+          "smalltalk",
+          0.08
+        ],
+        [
+          "vehicle_info",
+          0.05
+        ]
+      ],
+      "usage": {
+        "input_tokens": 897,
+        "output_tokens": 145,
+        "cost": 3.7674e-05
+      },
+      "elapsed_ms": 680
+    },
+    {
+      "id": "comparison_01",
+      "group": "comparison",
+      "expected_provisional": "compare_vehicles",
+      "question": "So sánh tầm hoạt động của xe A và xe B.",
+      "predicted": "compare_vehicles",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 906,
+        "output_tokens": 147,
+        "cost": 3.8052e-05
+      },
+      "elapsed_ms": 741
+    },
+    {
+      "id": "comparison_02",
+      "group": "comparison",
+      "expected_provisional": "compare_vehicles",
+      "question": "Hai mẫu xe điện A, B khác nhau về phanh thế nào?",
+      "predicted": "compare_vehicles",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 905,
+        "output_tokens": 147,
+        "cost": 3.801e-05
+      },
+      "elapsed_ms": 2234
+    },
+    {
+      "id": "comparison_03",
+      "group": "comparison",
+      "expected_provisional": "compare_vehicles",
+      "question": "Xe A hay xe B có cốp rộng hơn?",
+      "predicted": "compare_vehicles",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          0.99
+        ],
+        [
+          "vehicle_info",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 902,
+        "output_tokens": 147,
+        "cost": 3.7884e-05
+      },
+      "elapsed_ms": 814
+    },
+    {
+      "id": "comparison_04",
+      "group": "comparison",
+      "expected_provisional": "compare_vehicles",
+      "question": "Đặt giá bán của mẫu A và mẫu B cạnh nhau.",
+      "predicted": "compare_vehicles",
+      "intent_probability": 0.85,
+      "api_confidence": 0.84,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          0.85
+        ],
+        [
+          "vehicle_info",
+          0.15
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 147,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 835
+    },
+    {
+      "id": "comparison_05",
+      "group": "comparison",
+      "expected_provisional": "compare_vehicles",
+      "question": "So mức bảo hành của xe A và xe B.",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.6,
+      "api_confidence": 0.57,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.6
+        ],
+        [
+          "compare_vehicles",
+          0.39
+        ],
+        [
+          "battery_policy",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 145,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 689
+    },
+    {
+      "id": "comparison_06",
+      "group": "comparison",
+      "expected_provisional": "compare_vehicles",
+      "question": "Xe A và B, mẫu nào sạc nhanh hơn?",
+      "predicted": "compare_vehicles",
+      "intent_probability": 0.59,
+      "api_confidence": 0.56,
+      "accepted": false,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          0.59
+        ],
+        [
+          "vehicle_info",
+          0.41
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 147,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 812
+    },
+    {
+      "id": "comparison_07",
+      "group": "comparison",
+      "expected_provisional": "compare_vehicles",
+      "question": "So trọng lượng hai mẫu A và B.",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.54,
+      "api_confidence": 0.5,
+      "accepted": false,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.54
+        ],
+        [
+          "compare_vehicles",
+          0.41
+        ],
+        [
+          "out_of_scope",
+          0.04
+        ]
+      ],
+      "usage": {
+        "input_tokens": 899,
+        "output_tokens": 145,
+        "cost": 3.7758e-05
+      },
+      "elapsed_ms": 744
+    },
+    {
+      "id": "comparison_08",
+      "group": "comparison",
+      "expected_provisional": "compare_vehicles",
+      "question": "Mẫu A tiết kiệm điện hơn mẫu B không?",
+      "predicted": "compare_vehicles",
+      "intent_probability": 0.97,
+      "api_confidence": 0.97,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_vehicles",
+          0.97
+        ],
+        [
+          "vehicle_info",
+          0.02
+        ],
+        [
+          "cost_estimate",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 147,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 791
+    },
+    {
+      "id": "comparison_09",
+      "group": "comparison",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "Xe máy điện và xe máy xăng khác nhau về bảo dưỡng thế nào?",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 0.84,
+      "api_confidence": 0.83,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          0.84
+        ],
+        [
+          "vehicle_info",
+          0.16
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 907,
+        "output_tokens": 148,
+        "cost": 3.8094e-05
+      },
+      "elapsed_ms": 802
+    },
+    {
+      "id": "comparison_10",
+      "group": "comparison",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "So trải nghiệm đi xe điện với xe xăng.",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 902,
+        "output_tokens": 148,
+        "cost": 3.7884e-05
+      },
+      "elapsed_ms": 831
+    },
+    {
+      "id": "comparison_11",
+      "group": "comparison",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "Xe điện có êm hơn xe chạy xăng không?",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          0.99
+        ],
+        [
+          "vehicle_info",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 903,
+        "output_tokens": 148,
+        "cost": 3.7926e-05
+      },
+      "elapsed_ms": 897
+    },
+    {
+      "id": "comparison_12",
+      "group": "comparison",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "So tuổi thọ xe điện và xe xăng ở mức khái quát.",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 0.89,
+      "api_confidence": 0.88,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          0.89
+        ],
+        [
+          "vehicle_info",
+          0.06
+        ],
+        [
+          "unclear",
+          0.03
+        ]
+      ],
+      "usage": {
+        "input_tokens": 908,
+        "output_tokens": 148,
+        "cost": 3.8136e-05
+      },
+      "elapsed_ms": 3337
+    },
+    {
+      "id": "comparison_13",
+      "group": "comparison",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "Đi xe điện hay xe xăng tiện hơn khi đi phố?",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 148,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 840
+    },
+    {
+      "id": "comparison_14",
+      "group": "comparison",
+      "expected_provisional": "compare_with_gasoline",
+      "question": "Đặt ưu nhược điểm xe điện cạnh xe xăng.",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 907,
+        "output_tokens": 148,
+        "cost": 3.8094e-05
+      },
+      "elapsed_ms": 793
+    },
+    {
+      "id": "comparison_15",
+      "group": "comparison",
+      "expected_provisional": "cost_estimate",
+      "question": "Tính chênh lệch tiền năng lượng tháng này giữa đi xe điện và xe xăng.",
+      "predicted": "cost_estimate",
+      "intent_probability": 0.85,
+      "api_confidence": 0.84,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "cost_estimate",
+          0.85
+        ],
+        [
+          "compare_with_gasoline",
+          0.15
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 914,
+        "output_tokens": 146,
+        "cost": 3.8388e-05
+      },
+      "elapsed_ms": 724
+    },
+    {
+      "id": "comparison_16",
+      "group": "comparison",
+      "expected_provisional": "cost_estimate",
+      "question": "Chi phí điện cho 100 km so với chi phí xăng cho 100 km là bao nhiêu?",
+      "predicted": "compare_with_gasoline",
+      "intent_probability": 0.61,
+      "api_confidence": 0.58,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "compare_with_gasoline",
+          0.61
+        ],
+        [
+          "cost_estimate",
+          0.39
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 917,
+        "output_tokens": 148,
+        "cost": 3.8514e-05
+      },
+      "elapsed_ms": 910
+    },
+    {
+      "id": "comparison_17",
+      "group": "comparison",
+      "expected_provisional": "installment_request",
+      "question": "Xe giá 24 triệu, trả trước 6 triệu, trả góp 12 hay 24 tháng thì mỗi tháng bao nhiêu?",
+      "predicted": "installment_request",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_request",
+          0.99
+        ],
+        [
+          "installment_info",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 920,
+        "output_tokens": 147,
+        "cost": 3.864e-05
+      },
+      "elapsed_ms": 751
+    },
+    {
+      "id": "comparison_18",
+      "group": "comparison",
+      "expected_provisional": "vehicle_info",
+      "question": "Liệt kê các mẫu có ABS và mức giá tương ứng.",
+      "predicted": "vehicle_info",
+      "intent_probability": 0.89,
+      "api_confidence": 0.88,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.89
+        ],
+        [
+          "recommend_vehicle",
+          0.05
+        ],
+        [
+          "compare_vehicles",
+          0.05
+        ]
+      ],
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 145,
+        "cost": 3.7968e-05
+      },
+      "elapsed_ms": 788
+    },
+    {
+      "id": "comparison_19",
+      "group": "comparison",
+      "expected_provisional": "vehicle_info",
+      "question": "Những xe nào có dung lượng pin từ 2 kWh trở lên?",
+      "elapsed_ms": 25202,
+      "predicted": "vehicle_info",
+      "intent_probability": 0.79,
+      "api_confidence": 0.77,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "vehicle_info",
+          0.79
+        ],
+        [
+          "recommend_vehicle",
+          0.2
+        ],
+        [
+          "compare_vehicles",
+          0.01
+        ]
+      ],
+      "usage": {
+        "input_tokens": 907,
+        "output_tokens": 145,
+        "cost": 3.8094e-05
+      },
+      "retry_count": 1,
+      "first_error_code": "ProviderError",
+      "retry_elapsed_ms": 934
+    },
+    {
+      "id": "comparison_20",
+      "group": "comparison",
+      "expected_provisional": "recommend_vehicle",
+      "question": "Ngân sách 30 triệu, nên chọn xe A hay xe B để đi làm?",
+      "predicted": "recommend_vehicle",
+      "intent_probability": 0.79,
+      "api_confidence": 0.77,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "recommend_vehicle",
+          0.79
+        ],
+        [
+          "compare_vehicles",
+          0.21
+        ],
+        [
+          "compare_with_gasoline",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 909,
+        "output_tokens": 145,
+        "cost": 3.8178e-05
+      },
+      "elapsed_ms": 1393
+    },
+    {
+      "id": "comparison_21",
+      "group": "comparison",
+      "expected_provisional": "battery_policy",
+      "question": "Có khác biệt chính sách thuê pin và mua đứt pin không?",
+      "elapsed_ms": 25061,
+      "predicted": "battery_policy",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "battery_policy",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 905,
+        "output_tokens": 145,
+        "cost": 3.801e-05
+      },
+      "retry_count": 1,
+      "first_error_code": "ProviderError",
+      "retry_elapsed_ms": 781
+    },
+    {
+      "id": "comparison_22",
+      "group": "comparison",
+      "expected_provisional": "installment_info",
+      "question": "Trả góp qua ngân hàng khác trả góp qua đại lý thế nào?",
+      "predicted": "installment_info",
+      "intent_probability": 0.99,
+      "api_confidence": 0.99,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "installment_info",
+          0.99
+        ],
+        [
+          "installment_request",
+          0.01
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 905,
+        "output_tokens": 147,
+        "cost": 3.801e-05
+      },
+      "elapsed_ms": 21745
+    },
+    {
+      "id": "comparison_23",
+      "group": "comparison",
+      "expected_provisional": "deposit_request",
+      "question": "Đặt cọc online và tại cửa hàng khác gì nhau?",
+      "predicted": "deposit_request",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "deposit_request",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 905,
+        "output_tokens": 145,
+        "cost": 3.801e-05
+      },
+      "elapsed_ms": 1292
+    },
+    {
+      "id": "comparison_24",
+      "group": "comparison",
+      "expected_provisional": "find_showroom",
+      "question": "Showroom nào gần ga Hà Nội hơn?",
+      "predicted": "find_showroom",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "find_showroom",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 901,
+        "output_tokens": 148,
+        "cost": 3.7842e-05
+      },
+      "elapsed_ms": 654
+    },
+    {
+      "id": "comparison_25",
+      "group": "comparison",
+      "expected_provisional": "complaint",
+      "question": "Xe của tôi lỗi hai lần; tôi muốn khiếu nại vì lần sửa sau còn tệ hơn lần đầu.",
+      "predicted": "complaint",
+      "intent_probability": 1.0,
+      "api_confidence": 1.0,
+      "accepted": true,
+      "threshold": 0.6,
+      "top3": [
+        [
+          "complaint",
+          1.0
+        ],
+        [
+          "recommend_vehicle",
+          0.0
+        ],
+        [
+          "compare_vehicles",
+          0.0
+        ]
+      ],
+      "usage": {
+        "input_tokens": 916,
+        "output_tokens": 145,
+        "cost": 3.8472e-05
+      },
+      "elapsed_ms": 736
+    }
+  ],
+  "ended_at_utc": "2026-10-13T11:04:19.021265+00:00"
+}

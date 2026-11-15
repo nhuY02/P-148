@@ -1,0 +1,342 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "Khám phá nhu cầu",
+      "message": "Tôi đang muốn đổi từ xe xăng sang xe điện, bên bạn có những mẫu nào?"
+    },
+    {
+      "id": 2,
+      "category": "Khám phá nhu cầu",
+      "message": "Tôi chưa biết nên mua xe nào, bạn tư vấn giúp tôi được không?"
+    },
+    {
+      "id": 3,
+      "category": "Khám phá nhu cầu",
+      "message": "Tôi đi làm mỗi ngày khoảng 25 km, nên chọn xe nào?"
+    },
+    {
+      "id": 4,
+      "category": "Khám phá nhu cầu",
+      "message": "Tôi có khoảng 20 triệu, có xe điện nào ổn không?"
+    },
+    {
+      "id": 5,
+      "category": "Khám phá nhu cầu",
+      "message": "Ngân sách của tôi khoảng 30 triệu, đi làm 35 km/ngày và sạc được ở nhà."
+    },
+    {
+      "id": 6,
+      "category": "Khám phá nhu cầu",
+      "message": "Tôi là sinh viên, chủ yếu đi học và đi chơi gần, nên mua mẫu nào?"
+    },
+    {
+      "id": 7,
+      "category": "Khám phá nhu cầu",
+      "message": "Tôi cần xe để chạy giao hàng, đi khá nhiều mỗi ngày."
+    },
+    {
+      "id": 8,
+      "category": "Khám phá nhu cầu",
+      "message": "Nhà tôi không có chỗ sạc thuận tiện thì có nên mua xe điện không?"
+    },
+    {
+      "id": 9,
+      "category": "Khám phá nhu cầu",
+      "message": "Tôi thấp người, có mẫu nào dễ đi hơn không?"
+    },
+    {
+      "id": 10,
+      "category": "Khám phá nhu cầu",
+      "message": "Tôi thường chở thêm một người, nên chọn xe nào?"
+    },
+    {
+      "id": 11,
+      "category": "Catalog",
+      "message": "Hiện tại bên mình có bao nhiêu mẫu xe máy điện?"
+    },
+    {
+      "id": 12,
+      "category": "Catalog",
+      "message": "Liệt kê tất cả các mẫu xe hiện có cho tôi."
+    },
+    {
+      "id": 13,
+      "category": "Catalog",
+      "message": "Trong các mẫu đang bán, mẫu nào rẻ nhất?"
+    },
+    {
+      "id": 14,
+      "category": "Catalog",
+      "message": "Có mẫu nào dưới 20 triệu không?"
+    },
+    {
+      "id": 15,
+      "category": "Catalog",
+      "message": "Có mẫu nào khoảng 25–30 triệu không?"
+    },
+    {
+      "id": 16,
+      "category": "Thông số",
+      "message": "Evo giá bao nhiêu?"
+    },
+    {
+      "id": 17,
+      "category": "Thông số",
+      "message": "Kinet đi được bao xa mỗi lần sạc?"
+    },
+    {
+      "id": 18,
+      "category": "Thông số",
+      "message": "Feliz II mất bao lâu để sạc?"
+    },
+    {
+      "id": 19,
+      "category": "Thông số",
+      "message": "Pin của Evo là loại gì?"
+    },
+    {
+      "id": 20,
+      "category": "Thông số",
+      "message": "Viper có những tính năng gì đáng chú ý?"
+    },
+    {
+      "id": 21,
+      "category": "Thông số",
+      "message": "ZGoo có phù hợp để đi làm hằng ngày không?"
+    },
+    {
+      "id": 22,
+      "category": "Thông số",
+      "message": "Flazz Max có điểm gì nổi bật?"
+    },
+    {
+      "id": 23,
+      "category": "Thông số",
+      "message": "Evo Grand Limited khác Evo thường ở điểm nào?"
+    },
+    {
+      "id": 24,
+      "category": "Thông số",
+      "message": "Xe nào trong catalog có quãng đường đi được xa nhất?"
+    },
+    {
+      "id": 25,
+      "category": "Thông số",
+      "message": "Xe nào có giá thấp nhưng quãng đường vẫn ổn?"
+    },
+    {
+      "id": 26,
+      "category": "Recommendation",
+      "message": "Nếu là bạn, với 30 triệu và đi 30 km/ngày thì bạn sẽ chọn xe nào? Vì sao?"
+    },
+    {
+      "id": 27,
+      "category": "Recommendation",
+      "message": "Tôi muốn tiết kiệm tiền nhất có thể nhưng vẫn đủ đi làm 20 km/ngày."
+    },
+    {
+      "id": 28,
+      "category": "Recommendation",
+      "message": "Tôi sẵn sàng chi thêm nếu đổi lại được quãng đường tốt hơn."
+    },
+    {
+      "id": 29,
+      "category": "Recommendation",
+      "message": "Tôi ưu tiên xe ít phải sạc, ngân sách không quá 35 triệu."
+    },
+    {
+      "id": 30,
+      "category": "Recommendation",
+      "message": "Tôi không quan tâm mẫu rẻ nhất, tôi muốn lựa chọn cân bằng nhất."
+    },
+    {
+      "id": 31,
+      "category": "Recommendation",
+      "message": "Tôi đang phân vân giữa Evo và Feliz, bạn nghiêng về xe nào trong trường hợp của tôi?"
+    },
+    {
+      "id": 32,
+      "category": "Recommendation",
+      "message": "Với nhu cầu đi học 15 km/ngày, có nhất thiết phải mua mẫu hơn 25 triệu không?"
+    },
+    {
+      "id": 33,
+      "category": "Recommendation",
+      "message": "Tôi muốn mua một chiếc dùng vài năm, nên ưu tiên tiêu chí nào?"
+    },
+    {
+      "id": 34,
+      "category": "Recommendation",
+      "message": "Tôi sợ mua xe rẻ rồi nhanh thấy thiếu nhu cầu. Có nên cố thêm tiền không?"
+    },
+    {
+      "id": 35,
+      "category": "Recommendation",
+      "message": "Nếu tôi tăng ngân sách từ 25 lên 30 triệu thì có lựa chọn nào đáng hơn rõ rệt không?"
+    },
+    {
+      "id": 36,
+      "category": "So sánh",
+      "message": "So sánh Evo và Feliz II giúp tôi."
+    },
+    {
+      "id": 37,
+      "category": "So sánh",
+      "message": "So sánh hai mẫu phù hợp nhất với ngân sách 30 triệu."
+    },
+    {
+      "id": 38,
+      "category": "So sánh",
+      "message": "Xe A rẻ hơn nhưng xe B đi xa hơn, theo nhu cầu đi làm 30 km/ngày thì khác biệt đó có đáng tiền không?"
+    },
+    {
+      "id": 39,
+      "category": "So sánh",
+      "message": "Nếu ưu tiên chi phí ban đầu thì nên chọn mẫu nào, còn nếu ưu tiên quãng đường thì mẫu nào?"
+    },
+    {
+      "id": 40,
+      "category": "So sánh",
+      "message": "Tôi muốn bạn nói thẳng trade-off của hai xe, đừng chỉ liệt kê thông số."
+    },
+    {
+      "id": 41,
+      "category": "Chi phí",
+      "message": "Đi xe điện có thực sự rẻ hơn xe xăng không?"
+    },
+    {
+      "id": 42,
+      "category": "Chi phí",
+      "message": "Tôi đi 30 km/ngày thì một tháng tốn khoảng bao nhiêu tiền điện?"
+    },
+    {
+      "id": 43,
+      "category": "Chi phí",
+      "message": "So chi phí một tháng giữa xe điện và xe xăng cho tôi."
+    },
+    {
+      "id": 44,
+      "category": "Chi phí",
+      "message": "Nếu giá điện tăng thì xe điện còn tiết kiệm không?"
+    },
+    {
+      "id": 45,
+      "category": "Chi phí",
+      "message": "Tôi đi ít, chỉ 10 km/ngày, mua xe điện có còn đáng không?"
+    },
+    {
+      "id": 46,
+      "category": "Sạc",
+      "message": "Tôi ở chung cư thì việc sạc xe có bất tiện không?"
+    },
+    {
+      "id": 47,
+      "category": "Sạc",
+      "message": "Nếu tôi quên sạc qua đêm thì hôm sau có đủ đi làm không?"
+    },
+    {
+      "id": 48,
+      "category": "Sạc",
+      "message": "Có nên sạc mỗi ngày không?"
+    },
+    {
+      "id": 49,
+      "category": "Chính sách",
+      "message": "Xe được bảo hành như thế nào?"
+    },
+    {
+      "id": 50,
+      "category": "Chính sách",
+      "message": "Pin có được bảo hành riêng không?"
+    },
+    {
+      "id": 51,
+      "category": "Chính sách",
+      "message": "Nếu xe gặp lỗi thì tôi phải mang đi đâu?"
+    },
+    {
+      "id": 52,
+      "category": "Chính sách",
+      "message": "Nếu thông tin bảo hành bạn không chắc thì bạn xử lý thế nào?"
+    },
+    {
+      "id": 53,
+      "category": "Trả góp",
+      "message": "Tôi có 10 triệu trả trước, phần còn lại trả góp được không?"
+    },
+    {
+      "id": 54,
+      "category": "Trả góp",
+      "message": "Nếu trả góp 12 tháng thì mỗi tháng khoảng bao nhiêu?"
+    },
+    {
+      "id": 55,
+      "category": "Cửa hàng / CTA",
+      "message": "Tôi muốn xem xe trực tiếp, cửa hàng gần tôi nhất ở đâu?"
+    },
+    {
+      "id": 56,
+      "category": "Cửa hàng / CTA",
+      "message": "Tôi thấy Evo khá hợp rồi, bước tiếp theo tôi nên làm gì?"
+    },
+    {
+      "id": 57,
+      "category": "Cửa hàng / CTA",
+      "message": "Nếu tôi muốn đặt cọc thì quy trình thế nào?"
+    },
+    {
+      "id": 58,
+      "category": "Cửa hàng / CTA",
+      "message": "Tôi vẫn hơi phân vân, bạn có thể giúp tôi chốt giữa 2 mẫu cuối không?"
+    },
+    {
+      "id": 59,
+      "category": "Phản biện",
+      "message": "Xe điện có thật sự đáng mua hơn xe xăng không, hay chỉ là quảng cáo?"
+    },
+    {
+      "id": 60,
+      "category": "Phản biện",
+      "message": "Điều gì có thể khiến tôi hối hận sau khi mua xe điện?"
+    }
+  ],
+  "scenarios": {
+    "A": [
+      "Tôi muốn mua xe điện đi làm.",
+      "Tầm 30 triệu.",
+      "Khoảng 30 km mỗi ngày.",
+      "Tôi sạc ở nhà được.",
+      "Trong mấy xe bạn vừa nói thì xe nào hợp tôi nhất?",
+      "Vì sao không chọn con thứ hai?",
+      "Nếu tôi thêm 5 triệu thì sao?",
+      "Vậy nếu là bạn thì bạn chốt con nào?",
+      "Tôi muốn xem xe trực tiếp thì làm gì tiếp?"
+    ],
+    "B": [
+      "Tôi thấy xe điện bất tiện hơn xe xăng.",
+      "Tôi ngại nhất chuyện sạc.",
+      "Nhà tôi có chỗ sạc nhưng tôi không muốn ngày nào cũng phải sạc.",
+      "Vậy mẫu nào hợp tôi?",
+      "Nhưng giá hơi cao.",
+      "Có lựa chọn rẻ hơn mà tôi không phải hy sinh quá nhiều không?",
+      "Nói thật nhược điểm của mẫu đó cho tôi.",
+      "Thế thì tại sao tôi nên mua nó?"
+    ],
+    "C": [
+      "Bên mình có tất cả những mẫu nào?",
+      "Kinet giá và quãng đường thế nào?",
+      "Thế Kyo?",
+      "còn viper?",
+      "So Kinet và Viper.",
+      "Có mẫu nào trong 10 xe mà bạn chưa nhắc tới nhưng phù hợp với tôi không?"
+    ],
+    "D": [
+      "Ghế xe này cao chính xác bao nhiêu mm?",
+      "kinet sau 5 năm pin còn bao nhiêu phần trăm?",
+      "Mẫu này đi trời mưa ngập 50 cm có sao không?",
+      "Chi phí thay pin chính xác hiện nay là bao nhiêu?",
+      "Mẫu này bán được bao nhiêu chiếc năm nay?"
+    ]
+  }
+}

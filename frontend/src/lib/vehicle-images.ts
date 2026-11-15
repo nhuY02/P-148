@@ -1,0 +1,241 @@
+// Images supplied by the team from https://xemaydienvinfast.vn/san-pham.
+// Exact vehicle IDs keep similarly named models in separate galleries.
+export const VEHICLE_IMAGES: Readonly<Record<string, readonly string[]>> = {
+  "vinfast-amio": [
+    "/images/motorbikes/amio/202604-San-pham-Amio-1.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio-2.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio-3.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio-5.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio-6.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio-7.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio-10.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio-mau-den.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio-mau-do.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio-mau-trang.webp",
+    "/images/motorbikes/amio/202604-San-pham-Amio.webp"
+  ],
+  "vinfast-amio-s": [
+    "/images/motorbikes/amio-s/202606-San-pham-Amio-S-1.webp",
+    "/images/motorbikes/amio-s/202606-San-pham-Amio-S-2.webp",
+    "/images/motorbikes/amio-s/202606-San-pham-Amio-S-3.webp",
+    "/images/motorbikes/amio-s/202606-San-pham-Amio-S-4.webp",
+    "/images/motorbikes/amio-s/202606-San-pham-Amio-S-5.webp",
+    "/images/motorbikes/amio-s/202606-San-pham-Amio-S-6.webp",
+    "/images/motorbikes/amio-s/202606-San-pham-Amio-S-7.webp",
+    "/images/motorbikes/amio-s/202606-San-pham-Amio-S-8.webp"
+  ],
+  "vinfast-amio-s2": [
+    "/images/motorbikes/amio-s2/202607-San-pham-Amio-S2.webp",
+    "/images/motorbikes/amio-s2/202607-San-pham-Amio-S2-1.webp",
+    "/images/motorbikes/amio-s2/202607-San-pham-Amio-S2-3.webp",
+    "/images/motorbikes/amio-s2/202607-San-pham-Amio-S2-4.webp",
+    "/images/motorbikes/amio-s2/202607-San-pham-Amio-S2-5.webp",
+    "/images/motorbikes/amio-s2/202607-San-pham-Amio-S2-6.webp",
+    "/images/motorbikes/amio-s2/202607-San-pham-Amio-S2-7.webp"
+  ],
+  "vinfast-evo": [
+    "/images/motorbikes/evo/202602-2-1.webp",
+    "/images/motorbikes/evo/202602-img-part-1.webp",
+    "/images/motorbikes/evo/202602-img-part-2.webp",
+    "/images/motorbikes/evo/202602-img-part-3.webp",
+    "/images/motorbikes/evo/202602-img-part-4.webp",
+    "/images/motorbikes/evo/202602-img-part.webp",
+    "/images/motorbikes/evo/202602-San-pham-Evo-doi-pin-1.webp",
+    "/images/motorbikes/evo/202602-San-pham-VinFast-Evo-doi-pin-1.webp",
+    "/images/motorbikes/evo/202602-xanh-o-liu-3-3.webp",
+    "/images/motorbikes/evo/202602-xanh-o-liu-3.webp"
+  ],
+  "vinfast-evo-grand": [
+    "/images/motorbikes/evo-grand/202507-grand-den-nham-1.webp",
+    "/images/motorbikes/evo-grand/202507-grand-den-nham-2.webp",
+    "/images/motorbikes/evo-grand/202507-grand-do-bong-1.webp",
+    "/images/motorbikes/evo-grand/202507-grand-do-bong-3.webp",
+    "/images/motorbikes/evo-grand/202507-grand-trang-1.webp",
+    "/images/motorbikes/evo-grand/202507-grand-trang-2.webp",
+    "/images/motorbikes/evo-grand/202507-grand-vang-cat-3.webp",
+    "/images/motorbikes/evo-grand/202507-grand-xanh-oliu-1.webp",
+    "/images/motorbikes/evo-grand/202507-grand-xanh-oliu-2.webp",
+    "/images/motorbikes/evo-grand/202507-lite-trang-3.webp"
+  ],
+  "vinfast-evo-grand-lite": [
+    "/images/motorbikes/evo-grand-lite/202507-lite-den-nham-1-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-den-nham-2-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-den-nham-3-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-tim-1-2.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-tim-2-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-tim-3-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-trang-1-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-trang-2-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-trang-3-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-vang-1-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-vang-2-1.webp",
+    "/images/motorbikes/evo-grand-lite/202507-lite-vang-3-1.webp"
+  ],
+  "vinfast-evo-grand-premia": [
+    "/images/motorbikes/evo-grand-premia/app-md-mus5pdns.webp",
+    "/images/motorbikes/evo-grand-premia/app-md2-mus5ug2t.webp",
+    "/images/motorbikes/evo-grand-premia/app-md-mus5ro0b.webp",
+    "/images/motorbikes/evo-grand-premia/back-mus5pg95.webp",
+    "/images/motorbikes/evo-grand-premia/back-mus5rqn9.webp",
+    "/images/motorbikes/evo-grand-premia/back-mus5uigk.webp",
+    "/images/motorbikes/evo-grand-premia/back-view-rh-mus5pior.webp",
+    "/images/motorbikes/evo-grand-premia/back-view-rh-mus5rt3p.webp",
+    "/images/motorbikes/evo-grand-premia/back-view-rh-mus5ukuh.webp",
+    "/images/motorbikes/evo-grand-premia/front-view-mus5pkjq.webp",
+    "/images/motorbikes/evo-grand-premia/front-view-mus5rv0k.webp",
+    "/images/motorbikes/evo-grand-premia/front-view-mus5umyq.webp",
+    "/images/motorbikes/evo-grand-premia/side-view-lh-mus5pmsq.webp",
+    "/images/motorbikes/evo-grand-premia/side-view-lh-mus5rx19.webp",
+    "/images/motorbikes/evo-grand-premia/side-view-lh-mus5up12.webp"
+  ],
+  "vinfast-evo-lite": [
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-1.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-2.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-3.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-4.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-5.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-6.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-7.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-8.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-9.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-11.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite-12.webp",
+    "/images/motorbikes/evo-lite/202605-San-pham-Evo-Lite.webp"
+  ],
+  "vinfast-evo-lite-neo": [
+    "/images/motorbikes/evo-lite-neo/202503-1-1.webp",
+    "/images/motorbikes/evo-lite-neo/202503-2-1.webp",
+    "/images/motorbikes/evo-lite-neo/202503-3.webp",
+    "/images/motorbikes/evo-lite-neo/202503-4.webp",
+    "/images/motorbikes/evo-lite-neo/202503-5.webp",
+    "/images/motorbikes/evo-lite-neo/202503-San-pham-Evo-Lite-Neo.webp"
+  ],
+  "vinfast-evo-grand-limited": [
+    "/images/motorbikes/evo-grand-limited/hinh-anh-marble-green-desktop-20260922.webp",
+    "/images/motorbikes/evo-grand-limited/evo-grand-limited-detail-01-front-emblem-desktop-20260922.webp",
+    "/images/motorbikes/evo-grand-limited/evo-grand-limited-detail-02-seat-rear-desktop-20260922.webp",
+    "/images/motorbikes/evo-grand-limited/hinh-anh-highlight-01-lcd-display-desktop-20260922.webp",
+    "/images/motorbikes/evo-grand-limited/hinh-anh-highlight-03-reverse-gear-desktop-20260922.webp",
+    "/images/motorbikes/evo-grand-limited/hinh-anh-highlight-04-smart-key-desktop-20260922.webp",
+    "/images/motorbikes/evo-grand-limited/hinh-anh-milk-white-desktop-20260922.webp"
+  ],
+  "vinfast-feliz-2025": [
+    "/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025.webp",
+    "/images/motorbikes/feliz-2025/202509-feliz-2025-den-bong-2.webp",
+    "/images/motorbikes/feliz-2025/202509-feliz-2025-den-bong.webp",
+    "/images/motorbikes/feliz-2025/202509-feliz-2025-o-liu-2.webp",
+    "/images/motorbikes/feliz-2025/202509-feliz-2025-o-liu.webp",
+    "/images/motorbikes/feliz-2025/202509-feliz-2025-reu-2.webp",
+    "/images/motorbikes/feliz-2025/202509-feliz-2025-trang-2.webp",
+    "/images/motorbikes/feliz-2025/202509-feliz-2025-trang.webp",
+    "/images/motorbikes/feliz-2025/202509-feliz-2025-vang-cat-2.webp",
+    "/images/motorbikes/feliz-2025/202509-feliz-2025-vang-cat.webp",
+    "/images/motorbikes/feliz-2025/202509-San-pham-Feliz-2025-1.webp"
+  ],
+  "vinfast-feliz-ii": [
+    "/images/motorbikes/feliz-ii/202603-San-pham-Feliz-II-1-1.webp",
+    "/images/motorbikes/feliz-ii/202603-2.webp",
+    "/images/motorbikes/feliz-ii/202603-3.webp",
+    "/images/motorbikes/feliz-ii/202603-4.webp",
+    "/images/motorbikes/feliz-ii/202603-5.webp",
+    "/images/motorbikes/feliz-ii/202603-San-pham-Feliz-II-1.webp",
+    "/images/motorbikes/feliz-ii/202603-San-pham-Feliz-II-2-1.webp",
+    "/images/motorbikes/feliz-ii/202603-San-pham-Feliz-II-2.webp",
+    "/images/motorbikes/feliz-ii/202603-San-pham-Feliz-II-3-1.webp",
+    "/images/motorbikes/feliz-ii/202603-San-pham-Feliz-II-3.webp",
+    "/images/motorbikes/feliz-ii/202603-San-pham-Feliz-II-4.webp"
+  ],
+  "vinfast-flazz": [
+    "/images/motorbikes/flazz/202511-den-bong-1-1.webp",
+    "/images/motorbikes/flazz/202511-den-bong-2-1.webp",
+    "/images/motorbikes/flazz/202511-den-bong-3-1.webp",
+    "/images/motorbikes/flazz/202511-do-2-1.webp",
+    "/images/motorbikes/flazz/202511-do-3-1.webp",
+    "/images/motorbikes/flazz/202511-trang-ngoc-trai-1-1.webp",
+    "/images/motorbikes/flazz/202511-trang-ngoc-trai-2-1.webp",
+    "/images/motorbikes/flazz/202511-trang-ngoc-trai-3-1.webp"
+  ],
+  "vinfast-flazz-max": [
+    "/images/motorbikes/flazz-max/202606-San-pham-Flaz-Max-fix.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-1-1.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-1.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-2-1.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-2.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-4.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-5.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-6.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-7.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-8.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-9.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-10.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-11.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-12.webp",
+    "/images/motorbikes/flazz-max/202606-San-pham-Flazz-Max-13.webp"
+  ],
+  "vinfast-kinet": [
+    "/images/motorbikes/kinet/202607-San-pham-Kinet-4.webp",
+    "/images/motorbikes/kinet/202607-San-pham-VinFast-Kinet-1.webp",
+    "/images/motorbikes/kinet/202607-San-pham-VinFast-Kinet-2.webp",
+    "/images/motorbikes/kinet/202607-San-pham-VinFast-Kinet-4.webp",
+    "/images/motorbikes/kinet/202607-San-pham-VinFast-Kinet-5.webp",
+    "/images/motorbikes/kinet/202607-San-pham-VinFast-Kinet-6.webp",
+    "/images/motorbikes/kinet/202607-San-pham-VinFast-Kinet-7.webp",
+    "/images/motorbikes/kinet/202607-San-pham-VinFast-Kinet-8.webp",
+    "/images/motorbikes/kinet/202607-San-pham-VinFast-Kinet-9.webp"
+  ],
+  "vinfast-kyo": [
+    "/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo.webp",
+    "/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo8.webp",
+    "/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo-1.webp",
+    "/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo-2.webp",
+    "/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo-6.webp",
+    "/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo-7.webp",
+    "/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo-9.webp",
+    "/images/motorbikes/kyo/202607-San-pham-VinFast-Kyo-10.webp"
+  ],
+  "vinfast-vero-x": [
+    "/images/motorbikes/vero-x/202510-San-pham-Vero-X-.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-den-1.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-den-2.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-den-3.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-o-liu-1.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-o-liu-2.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-o-liu-3.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-reu-1.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-reu-2.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-reu-3.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-trang-2.webp",
+    "/images/motorbikes/vero-x/202510-vero-x-trang-3.webp"
+  ],
+  "vinfast-viper": [
+    "/images/motorbikes/viper/202603-San-pham-viper-1.webp",
+    "/images/motorbikes/viper/202603-11.webp",
+    "/images/motorbikes/viper/202603-12.webp",
+    "/images/motorbikes/viper/202603-13.webp",
+    "/images/motorbikes/viper/202603-14.webp",
+    "/images/motorbikes/viper/202603-15.webp",
+    "/images/motorbikes/viper/202603-16.webp",
+    "/images/motorbikes/viper/202603-17.webp",
+    "/images/motorbikes/viper/202603-18.webp",
+    "/images/motorbikes/viper/202603-19.webp",
+    "/images/motorbikes/viper/202603-20.webp",
+    "/images/motorbikes/viper/202603-21.webp"
+  ],
+  "vinfast-zgoo": [
+    "/images/motorbikes/zgoo/202511-den-bong-1.webp",
+    "/images/motorbikes/zgoo/202511-den-bong-2.webp",
+    "/images/motorbikes/zgoo/202511-den-bong-3.webp",
+    "/images/motorbikes/zgoo/202511-do-2.webp",
+    "/images/motorbikes/zgoo/202511-do-3.webp",
+    "/images/motorbikes/zgoo/202511-trang-ngoc-trai-1.webp",
+    "/images/motorbikes/zgoo/202511-trang-ngoc-trai-2.webp",
+    "/images/motorbikes/zgoo/202511-trang-ngoc-trai-3.webp",
+    "/images/motorbikes/zgoo/202511-xanh-o-liu-1.webp",
+    "/images/motorbikes/zgoo/202511-xanh-o-liu-2.webp",
+    "/images/motorbikes/zgoo/202511-xanh-o-liu-3.webp"
+  ]
+};
+
+export function getVehicleImages(vehicleId: string): readonly string[] {
+  return VEHICLE_IMAGES[vehicleId] ?? [];
+}

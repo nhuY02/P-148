@@ -1,0 +1,24 @@
+[
+  {
+    "items": [
+      {
+        "evidence_id": "vinfast-kyo:range_km:0",
+        "kind": "structured",
+        "claim_key": "range_km",
+        "vehicle_id": "vinfast-kyo",
+        "configuration_id": "one_battery",
+        "value": 80,
+        "evidence_level": "official_primary",
+        "source_id": "vinfast_product_kyo",
+        "source_title": "Trang sản phẩm chính thức vinfast-kyo",
+        "confidence": 1.0
+      }
+    ],
+    "sufficient_for_answer": true
+  },
+  {
+    "items": [],
+    "unresolved_claims": ["requested_fact"],
+    "sufficient_for_answer": false
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "schema_version": "4.0.0",
+  "policies": [
+    {
+      "policy_id": "battery_rental_2026",
+      "policy_type": "battery_rental",
+      "effective_from": "2026-03-01",
+      "effective_to": null,
+      "applicability": {
+        "requires_capability": {
+          "battery_rental_supported": true
+        }
+      },
+      "monthly_fees_vnd": {
+        "1": 175000,
+        "2": 300000
+      },
+      "source_refs": [
+        "project_clarifications_2026_10_03",
+        "vinfast_battery_service"
+      ],
+      "note": "Vehicle purchase price is separate from monthly battery rental fee."
+    },
+    {
+      "policy_id": "battery_swap_2026",
+      "policy_type": "battery_swap",
+      "effective_from": "2026-02-10",
+      "effective_to": "2028-06-30",
+      "applicability": {
+        "requires_capability": {
+          "battery_swap_supported": true
+        }
+      },
+      "swap_service_fee_vnd": null,
+      "source_refs": [
+        "raw_docx_vinfast_ai_2026_10_03",
+        "vinfast_battery_service"
+      ],
+      "note": "No universal current paid swap fee is promoted. Model/program eligibility must be checked separately."
+    },
+    {
+      "policy_id": "warranty_lfp_2025_08_15",
+      "policy_type": "warranty",
+      "effective_from": "2025-08-15",
+      "effective_to": null,
+      "applicability": {
+        "battery_chemistry": "LFP",
+        "invoice_from": "2025-08-15"
+      },
+      "vehicle_warranty_years": 6,
+      "battery_warranty_years": 8,
+      "unlimited_km": true,
+      "source_refs": [
+        "vinfast_warranty_lfp_2025_08_15"
+      ]
+    },
+    {
+      "policy_id": "maintenance_motorbike_standard",
+      "policy_type": "maintenance",
+      "effective_from": null,
+      "effective_to": null,
+      "applicability": {
+        "vehicle_scope": "vinfast_electric_motorcycles_in_project"
+      },
+      "schedule": {
+        "first": "1000 km or 1 month",
+        "recurring": "5000 km or 6 months"
+      },
+      "source_refs": [
+        "raw_docx_vinfast_ai_2026_10_03",
+        "vinfast_motorbike_maintenance"
+      ],
+      "note": "Use the model manual and service center instruction when they differ."
+    },
+    {
+      "policy_id": "warranty_evo_lite_neo_lead_acid",
+      "policy_type": "warranty",
+      "effective_from": null,
+      "effective_to": null,
+      "applicability": {
+        "vehicle_id": "vinfast-evo-lite-neo",
+        "battery_chemistry": "lead_acid"
+      },
+      "vehicle_warranty_years": 3,
+      "battery_warranty_years": 1,
+      "unlimited_km": true,
+      "source_refs": [
+        "vinfast_faq_evo_lite_neo"
+      ],
+      "note": "VinFast FAQ (model-specific) overrides generic product-page warranty labels; 3 years vehicle and 1 year 12V lead-acid batteries."
+    }
+  ]
+}

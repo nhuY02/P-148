@@ -1,0 +1,14 @@
+test_duplicate_is_safe_dedup_without_model_retry (test_source_recovery.SourceRecoveryTests.test_duplicate_is_safe_dedup_without_model_retry) ... ok
+test_empty_direct_can_repair_to_none (test_source_recovery.SourceRecoveryTests.test_empty_direct_can_repair_to_none) ... ok
+test_invalid_shape_and_type_recover_without_crash (test_source_recovery.SourceRecoveryTests.test_invalid_shape_and_type_recover_without_crash) ... ok
+test_invented_price_target_still_rejected_after_retry (test_source_recovery.SourceRecoveryTests.test_invented_price_target_still_rejected_after_retry) ... ok
+test_repair_cannot_add_tool_or_repeat_feedback (test_source_recovery.SourceRecoveryTests.test_repair_cannot_add_tool_or_repeat_feedback) ... ok
+test_repeat_invalid_stops_and_keeps_rejected_ids (test_source_recovery.SourceRecoveryTests.test_repeat_invalid_stops_and_keeps_rejected_ids) ... ok
+test_status_mismatch_rechecked (test_source_recovery.SourceRecoveryTests.test_status_mismatch_rechecked) ... ok
+test_transport_error_during_repair_stops_without_save (test_source_recovery.SourceRecoveryTests.test_transport_error_during_repair_stops_without_save) ... ok
+test_unknown_id_replanned_once_not_guessed (test_source_recovery.SourceRecoveryTests.test_unknown_id_replanned_once_not_guessed) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.688s
+
+OK

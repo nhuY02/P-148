@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "validation_date": "2026-10-09",
+  "schema_version": "4.0.0",
+  "vehicles_total": 19,
+  "existing_vehicles_unchanged": 10,
+  "added_vehicles": 9,
+  "rag_chunks_total": 234,
+  "added_rag_chunks": 63,
+  "policies_total": 5,
+  "original_local_image_files_preserved": 101,
+  "new_official_image_links": 9,
+  "new_local_images_downloaded": 0,
+  "rag_embeddings_ingested": false,
+  "schema_checks": "19 vehicles, 234 RAG chunks, 5 policies PASS",
+  "cross_references": "PASS",
+  "battery_range_configuration": "PASS",
+  "duplicate_ids": "NONE"
+}

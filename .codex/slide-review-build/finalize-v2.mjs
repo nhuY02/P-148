@@ -1,0 +1,6 @@
+import {finalizePresentation} from 'file:///C:/Users/pc/.codex/plugins/cache/openai-primary-runtime/presentations/26.1015.12040/skills/presentations/container_tools/artifact_tool_utils.mjs';
+try {
+const result=await finalizePresentation({workspaceDir:'E:/P-148',candidatePath:'E:/P-148/.codex/slide-review-build/candidate-v2.pptx',finalPath:'E:/P-148/presentation/output/DaiDaiDi_doi_chieu_DE193_Arial.pptx',pythonExecutable:'C:/Users/pc/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe',integrityValidatorPath:'C:/Users/pc/.codex/plugins/cache/openai-primary-runtime/presentations/26.1015.12040/skills/presentations/container_tools/inspect_presentation_package_integrity.py',layoutValidatorPath:'C:/Users/pc/.codex/plugins/cache/openai-primary-runtime/presentations/26.1015.12040/skills/presentations/container_tools/inspect_presentation_layout_geometry.py',fontPolicy:{basis:'design',families:['Arial']},explicitTotalSlideCount:10,requiredNativeTableOwnerSlides:[],requiredNativeChartOwnerSlides:[],verifyArtifactToolImport:true,receiptPath:'E:/P-148/.codex/slide-review-build/validation-v2.json'});
+console.log(JSON.stringify(result));
+}catch(e){console.log(e.message);process.exitCode=1;}
+

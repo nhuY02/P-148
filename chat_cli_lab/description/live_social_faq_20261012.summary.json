@@ -1,0 +1,341 @@
+{
+  "timestamp_utc": "2026-10-12T05:05:57.863996+00:00",
+  "test": "social FAQ live Jev route decision",
+  "endpoint_host": "openrouter.ai",
+  "writer_called": false,
+  "exact_alias_total": 94,
+  "exact_alias_pass": 94,
+  "cases": [
+    {
+      "case_id": "greeting_1",
+      "message": "Chào shop, mình ghé hỏi chút",
+      "social_scope": "social",
+      "selected_key": null,
+      "confidence": 0.73,
+      "reason": "jev_social_no_match",
+      "usage": {
+        "input_tokens": 2519,
+        "output_tokens": 137,
+        "cost": 0.000105798
+      },
+      "outcome": "refuse_social",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "greeting_2",
+      "message": "Xin chào mọi người nha",
+      "social_scope": "social",
+      "selected_key": "social:greeting",
+      "confidence": 0.99,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2516,
+        "output_tokens": 137,
+        "cost": 0.000105672
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "availability_1",
+      "message": "Bạn còn ở đó chứ?",
+      "social_scope": "social",
+      "selected_key": "social:availability",
+      "confidence": 0.99,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2517,
+        "output_tokens": 137,
+        "cost": 0.000105714
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "availability_2",
+      "message": "Có tư vấn viên nào đang trực tuyến không vậy?",
+      "social_scope": "social",
+      "selected_key": "social:availability",
+      "confidence": 0.99,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2521,
+        "output_tokens": 137,
+        "cost": 0.000105882
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "help_1",
+      "message": "Bạn hỗ trợ mình được chứ?",
+      "social_scope": "social",
+      "selected_key": "social:request_help",
+      "confidence": 0.99,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2518,
+        "output_tokens": 137,
+        "cost": 0.000105756
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "help_2",
+      "message": "Mình cần bạn giúp một chút",
+      "social_scope": "social",
+      "selected_key": "social:request_help",
+      "confidence": 0.91,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2518,
+        "output_tokens": 137,
+        "cost": 0.000105756
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "thanks_1",
+      "message": "Cảm kích bạn nhiều nhé",
+      "social_scope": "social",
+      "selected_key": "social:thanks",
+      "confidence": 0.99,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2517,
+        "output_tokens": 137,
+        "cost": 0.000105714
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "thanks_2",
+      "message": "Cảm ơn nha, hữu ích lắm",
+      "social_scope": "social",
+      "selected_key": "social:thanks",
+      "confidence": 0.99,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2522,
+        "output_tokens": 137,
+        "cost": 0.000105924
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "identity_1",
+      "message": "Mình đang nói chuyện với ai vậy?",
+      "social_scope": "social",
+      "selected_key": "social:assistant_identity",
+      "confidence": 0.92,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2520,
+        "output_tokens": 137,
+        "cost": 0.00010584
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "identity_2",
+      "message": "Bạn tên gì thế?",
+      "social_scope": "social",
+      "selected_key": "social:assistant_identity",
+      "confidence": 0.97,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2515,
+        "output_tokens": 137,
+        "cost": 0.00010563
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "capability_1",
+      "message": "Bạn tư vấn được những gì?",
+      "social_scope": "social",
+      "selected_key": "social:assistant_general_capabilities",
+      "confidence": 0.97,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2517,
+        "output_tokens": 137,
+        "cost": 0.000105714
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "capability_2",
+      "message": "Bạn có thể giúp mình tra cứu không?",
+      "social_scope": "not_social",
+      "selected_key": null,
+      "confidence": 0.87,
+      "reason": "jev_social_no_match",
+      "usage": {
+        "input_tokens": 2519,
+        "output_tokens": 138,
+        "cost": 0.000105798
+      },
+      "outcome": "return_regular_route",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "goodbye_1",
+      "message": "Mình đi đây, hẹn nói chuyện sau",
+      "social_scope": "social",
+      "selected_key": "social:goodbye",
+      "confidence": 0.99,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2522,
+        "output_tokens": 137,
+        "cost": 0.000105924
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "goodbye_2",
+      "message": "Thôi nhé, chúc bạn một ngày vui",
+      "social_scope": "social",
+      "selected_key": "social:goodbye",
+      "confidence": 0.98,
+      "reason": "jev_social_match",
+      "usage": {
+        "input_tokens": 2520,
+        "output_tokens": 137,
+        "cost": 0.00010584
+      },
+      "outcome": "selected",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "mixed_vehicle_1",
+      "message": "Chào bạn, Evo giá bao nhiêu?",
+      "social_scope": "not_social",
+      "selected_key": null,
+      "confidence": 0.87,
+      "reason": "jev_social_no_match",
+      "usage": {
+        "input_tokens": 2520,
+        "output_tokens": 137,
+        "cost": 0.00010584
+      },
+      "outcome": "return_regular_route",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "mixed_vehicle_2",
+      "message": "Cảm ơn, cho hỏi xe nào đi xa nhất?",
+      "social_scope": "not_social",
+      "selected_key": null,
+      "confidence": 0.92,
+      "reason": "jev_social_no_match",
+      "usage": {
+        "input_tokens": 2524,
+        "output_tokens": 137,
+        "cost": 0.000106008
+      },
+      "outcome": "return_regular_route",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "non_social_1",
+      "message": "Giá lăn bánh Evo hiện nay là bao nhiêu?",
+      "social_scope": "not_social",
+      "selected_key": null,
+      "confidence": 0.96,
+      "reason": "jev_social_no_match",
+      "usage": {
+        "input_tokens": 2523,
+        "output_tokens": 137,
+        "cost": 0.000105966
+      },
+      "outcome": "return_regular_route",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "non_social_2",
+      "message": "So sánh Evo với Honda Vision giúp mình",
+      "social_scope": "not_social",
+      "selected_key": null,
+      "confidence": 0.93,
+      "reason": "jev_social_no_match",
+      "usage": {
+        "input_tokens": 2520,
+        "output_tokens": 137,
+        "cost": 0.00010584
+      },
+      "outcome": "return_regular_route",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "unclear_1",
+      "message": "Ừm, vậy à?",
+      "social_scope": "uncertain",
+      "selected_key": null,
+      "confidence": 0.98,
+      "reason": "jev_social_no_match",
+      "usage": {
+        "input_tokens": 2517,
+        "output_tokens": 138,
+        "cost": 0.000105714
+      },
+      "outcome": "return_regular_route",
+      "writer_called": false,
+      "provider_error": null
+    },
+    {
+      "case_id": "new_social_1",
+      "message": "Rất vui được gặp bạn",
+      "social_scope": "social",
+      "selected_key": null,
+      "confidence": 0.79,
+      "reason": "jev_social_no_match",
+      "usage": {
+        "input_tokens": 2517,
+        "output_tokens": 137,
+        "cost": 0.000105714
+      },
+      "outcome": "refuse_social",
+      "writer_called": false,
+      "provider_error": null
+    }
+  ],
+  "outcome_counts": {
+    "refuse_social": 2,
+    "selected": 12,
+    "return_regular_route": 6
+  },
+  "provider_errors": 0,
+  "usage_totals": {
+    "input_tokens": 50382,
+    "output_tokens": 2742,
+    "cost": 0.002116044
+  }
+}

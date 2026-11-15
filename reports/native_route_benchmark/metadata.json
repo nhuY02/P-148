@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-10-15T22:50:28.419356+07:00",
+  "model": "gmm/cx/gpt-6-luna",
+  "provider_host": "api.vilao.ai",
+  "concurrency": 3,
+  "database_writes": false,
+  "pricing_configured": false,
+  "sha256": {
+    "app\\agent\\tool_calling\\compatibility.py": "dd8596e181820fe60069caa391da4fe7a3f31e388c8bffaba1bfb2d83f176101",
+    "app\\agent\\tool_calling\\context.py": "5d7d7b5110d4dacdcf0811a4826e67823e955d8c60b6ba6d03c6606e521c1646",
+    "app\\agent\\tool_calling\\model_client.py": "d22bf181098b97d722936ab1359208401769d4a4d1c45a672357502c43ba85bb",
+    "app\\agent\\tool_calling\\registry.py": "7c879833bdfe72cd8f304318cd68316f9e4f7d56e540406cb614a008f56250ca",
+    "app\\agent\\tool_calling\\runtime.py": "9c8a0f748c38e049d5b9714a346c79a62c94048757b4a3bbfb3ecaf50723a136",
+    "app\\agent\\tool_calling\\tool_executor.py": "58511520959f2f19810b0cc44b222cde09530b66cdd961fb1ec15fda2b99c41d",
+    "app\\agent\\tool_calling\\__init__.py": "1fda10717d3fb53fe1ffe8283ab0243a379f747fb5d543fbc1a3ef4494057a75",
+    "eval\\cases.jsonl": "dacd134c00030666f94d946ef696195ad530b0b6d2eb1b4b9b18a5ef76d145a0",
+    "chat_cli_lab\\benchmark\\consultation_100_cases.json": "f64dc2dfa69599007e2a702f5ee57f8903ba0cb2498f2dc40513f9226cb9b8bd"
+  }
+}

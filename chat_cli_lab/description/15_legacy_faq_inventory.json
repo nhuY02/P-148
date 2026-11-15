@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "mode": "read_only_no_migration",
+  "rows": 10,
+  "database_sha256": "cca7e17a8e9bf7a862567216839fdd606c34105c430dd03ca8762ccefbe0b0bc",
+  "unchanged": true,
+  "entries": [
+    {
+      "row_ref": "d2f37ef44609b7df",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata"
+      ]
+    },
+    {
+      "row_ref": "2eb92683ff25d594",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata",
+        "missing_or_invalid_sources"
+      ]
+    },
+    {
+      "row_ref": "953d1edf362657b1",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata",
+        "private_or_parameterized"
+      ]
+    },
+    {
+      "row_ref": "16f1b24aedc126c4",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata"
+      ]
+    },
+    {
+      "row_ref": "0cfed7096237c569",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata",
+        "missing_or_invalid_sources"
+      ]
+    },
+    {
+      "row_ref": "6b60ae8b0984a845",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata",
+        "missing_or_invalid_sources"
+      ]
+    },
+    {
+      "row_ref": "c27a23b95a4c708e",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata",
+        "missing_or_invalid_sources"
+      ]
+    },
+    {
+      "row_ref": "b1c42265e490093e",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata"
+      ]
+    },
+    {
+      "row_ref": "e6457b694c3c9c38",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata",
+        "missing_or_invalid_sources"
+      ]
+    },
+    {
+      "row_ref": "143d485240c44cd8",
+      "version": 0,
+      "classification": "blocked_legacy",
+      "reasons": [
+        "legacy_requires_frame_and_answer_reverification",
+        "missing_conditions_metadata",
+        "missing_or_invalid_sources"
+      ]
+    }
+  ]
+}

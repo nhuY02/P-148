@@ -1,0 +1,78 @@
+{
+  "kind": "controlled, no API",
+  "turns": [
+    {
+      "message": "Giá Amio S2?",
+      "route": "source_lookup",
+      "answer": "Amio S2 [1]\nAmio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+      "faq_save": {
+        "saved": true,
+        "reason": "verified_without_feedback",
+        "schema": 3,
+        "key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+      },
+      "vilao_calls": 2,
+      "call_breakdown": {
+        "source": 1,
+        "writer": 1,
+        "separate_feedback": 0
+      },
+      "feedback_review": null
+    },
+    {
+      "message": "Giá Amio S2?",
+      "route": "faq_hit",
+      "answer": "Amio S2 [1]\nAmio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+      "faq_save": null,
+      "vilao_calls": 0,
+      "call_breakdown": {
+        "source": 0,
+        "writer": 0,
+        "separate_feedback": 0
+      },
+      "feedback_review": null
+    },
+    {
+      "message": "Không hài lòng, bỏ phần tên lặp lại",
+      "route": "source_lookup",
+      "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+      "faq_save": {
+        "saved": true,
+        "reason": "verified_without_feedback",
+        "schema": 3,
+        "key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+      },
+      "vilao_calls": 2,
+      "call_breakdown": {
+        "source": 1,
+        "writer": 1,
+        "separate_feedback": 0
+      },
+      "feedback_review": {
+        "called": true,
+        "applied": true,
+        "shared_call": "source_selection",
+        "assessment": {
+          "kind": "reject",
+          "confidence": 1,
+          "refers_to_answer": true,
+          "has_new_request": false
+        },
+        "disputed_key": "31a8c451681e7adea3733f38421380216b97f9611237372d177b591cf9e8423d"
+      }
+    },
+    {
+      "message": "Giá Amio S2?",
+      "route": "faq_hit",
+      "answer": "Amio S2: giá mua gồm pin 12,000,000 VNĐ [1]",
+      "faq_save": null,
+      "vilao_calls": 0,
+      "call_breakdown": {
+        "source": 0,
+        "writer": 0,
+        "separate_feedback": 0
+      },
+      "feedback_review": null
+    }
+  ]
+}

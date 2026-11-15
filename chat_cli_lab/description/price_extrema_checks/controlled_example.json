@@ -1,0 +1,338 @@
+{
+  "answer": "Giá thấp nhất trong phạm vi các mẫu có giá đúng điều kiện đã xác minh trong dữ liệu (không phải toàn thị trường); các mẫu đồng giá được giữ:\nAmio: giá mua gồm pin 11,600,000 VNĐ [1]\nAmio S: giá mua gồm pin 11,600,000 VNĐ [2]",
+  "citations": [
+    {
+      "number": 1,
+      "source_id": "vinfast_product_amio",
+      "title": "VinFast Amio official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+      "evidence_level": "official_primary"
+    },
+    {
+      "number": 2,
+      "source_id": "vinfast_product_amio_s",
+      "title": "VinFast Amio S official product page",
+      "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+      "evidence_level": "official_primary"
+    }
+  ],
+  "route": "source_lookup",
+  "units": [
+    {
+      "status": "grounded",
+      "route": "source_lookup",
+      "operation": "minimum",
+      "intent": "price"
+    }
+  ],
+  "evidence_bundles": [
+    {
+      "status": "grounded",
+      "facts": [
+        {
+          "fact_id": "4eb9dbd138fde2dff1394435",
+          "text": "Amio: giá mua gồm pin 11,600,000 VNĐ",
+          "source_id": "vinfast_product_amio",
+          "entity_id": "vinfast-amio",
+          "conditions": [
+            {
+              "field": "field",
+              "operator": "=",
+              "value": "price_vnd",
+              "unit": null
+            },
+            {
+              "field": "price_type",
+              "operator": "=",
+              "value": "purchase_with_battery",
+              "unit": null
+            },
+            {
+              "field": "location",
+              "operator": "=",
+              "value": "national",
+              "unit": null
+            },
+            {
+              "field": "price_context",
+              "operator": "=",
+              "value": "catalog_purchase",
+              "unit": null
+            },
+            {
+              "field": "battery_count",
+              "operator": "=",
+              "value": 1,
+              "unit": "count"
+            },
+            {
+              "field": "selection",
+              "operator": "=",
+              "value": "minimum",
+              "unit": null
+            },
+            {
+              "field": "verified_price_models",
+              "operator": "=",
+              "value": 19,
+              "unit": "count"
+            }
+          ]
+        },
+        {
+          "fact_id": "e49762ede68cbec31551ea71",
+          "text": "Amio S: giá mua gồm pin 11,600,000 VNĐ",
+          "source_id": "vinfast_product_amio_s",
+          "entity_id": "vinfast-amio-s",
+          "conditions": [
+            {
+              "field": "field",
+              "operator": "=",
+              "value": "price_vnd",
+              "unit": null
+            },
+            {
+              "field": "price_type",
+              "operator": "=",
+              "value": "purchase_with_battery",
+              "unit": null
+            },
+            {
+              "field": "location",
+              "operator": "=",
+              "value": "national",
+              "unit": null
+            },
+            {
+              "field": "price_context",
+              "operator": "=",
+              "value": "catalog_purchase",
+              "unit": null
+            },
+            {
+              "field": "battery_count",
+              "operator": "=",
+              "value": 1,
+              "unit": "count"
+            },
+            {
+              "field": "selection",
+              "operator": "=",
+              "value": "minimum",
+              "unit": null
+            },
+            {
+              "field": "verified_price_models",
+              "operator": "=",
+              "value": 19,
+              "unit": "count"
+            }
+          ]
+        }
+      ],
+      "missing": []
+    }
+  ],
+  "decision": {
+    "message_type": "question",
+    "intents": [
+      "price"
+    ],
+    "needs_clarification": false,
+    "multi_intent": false,
+    "source": "query_frame",
+    "query_frame": {
+      "operation": "minimum",
+      "question_units": [
+        {
+          "operation": "minimum",
+          "entity_ids": [],
+          "field": "price_vnd",
+          "conditions": [],
+          "negated": false,
+          "canonical_question": null
+        }
+      ],
+      "clarification_question": null
+    },
+    "execution": "evidence_executor",
+    "planner_usage": {},
+    "faq_decision": {
+      "selected_key": null,
+      "relevance": "related",
+      "confidence": 1,
+      "reason": "controlled"
+    },
+    "jev_trace": {},
+    "faq_validation": {
+      "valid": false,
+      "reason": "no_selection"
+    },
+    "candidate_search": {
+      "reason": "no_candidate",
+      "detail": "no_eligible_faq",
+      "eligible_rows": 0,
+      "excluded_private_or_blank": 0,
+      "scored_rows": 0,
+      "selected_keys": [],
+      "limit": 4
+    },
+    "routing": {
+      "branch": "ai",
+      "reason": "faq_miss_related",
+      "relevance": "related",
+      "confidence": 1,
+      "unrelated_min_confidence": 0.8
+    }
+  },
+  "writer": {
+    "called": true,
+    "applied": true,
+    "proposal": {
+      "canonical_question": null,
+      "answer_parts": [
+        {
+          "id": "item-0",
+          "text": "Giá thấp nhất trong phạm vi các mẫu có giá đúng điều kiện đã xác minh trong dữ liệu (không phải toàn thị trường); các mẫu đồng giá được giữ:"
+        },
+        {
+          "id": "item-1",
+          "text": "Amio: giá mua gồm pin 11,600,000 VNĐ"
+        },
+        {
+          "id": "item-2",
+          "text": "Amio S: giá mua gồm pin 11,600,000 VNĐ"
+        }
+      ]
+    },
+    "usage": {},
+    "acceptance": "validated",
+    "canonical_question": null
+  },
+  "faq_save": {
+    "saved": false,
+    "reason": "not_verified_reusable_lookup"
+  },
+  "mode": "live",
+  "evidence_review": {
+    "called": false,
+    "reason": "provider_interface_or_needs_info"
+  },
+  "source_fingerprint": "1d0c4a1b7f22",
+  "clarification": {
+    "reason": "none",
+    "resumed": false,
+    "pending": false
+  },
+  "session": {
+    "current_vehicle": null,
+    "current_vehicles": [],
+    "tool_inputs": {},
+    "profile": {},
+    "recommendation_active": false,
+    "purchase_method": null,
+    "price_sensitive": false,
+    "pending": null,
+    "last_outcome": {
+      "operation": "minimum",
+      "question": "xe nào rẻ nhất",
+      "query_frame": {
+        "operation": "minimum",
+        "question_units": [
+          {
+            "operation": "minimum",
+            "entity_ids": [],
+            "field": "price_vnd",
+            "conditions": [],
+            "negated": false,
+            "canonical_question": null
+          }
+        ],
+        "clarification_question": null
+      },
+      "answer_statuses": [],
+      "statuses": [
+        "grounded"
+      ],
+      "missing": [],
+      "answer": "Giá thấp nhất trong phạm vi các mẫu có giá đúng điều kiện đã xác minh trong dữ liệu (không phải toàn thị trường); các mẫu đồng giá được giữ:\nAmio: giá mua gồm pin 11,600,000 VNĐ [1]\nAmio S: giá mua gồm pin 11,600,000 VNĐ [2]",
+      "citations": [
+        {
+          "number": 1,
+          "source_id": "vinfast_product_amio",
+          "title": "VinFast Amio official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+          "evidence_level": "official_primary"
+        },
+        {
+          "number": 2,
+          "source_id": "vinfast_product_amio_s",
+          "title": "VinFast Amio S official product page",
+          "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+          "evidence_level": "official_primary"
+        }
+      ]
+    },
+    "faq_candidate": null,
+    "feedback_target": {
+      "question": "xe nào rẻ nhất",
+      "answer": "Giá thấp nhất trong phạm vi các mẫu có giá đúng điều kiện đã xác minh trong dữ liệu (không phải toàn thị trường); các mẫu đồng giá được giữ:\nAmio: giá mua gồm pin 11,600,000 VNĐ [1]\nAmio S: giá mua gồm pin 11,600,000 VNĐ [2]",
+      "faq_key": null
+    },
+    "revision_context": null,
+    "recommendation_constraints": {}
+  },
+  "session_changes": {
+    "last_outcome": {
+      "before": null,
+      "after": {
+        "operation": "minimum",
+        "question": "xe nào rẻ nhất",
+        "query_frame": {
+          "operation": "minimum",
+          "question_units": [
+            {
+              "operation": "minimum",
+              "entity_ids": [],
+              "field": "price_vnd",
+              "conditions": [],
+              "negated": false,
+              "canonical_question": null
+            }
+          ],
+          "clarification_question": null
+        },
+        "answer_statuses": [],
+        "statuses": [
+          "grounded"
+        ],
+        "missing": [],
+        "answer": "Giá thấp nhất trong phạm vi các mẫu có giá đúng điều kiện đã xác minh trong dữ liệu (không phải toàn thị trường); các mẫu đồng giá được giữ:\nAmio: giá mua gồm pin 11,600,000 VNĐ [1]\nAmio S: giá mua gồm pin 11,600,000 VNĐ [2]",
+        "citations": [
+          {
+            "number": 1,
+            "source_id": "vinfast_product_amio",
+            "title": "VinFast Amio official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio",
+            "evidence_level": "official_primary"
+          },
+          {
+            "number": 2,
+            "source_id": "vinfast_product_amio_s",
+            "title": "VinFast Amio S official product page",
+            "url": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+            "evidence_level": "official_primary"
+          }
+        ]
+      }
+    },
+    "feedback_target": {
+      "before": null,
+      "after": {
+        "question": "xe nào rẻ nhất",
+        "answer": "Giá thấp nhất trong phạm vi các mẫu có giá đúng điều kiện đã xác minh trong dữ liệu (không phải toàn thị trường); các mẫu đồng giá được giữ:\nAmio: giá mua gồm pin 11,600,000 VNĐ [1]\nAmio S: giá mua gồm pin 11,600,000 VNĐ [2]",
+        "faq_key": null
+      }
+    }
+  }
+}

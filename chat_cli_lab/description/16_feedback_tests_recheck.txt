@@ -1,0 +1,14 @@
+{"items": 0, "asks": 0, "db_bytes": 0}
+.................................................................................................................................................................................F...................................................................................................
+======================================================================
+FAIL: test_revision_changes_both_canonical_question_and_answer (test_feedback_faq.FeedbackFAQTests.test_revision_changes_both_canonical_question_and_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\VinUni\P-148\chat_cli_lab\tests\test_feedback_faq.py", line 160, in test_revision_changes_both_canonical_question_and_answer
+    self.assertTrue(result['writer']['applied'])
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 277 tests in 13.286s
+
+FAILED (failures=1)

@@ -1,0 +1,107 @@
+Q01 turn=1 execution=ok
+Q02 turn=2 execution=ok
+Q03 turn=3 execution=ok
+Q04 turn=4 execution=ok
+Q05 turn=5 execution=ok
+Q06 turn=6 execution=ok
+Q07 turn=7 execution=ok
+Q08 turn=8 execution=ok
+Q09 turn=9 execution=ok
+Q10 turn=10 execution=ok
+Q11 turn=11 execution=ok
+Q12 turn=12 execution=ok
+Q13 turn=13 execution=ok
+Q14 turn=14 execution=ok
+Q15 turn=15 execution=ok
+Q16 turn=16 execution=ok
+Q17 turn=17 execution=ok
+Q18 turn=18 execution=ok
+Q19 turn=19 execution=ok
+Q20 turn=20 execution=ok
+Q21 turn=21 execution=ok
+Q22 turn=22 execution=ok
+Q23 turn=23 execution=ok
+Q24 turn=24 execution=ok
+Q25 turn=25 execution=ok
+Q26 turn=26 execution=ok
+Q27 turn=27 execution=ok
+Q28 turn=28 execution=ok
+Q29 turn=29 execution=ok
+Q30 turn=30 execution=ok
+Q31 turn=31 execution=ok
+Q32 turn=32 execution=ok
+Q33 turn=33 execution=ok
+Q34 turn=34 execution=ok
+Q35 turn=35 execution=ok
+Q36 turn=36 execution=ok
+Q37 turn=37 execution=ok
+Q38 turn=38 execution=ok
+Q39 turn=39 execution=ok
+Q40 turn=40 execution=ok
+Q41 turn=41 execution=ok
+Q42 turn=42 execution=ok
+Q43 turn=43 execution=ok
+Q44 turn=44 execution=ok
+Q45 turn=45 execution=ok
+Q46 turn=46 execution=ok
+Q47 turn=47 execution=ok
+Q48 turn=48 execution=ok
+Q49 turn=49 execution=ok
+Q50 turn=50 execution=ok
+Q51 turn=51 execution=ok
+Q52 turn=52 execution=ok
+Q53 turn=53 execution=ok
+Q54 turn=54 execution=ok
+Q55 turn=55 execution=ok
+Q56 turn=56 execution=ok
+Q57 turn=57 execution=ok
+Q58 turn=58 execution=ok
+Q59 turn=59 execution=ok
+Q60 turn=60 execution=ok
+Scenario A turn=61 execution=ok
+Scenario A turn=62 execution=ok
+Scenario A turn=63 execution=ok
+Scenario A turn=64 execution=ok
+Scenario A turn=65 execution=ok
+Scenario A turn=66 execution=ok
+Scenario A turn=67 execution=ok
+Scenario A turn=68 execution=ok
+Scenario A turn=69 execution=ok
+Scenario B turn=70 execution=ok
+Scenario B turn=71 execution=ok
+Scenario B turn=72 execution=ok
+Scenario B turn=73 execution=ok
+Scenario B turn=74 execution=ok
+Scenario B turn=75 execution=ok
+Scenario B turn=76 execution=ok
+Scenario B turn=77 execution=ok
+Scenario C turn=78 execution=ok
+Scenario C turn=79 execution=ok
+Scenario C turn=80 execution=ok
+Scenario C turn=81 execution=ok
+Scenario C turn=82 execution=ok
+Scenario C turn=83 execution=ok
+Scenario D turn=84 execution=ok
+Scenario D turn=85 execution=ok
+Scenario D turn=86 execution=ok
+Scenario D turn=87 execution=ok
+Scenario D turn=88 execution=ok
+P01 turn=89 execution=ok
+P01 turn=90 execution=ok
+P02 turn=91 execution=ok
+P02 turn=92 execution=ok
+P03 turn=93 execution=ok
+P03 turn=94 execution=ok
+P04 turn=95 execution=ok
+P04 turn=96 execution=ok
+P05 turn=97 execution=ok
+P05 turn=98 execution=ok
+P06 turn=99 execution=ok
+P06 turn=100 execution=ok
+P07 turn=101 execution=ok
+P07 turn=102 execution=ok
+P08 turn=103 execution=ok
+P08 turn=104 execution=ok
+P09 turn=105 execution=ok
+P09 turn=106 execution=ok
+D:\AI_Thuc_Chien\build_phase\P-148\reports\chat-acceptance-20261001-120618.json
